@@ -5191,6 +5191,12 @@ struct StampDetailView: View {
                     .buttonStyle(StampActionChip())
                     .padding(.horizontal, 24)
                     .padding(.top, 4)
+                    // 이 스티커 그림을 한땀(비즈 · 십자수 도안 앱)으로 넘긴다
+                    Button { sendToHantam() } label: {
+                        Label("한땀에서 도안으로 만들기", systemImage: "square.grid.3x3")
+                            .scaledFont(13, weight: .semibold, design: .rounded)
+                            .foregroundStyle(Color(hex: 0x6B5836))
+                    }
                 }
                 styleSection
                 inkSection
@@ -5330,6 +5336,25 @@ struct StampDetailView: View {
             withAnimation(.easeOut(duration: 0.15)) { justCopied = true }
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) {
                 withAnimation(.easeOut(duration: 0.2)) { justCopied = false }
+            }
+        }
+    }
+
+    /// 스티커의 멈춘 그림(투명 PNG)을 클립보드에 담고 한땀을 연다. 한땀은 그 그림으로
+    /// 도안 만들기를 연다. 한땀이 없으면 App Store 의 한땀으로 간다.
+    private func sendToHantam() {
+        let id = stampID
+        let store = collection
+        DispatchQueue.global(qos: .userInitiated).async {
+            let png = store.exportImage(for: id)?.pngData()
+            DispatchQueue.main.async {
+                guard let png, let url = URL(string: "com.leeo.pixelme://handoff/paste") else { return }
+                UIPasteboard.general.setData(png, forPasteboardType: "public.png")
+                UIApplication.shared.open(url) { opened in
+                    if !opened, let appStore = URL(string: "https://apps.apple.com/app/id6449769987") {
+                        UIApplication.shared.open(appStore)
+                    }
+                }
             }
         }
     }
