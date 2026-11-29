@@ -4172,8 +4172,6 @@ struct PrintGuideView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    header
-
                     step(1, "뜯기", "camera.fill",
                          "카메라에서 셔터를 꾹 눌렀다 놓으면 찰칵! 사진 속 주인공이 스티커로 뜯겨요. 여럿이면 원하는 것만 골라요.")
                     step(2, "색감 고르기", "paintbrush.pointed.fill",
@@ -4229,18 +4227,6 @@ struct PrintGuideView: View {
         }
     }
 
-    private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("📮 뜯은 순간, 손에 잡히는 스티커로")
-                .scaledFont(20, weight: .heavy, design: .rounded)
-                .foregroundStyle(.white)
-            Text("여섯 걸음이면 휴대폰 속 스티커가 책상 위 스티커가 돼요.")
-                .scaledFont(13, weight: .medium, design: .rounded)
-                .foregroundStyle(.white.opacity(0.6))
-        }
-        .padding(.bottom, 6)
-    }
-
     private func step(_ n: Int, _ title: LocalizedStringKey, _ icon: String, _ body: LocalizedStringKey) -> some View {
         HStack(alignment: .top, spacing: 14) {
             ZStack {
@@ -4274,7 +4260,6 @@ struct PrintGuideView: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text("• 인쇄용 시트는 모두 우표 모양으로 나와요. 칼선이 톱니 모양 그대로라, 떼어내면 진짜 우표처럼 생긴 스티커가 돼요(약 5cm, 한 페이지 12장).")
                 Text("• 원본 사진을 간직한 스티커는 인쇄 때 300dpi로 새로 구워져 또렷하게 나와요.")
-                Text("• 종이 말고 디지털로도: 모든 스티커는 자동으로 메시지 스티커가 돼요 — 메시지 앱 스티커 서랍에서 바로 붙이고, 움직이는 스티커는 움직이며 붙어요.")
                 Text("• 진짜 우편요금 우표는 아니에요 — 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!")
             }
             .scaledFont(13, weight: .regular, design: .rounded)
