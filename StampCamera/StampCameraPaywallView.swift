@@ -88,15 +88,9 @@ struct PaywallView: View {
     // MARK: 머리
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("펀칭 Plus · Pro")
-                .font(.title2.bold())
-                .foregroundStyle(.white)
-            Text("내 취향대로 꾸미고, 진짜 스티커로 뽑아 붙이세요. 연 구독이나 평생 중에 고르세요.")
-                .font(.body)
-                .foregroundStyle(.white.opacity(0.7))
-                .fixedSize(horizontal: false, vertical: true)
-        }
+        Text("펀칭 Plus · Pro")
+            .font(.title2.bold())
+            .foregroundStyle(.white)
     }
 
     // MARK: 비교표
