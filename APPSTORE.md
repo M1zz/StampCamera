@@ -24,7 +24,7 @@ https://m1zz.github.io/StampCamera/
 
 ### 키워드
 
-폴꾸,짤만들기,움짤만들기,이모지만들기,반려동물스티커,메시지스티커,우표스티커,라이브스티커,스티커만들기,스티커사진,키보드스티커,움직이는사진,라이브포토,다이어리
+폴꾸,짤만들기,움짤만들기,이모지만들기,반려동물스티커,메시지스티커,우표스티커,라이브스티커,스티커만들기,스티커사진,키보드스티커,움직이는사진,라이브포토,다이어리,누끼,배경제거,GIF
 
 ### 프로모션 텍스트
 
@@ -158,7 +158,7 @@ Hold to punch out a moment
 
 ### 키워드
 
-live photo,sticker book,photo sticker,kawaii,animated,deco,stickers,scrapbook,stamp,postcard,retro
+photo,kawaii,animated,deco,scrapbook,stamp,postcard,retro,cutout,gif,journal,collage,polaroid,emoji
 
 ### 프로모션 텍스트
 
@@ -225,7 +225,7 @@ Hold to punch out a moment
 
 ### 키워드
 
-cut-out,background remover,gif,stamp,scrapbook,journal,collage,vintage,retro,polaroid,postcard
+cut-out,background remover,gif,stamp,scrapbook,journal,collage,vintage,retro,polaroid,postcard,pet
 
 ### 프로모션 텍스트
 
@@ -359,7 +359,7 @@ Punching：會動的貼圖相機
 
 ### 키워드
 
-去背,動圖,GIF,迷因,手帳,郵票,印章,相簿,拼貼,拍立得,復古,底片,明信片,日記,裝飾,訊息,鍵盤,列印,標籤,寵物,自拍,照片編輯,可愛,日常,塗鴉,剪貼簿,素材
+去背,動圖,GIF,迷因,手帳,郵票,印章,相簿,拼貼,拍立得,復古,底片,明信片,日記,裝飾,訊息,鍵盤,列印,標籤,寵物,自拍,照片編輯,可愛,日常,塗鴉,剪貼簿,素材,貼紙,表情貼,動態照片
 
 ### 프로모션 텍스트
 
@@ -493,7 +493,7 @@ Pulsa y arranca el momento
 
 ### 키워드
 
-animados,gif,recorte,sello,scrapbook,diario,collage,vintage,retro,polaroid,postal,quitar fondo
+animados,gif,recorte,sello,scrapbook,diario,collage,vintage,retro,polaroid,postal,quitar fondo,fotos
 
 ### 프로모션 텍스트
 
@@ -1096,7 +1096,7 @@ Punching: Ζωντανά αυτοκόλλητα
 
 ### 키워드
 
-αποκοπή,gif,γραμματόσημο,scrapbook,ημερολόγιο,κολάζ,vintage,ρετρό,polaroid,καρτ ποστάλ,φόντο
+αποκοπή,gif,γραμματόσημο,scrapbook,ημερολόγιο,κολάζ,vintage,ρετρό,polaroid,καρτ ποστάλ,φόντο,emoji
 
 ### 프로모션 텍스트
 
@@ -1297,7 +1297,7 @@ Podrž a odtrhni okamžik
 
 ### 키워드
 
-vystřižení,gif,známka,scrapbook,deník,koláž,vintage,retro,polaroid,pohlednice,pozadí,zprávy
+vystřižení,gif,známka,scrapbook,deník,koláž,vintage,retro,polaroid,pohlednice,pozadí,zprávy,mazlíček
 
 ### 프로모션 텍스트
 
@@ -1431,7 +1431,7 @@ Tahan lalu sobek momennya
 
 ### 키워드
 
-potong,hapus latar,gif,perangko,scrapbook,jurnal,kolase,vintage,retro,polaroid,kartu pos,pesan
+potong,hapus latar,gif,perangko,scrapbook,jurnal,kolase,vintage,retro,polaroid,kartu pos,pesan,foto
 
 ### 프로모션 텍스트
 
