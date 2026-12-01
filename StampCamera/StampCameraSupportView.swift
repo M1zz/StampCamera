@@ -39,32 +39,6 @@ struct StampCameraSupportView: View {
         NavigationStack {
             List {
                 Section {
-                    Toggle("움직임 자동 재생", isOn: $liveAutoPlay)
-                    Toggle("책처럼 넘기기", isOn: $pageCurl)
-                } header: {
-                    Text("보기")
-                } footer: {
-                    Text("자동 재생을 끄면 어디서나 멈춘 모습으로 보여요. 움직임은 지워지지 않아요.")
-                }
-
-                Section {
-                    NavigationLink {
-                        StickerUseGuide()
-                    } label: {
-                        Label("메시지·키보드에서 쓰기", systemImage: "message")
-                    }
-                    Button {
-                        showPrintGuide = true
-                    } label: {
-                        Label("종이 스티커로 인쇄하기", systemImage: "printer")
-                    }
-                } header: {
-                    Text("쓰기")
-                }
-
-                keepSection
-
-                Section {
                     HStack {
                         Label("지금 쓰는 칸", systemImage: "seal")
                         Spacer()
@@ -110,6 +84,32 @@ struct StampCameraSupportView: View {
                 } footer: {
                     Text("뜯기, 담기, 메시지와 키보드로 보내기는 언제나 무료예요. 응원하기는 기능을 열지 않아요.")
                 }
+
+                Section {
+                    Toggle("움직임 자동 재생", isOn: $liveAutoPlay)
+                    Toggle("책처럼 넘기기", isOn: $pageCurl)
+                } header: {
+                    Text("보기")
+                } footer: {
+                    Text("자동 재생을 끄면 어디서나 멈춘 모습으로 보여요. 움직임은 지워지지 않아요.")
+                }
+
+                Section {
+                    NavigationLink {
+                        StickerUseGuide()
+                    } label: {
+                        Label("메시지·키보드에서 쓰기", systemImage: "message")
+                    }
+                    Button {
+                        showPrintGuide = true
+                    } label: {
+                        Label("종이 스티커로 인쇄하기", systemImage: "printer")
+                    }
+                } header: {
+                    Text("쓰기")
+                }
+
+                keepSection
 
                 Section {
                     LeeoSupportSection<StampCameraSpec>()
