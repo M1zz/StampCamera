@@ -597,6 +597,14 @@ struct ContentView: View {
 
     /// 새로 깐 사람에게만 안내를 띄운다. 카메라를 이미 물어봤거나 스티커가 있으면 쓰던 사람 — 본 것으로 적는다.
     private func decideOnboarding() {
+        #if DEBUG
+        // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
+        if ProcessInfo.processInfo.arguments.contains("-ForceOnboarding") {
+            hasSeenOnboarding = false
+            showOnboarding = true
+            return
+        }
+        #endif
         guard !hasSeenOnboarding, !screenshotMode else { return }
         if AVCaptureDevice.authorizationStatus(for: .video) != .notDetermined || !collection.stamps.isEmpty {
             hasSeenOnboarding = true
