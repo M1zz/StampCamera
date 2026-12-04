@@ -4,7 +4,8 @@
 //
 //  처음 연 사람에게 세 단계:
 //    1. 샘플 사진의 강아지를 눌러 진짜로 스티커를 뜯어 본다 (찍은 사진과 같은 PhotoShot · 오려내기 코드).
-//    2. 뜯은 그 스티커가 메시지에 붙는 모습.
+//    2. 뜯은 그 스티커를 메시지 대화로 직접 보내 본다 — 서랍에서 눌러 입력 칸에 올리고, 파란 화살표로 보낸다.
+//       화면 · 순서 · 보내는 소리가 진짜 메시지 앱과 같다.
 //    3. 내 순간으로 시작 — [카메라로 시작] 뒤에 앱이 카메라를 묻고, [사진에서 고르기] 는 권한 없이 사진을 고른다.
 //  샘플로 뜯은 스티커는 저장하지 않는다. 띄우고 닫는 일은 ContentView 가 한다(hasSeenOnboarding).
 //
@@ -12,6 +13,7 @@
 import SwiftUI
 import PhotosUI
 import LeeoKit
+import AudioToolbox
 
 struct OnboardingView: View {
     /// 끝까지 왔다. 사진을 골랐으면 그 사진, 카메라로 시작하면 nil.
@@ -25,6 +27,9 @@ struct OnboardingView: View {
     /// 샘플에서 뜯은 스티커 — 둘째 단계의 메시지에도 그대로 붙는다.
     @State private var sticker: UIImage?
     @State private var cutting = false
+    /// 둘째 단계: 스티커를 입력 칸에 올렸는가 → 보냈는가
+    @State private var staged = false
+    @State private var stuck = false
     @State private var hintPulse = false
     @State private var photoItem: PhotosPickerItem?
 
@@ -94,8 +99,10 @@ struct OnboardingView: View {
                 .buttonStyle(OnboardingPrimary(accent: accent))
                 .disabled(cutting)
             case 1:
-                Button("다음") { go(2) }
-                    .buttonStyle(OnboardingPrimary(accent: accent))
+                Button(stuck ? "다음" : (staged ? "보내기" : "붙여 보기")) {
+                    if stuck { go(2) } else { stick() }
+                }
+                .buttonStyle(OnboardingPrimary(accent: accent))
             default:
                 Button { finish(nil) } label: {
                     Label("카메라로 시작", systemImage: "camera.fill")
@@ -176,39 +183,186 @@ struct OnboardingView: View {
 
     // MARK: - 2. 메시지에 붙이기
 
-    private var messageStep: some View {
-        VStack(spacing: 22) {
-            heading("메시지에 바로 붙여요",
-                    "뜯은 스티커는 수집함에 모이고, 메시지에서 바로 꺼내 붙일 수 있어요.")
+    private static let bubbleBlue = Color(hex: 0x0A84FF)
+    private static let bubbleGray = Color(hex: 0x262629)
 
-            VStack(spacing: 10) {
-                HStack {
-                    Text("산책 갈까?")
-                        .font(.body)
+    private var messageStep: some View {
+        VStack(spacing: 18) {
+            heading("메시지에 바로 붙여요",
+                    stuck ? "붙였어요! 진짜 메시지에서는 + 를 눌러 이 앱을 고르면 돼요."
+                          : (staged ? "파란 화살표를 눌러 보내세요."
+                                    : "아래 스티커를 톡 눌러 대화에 붙여 보세요."))
+
+            // 메시지 앱 그대로 — 대화 · 입력 칸 · 스티커 서랍
+            VStack(spacing: 0) {
+                // 받는 사람
+                VStack(spacing: 4) {
+                    Image(systemName: "pawprint.fill")
+                        .font(.system(size: 18, weight: .semibold))
                         .foregroundStyle(.white)
-                        .padding(.horizontal, 14).padding(.vertical, 9)
-                        .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                            .fill(Color.white.opacity(0.16)))
-                    Spacer(minLength: 60)
+                        .frame(width: 40, height: 40)
+                        .background(Circle().fill(LinearGradient(colors: [Color(hex: 0xA5ABB8), Color(hex: 0x858994)],
+                                                                 startPoint: .top, endPoint: .bottom)))
                 }
-                HStack {
-                    Spacer(minLength: 60)
-                    if let sticker {
-                        Image(uiImage: sticker)
-                            .resizable()
-                            .scaledToFit()
-                            .frame(maxWidth: 150, maxHeight: 170)
-                            .rotationEffect(.degrees(reduceMotion ? 0 : 6))
-                            .shadow(color: .black.opacity(0.4), radius: 8, y: 4)
-                            .accessibilityLabel("강아지 스티커")
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 10)
+                .background(Color.white.opacity(0.06))
+                .accessibilityHidden(true)
+
+                // 대화
+                VStack(spacing: 6) {
+                    HStack {
+                        Text("산책 갈까?")
+                            .font(.body)
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 14).padding(.vertical, 8)
+                            .background(Self.bubbleGray, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                        Spacer(minLength: 60)
                     }
+                    HStack {
+                        Spacer(minLength: 60)
+                        VStack(alignment: .trailing, spacing: 2) {
+                            if stuck, let sticker {
+                                Image(uiImage: sticker)
+                                    .resizable()
+                                    .scaledToFit()
+                                    .frame(width: 120, height: 120)
+                                    .transition(reduceMotion ? .opacity
+                                                : .move(edge: .bottom).combined(with: .scale(scale: 0.4, anchor: .bottomLeading)).combined(with: .opacity))
+                                    .accessibilityLabel("강아지 스티커")
+                                Text("전송됨")
+                                    .font(.caption2.weight(.medium))
+                                    .foregroundStyle(.white.opacity(0.55))
+                                    .transition(.opacity)
+                            }
+                        }
+                    }
+                    .frame(height: 138, alignment: .top)
                 }
+                .padding(.horizontal, 14)
+                .padding(.top, 12)
+
+                // 입력 칸
+                HStack(alignment: .bottom, spacing: 10) {
+                    Image(systemName: "plus")
+                        .font(.system(size: 16, weight: .semibold))
+                        .foregroundStyle(.white.opacity(0.7))
+                        .frame(width: 34, height: 34)
+                        .background(Circle().fill(Color.white.opacity(0.14)))
+                        .accessibilityHidden(true)
+                    HStack(alignment: .bottom, spacing: 6) {
+                        if staged, !stuck, let sticker {
+                            Image(uiImage: sticker)
+                                .resizable()
+                                .scaledToFit()
+                                .frame(width: 58, height: 58)
+                                .padding(.vertical, 5)
+                                .transition(reduceMotion ? .opacity : .scale(scale: 0.4).combined(with: .opacity))
+                                .accessibilityHidden(true)
+                        } else {
+                            Text(verbatim: "iMessage")
+                                .font(.body)
+                                .foregroundStyle(.white.opacity(0.35))
+                                .padding(.vertical, 6)
+                                .accessibilityHidden(true)
+                        }
+                        Spacer(minLength: 0)
+                        if staged, !stuck {
+                            Button(action: send) {
+                                Image(systemName: "arrow.up.circle.fill")
+                                    .font(.system(size: 30))
+                                    .symbolRenderingMode(.palette)
+                                    .foregroundStyle(.white, Self.bubbleBlue)
+                                    .scaleEffect(hintPulse ? 1.18 : 1)
+                            }
+                            .buttonStyle(.plain)
+                            .padding(.bottom, 2)
+                            .transition(.scale.combined(with: .opacity))
+                            .accessibilityLabel("보내기")
+                        }
+                    }
+                    .padding(.leading, 12)
+                    .padding(.trailing, 3)
+                    .frame(minHeight: 34)
+                    .overlay(RoundedRectangle(cornerRadius: 17, style: .continuous)
+                        .strokeBorder(.white.opacity(0.22)))
+                }
+                .padding(.horizontal, 12)
+                .padding(.vertical, 8)
+
+                // 스티커 서랍
+                HStack(spacing: 10) {
+                    Button(action: stage) {
+                        ZStack(alignment: .bottomTrailing) {
+                            if let sticker {
+                                Image(uiImage: sticker)
+                                    .resizable()
+                                    .scaledToFit()
+                                    .padding(6)
+                            }
+                            if !staged {
+                                Image(systemName: "hand.tap.fill")
+                                    .font(.system(size: 20, weight: .semibold))
+                                    .foregroundStyle(.white)
+                                    .padding(7)
+                                    .background(Circle().fill(accent))
+                                    .offset(x: 8, y: 8)
+                                    .accessibilityHidden(true)
+                            }
+                        }
+                        .frame(width: 80, height: 80)
+                        .scaleEffect(!staged && hintPulse ? 1.1 : 1)
+                    }
+                    .buttonStyle(.plain)
+                    .disabled(staged)
+                    .accessibilityLabel("강아지 스티커")
+                    .accessibilityHint("붙여 보기")
+                    // 서랍의 빈 칸들
+                    ForEach(0..<2, id: \.self) { _ in
+                        RoundedRectangle(cornerRadius: 14, style: .continuous)
+                            .fill(Color.white.opacity(0.07))
+                            .frame(width: 80, height: 80)
+                            .accessibilityHidden(true)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 12)
+                .frame(maxWidth: .infinity)
+                .background(Color(hex: 0x1C1C1E))
             }
-            .padding(18)
-            .background(RoundedRectangle(cornerRadius: 22, style: .continuous)
-                .fill(Color.black.opacity(0.45)))
+            .background(Color.black)
+            .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous)
-                .strokeBorder(.white.opacity(0.08)))
+                .strokeBorder(.white.opacity(0.12)))
+        }
+        .onAppear {
+            guard !reduceMotion, !hintPulse else { return }
+            withAnimation(.easeInOut(duration: 0.8).repeatForever(autoreverses: true)) { hintPulse = true }
+        }
+    }
+
+    /// 아래 큰 단추 — 지금 할 차례의 일을 한다.
+    private func stick() {
+        if staged { send() } else { stage() }
+    }
+
+    /// 서랍의 스티커를 입력 칸에 올린다 (진짜 메시지에서 스티커를 눌렀을 때처럼).
+    private func stage() {
+        guard !staged, sticker != nil else { return }
+        Haptics.tick()
+        withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(response: 0.35, dampingFraction: 0.7)) {
+            staged = true
+        }
+    }
+
+    /// 파란 화살표 — 대화로 날아가고 메시지의 보내는 소리가 난다.
+    private func send() {
+        guard staged, !stuck else { return }
+        Haptics.plop()
+        AudioServicesPlaySystemSound(1004)   // 메시지 보냄 소리
+        withAnimation(reduceMotion ? .easeOut(duration: 0.2) : .spring(response: 0.45, dampingFraction: 0.72)) {
+            stuck = true
         }
     }
 
