@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+스티커를 한땀에서 도안으로 만들 수 있어요
+설정 맨 위에서 Plus와 Pro를 바로 볼 수 있어요
+겹치던 안내를 줄여 화면이 더 깔끔해요
+의견 보내는 창이 더 쓰기 쉬워졌어요
+
+### App Store (English)
+
+Turn a sticker into a pattern in Hantam
+Plus and Pro now top the Settings list
+Cleaner screens with less repeated text
+Sending feedback is now simpler
+
+### App Store (en-GB)
+
+Turn a sticker into a pattern in Hantam
+Plus and Pro now top the Settings list
+Cleaner screens with less repeated text
+Sending feedback is now simpler
+
+### App Store (zh-Hans)
+
+可在 Hantam 中把贴纸做成图纸
+Plus 和 Pro 现在位于设置最上方
+减少了重复的提示，界面更清爽
+反馈窗口更好用了
+
+### App Store (zh-Hant)
+
+可在 Hantam 中把貼紙做成圖紙
+Plus 和 Pro 現在位於設定最上方
+減少重複的提示，畫面更清爽
+意見回饋視窗更好用了
+
+### App Store (Japanese)
+
+ステッカーをHantamで図案にできます
+設定のいちばん上でPlusとProを確認できます
+重複していた案内を減らし、画面がすっきりしました
+ご意見を送る画面が使いやすくなりました
+
+### App Store (Russian)
+
+Превратите стикер в схему в Hantam
+Plus и Pro теперь вверху Настроек
+Экраны стали чище, без повторов
+Отправлять отзывы стало проще
+
+### App Store (Spanish)
+
+Haz un patrón de tu sticker en Hantam
+Plus y Pro ahora están arriba en Ajustes
+Pantallas más limpias, sin repeticiones
+Enviar comentarios ahora es más fácil
+
+### App Store (German)
+
+Sticker in Hantam zur Vorlage machen
+Einstellungen: Plus und Pro ganz oben
+Aufgeräumtere Ansichten ohne Doppelungen
+Feedback senden ist jetzt einfacher
+
+### App Store (French)
+
+Faites un modèle de sticker dans Hantam
+Plus et Pro sont en haut des Réglages
+Des écrans plus clairs, sans répétitions
+Envoyer un avis est plus simple
+
+### App Store (Italian)
+
+Crea uno schema dallo sticker in Hantam
+Plus e Pro ora in cima alle Impostazioni
+Schermate più pulite, senza ripetizioni
+Inviare un feedback è più semplice
+
+### App Store (pt-BR)
+
+Crie um padrão do adesivo no Hantam
+Plus e Pro agora no topo dos Ajustes
+Telas mais limpas, sem textos repetidos
+Enviar feedback ficou mais simples
+
+### App Store (Thai)
+
+ทำสติกเกอร์เป็นแพทเทิร์นใน Hantam ได้
+Plus และ Pro อยู่บนสุดของการตั้งค่า
+หน้าจอสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+ส่งความคิดเห็นได้ง่ายขึ้น
+
+### App Store (Vietnamese)
+
+Biến nhãn dán thành mẫu trong Hantam
+Plus và Pro nằm ở đầu phần Cài đặt
+Màn hình gọn hơn, bớt nội dung lặp lại
+Gửi góp ý giờ đơn giản hơn
+
+### App Store (Czech)
+
+Udělejte ze samolepky vzor v Hantam
+Plus a Pro jsou nahoře v Nastavení
+Přehlednější obrazovky bez opakování
+Odeslání zpětné vazby je jednodušší
+
+### App Store (Danish)
+
+Lav et klistermærke til mønster i Hantam
+Plus og Pro øverst i Indstillinger
+Renere skærme uden gentagelser
+Det er blevet nemmere at sende feedback
+
+### App Store (Greek)
+
+Κάντε το αυτοκόλλητο σχέδιο στο Hantam
+Plus και Pro στην κορυφή των Ρυθμίσεων
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Η αποστολή σχολίων έγινε πιο απλή
+
+### App Store (Finnish)
+
+Tee tarrasta kaavio Hantamissa
+Plus ja Pro ovat nyt Asetusten kärjessä
+Selkeämmät näkymät ilman toistoa
+Palautteen lähettäminen on helpompaa
+
+### App Store (Indonesian)
+
+Ubah stiker jadi pola di Hantam
+Plus dan Pro kini di atas Pengaturan
+Layar lebih rapi tanpa teks berulang
+Mengirim masukan kini lebih mudah
+
+### App Store (Norwegian)
+
+Lag mønster av klistremerket i Hantam
+Plus og Pro står øverst i Innstillinger
+Ryddigere skjermer uten gjentakelser
+Det er enklere å sende tilbakemelding
+
+### App Store (Dutch)
+
+Sticker als patroon openen in Hantam
+Plus en Pro staan bovenaan Instellingen
+Rustigere schermen zonder herhaling
+Feedback sturen is nu eenvoudiger
+
+### App Store (Polish)
+
+Zamień naklejkę we wzór w Hantam
+Plus i Pro są teraz na górze Ustawień
+Czytelniejsze ekrany bez powtórzeń
+Wysyłanie opinii jest teraz prostsze
+
+### App Store (Swedish)
+
+Gör mönster av klistermärket i Hantam
+Plus och Pro överst i Inställningar
+Renare vyer utan upprepningar
+Det är enklare att skicka feedback
+
+### App Store (Turkish)
+
+Çıkartmayı Hantam’da desene dönüştürün
+Plus ve Pro artık Ayarlar’ın en üstünde
+Tekrarsız, daha sade ekranlar
+Geri bildirim göndermek artık daha kolay
+
 ## 1.0.7
 
 ### 앱스토어 (한국어)
