@@ -2447,11 +2447,18 @@ final class CollectionStore: ObservableObject {
     /// Keeps the plain window-cropped frames forever, so any style can be
     /// derived later. JPEG ~85%: a clip costs roughly a megabyte.
     func setMotionMaster(_ frames: [UIImage], delay: Double, for id: String) {
+        setMotionMaster(encoded: Self.encodeMaster(frames), delay: delay, for: id)
+    }
+    /// 움직임 원본 프레임을 JPEG 로 — 메인 밖에서 미리 불러 둘 수 있게 따로 둔다.
+    static func encodeMaster(_ frames: [UIImage]) -> [Data?] {
+        frames.map { $0.jpegData(compressionQuality: 0.85) }
+    }
+    func setMotionMaster(encoded frames: [Data?], delay: Double, for id: String) {
         guard frames.count > 1 else { return }
         let d = framesDir(for: id)
         try? FileManager.default.createDirectory(at: d, withIntermediateDirectories: true)
         for (i, f) in frames.enumerated() {
-            if let data = f.jpegData(compressionQuality: 0.85) {
+            if let data = f {
                 try? data.write(to: d.appendingPathComponent(String(format: "%02d.jpg", i)))
             }
         }
@@ -2518,8 +2525,9 @@ final class CollectionStore: ObservableObject {
         let rev = liveRev[id] ?? 0
         if let cached = playableCache[id], cached.rev == rev { return cached.ok }
         var ok = false
-        if let data = try? Data(contentsOf: liveURL(for: id)),
-           let src = CGImageSourceCreateWithData(data as CFData, nil) {
+        // 파일 통째로가 아니라 앞머리(프레임 수)만 읽는다 — 수집책 body 에서 모든 도장마다 불려
+        // 움직이는 그림 파일 수십 MB 를 메인에서 읽느라 화면이 멈췄다
+        if let src = CGImageSourceCreateWithURL(liveURL(for: id) as CFURL, nil) {
             ok = CGImageSourceGetCount(src) > 1
         }
         playableCache[id] = (rev, ok)
@@ -3027,16 +3035,18 @@ final class CollectionStore: ObservableObject {
     @discardableResult
     func add(_ image: UIImage, location: CLLocation? = nil,
              original: UIImage? = nil, sharingOriginalOf sibling: String? = nil,
-             cropNorm: CGRect? = nil, mirrored: Bool = false) -> String {
+             cropNorm: CGRect? = nil, mirrored: Bool = false,
+             encoded: (still: Data?, original: Data?)? = nil) -> String {
         let now = Date()
         // 이름은 만든 때(ms). 사진 한 장에서 여러 개를 잇달아 담아도 겹치지 않게 한다
         var stampMS = Int(now.timeIntervalSince1970 * 1000)
         while FileManager.default.fileExists(atPath: dir.appendingPathComponent("\(stampMS).png").path) { stampMS += 1 }
         let name = "\(stampMS).png"
         let url = dir.appendingPathComponent(name)
-        if let data = image.pngData() { try? data.write(to: url) }
+        // 부르는 쪽이 메인 밖에서 미리 만들어 왔으면 그대로 쓴다 (원본 사진 JPEG 만들기는 메인에서 수백 ms)
+        if let data = encoded?.still ?? image.pngData() { try? data.write(to: url) }
         // keep the full pre-crop photo so the border can be customised later
-        if let original, let data = original.jpegData(compressionQuality: 0.9) {
+        if let original, let data = encoded?.original ?? original.jpegData(compressionQuality: 0.9) {
             try? data.write(to: originalURL(for: name))
         } else if let sibling {
             // 같은 사진에서 나온 스티커는 원본 한 장을 나눠 쓴다 (자리를 더 차지하지 않는다)
@@ -3252,12 +3262,16 @@ final class CollectionStore: ObservableObject {
                 let kept = look.cutout ? mask : nil
                 // 무엇인지 알아보고 태그를 단다 (사람 · 강아지 · 음식 …) — 나중에 태그로 모아 본다
                 let tags = pick.kind == .face ? [StickerTagger.person] : StickerTagger.tags(for: base.image)
+                // PNG · JPEG 만들기는 여기(메인 밖)서 — main.sync 안에서 하면 찍을 때마다 화면이 멈췄다
+                let encoded = (still: still.pngData(),
+                               original: sibling == nil ? shot.raw.jpegData(compressionQuality: 0.9) : nil)
+                let keptPNG = kept?.pngData()
                 let id: String = DispatchQueue.main.sync {
                     let id = self.add(still, location: location,
                                       original: sibling == nil ? shot.raw : nil, sharingOriginalOf: sibling,
-                                      cropNorm: base.cropNorm, mirrored: shot.mirrored)
+                                      cropNorm: base.cropNorm, mirrored: shot.mirrored, encoded: encoded)
                     self.recordStyle(look, for: id)
-                    if let data = kept?.pngData() { try? data.write(to: self.cutURL(for: id), options: .atomic) }
+                    if let data = keptPNG { try? data.write(to: self.cutURL(for: id), options: .atomic) }
                     self.setTags(tags, for: id, sync: false)
                     return id
                 }
@@ -3277,8 +3291,9 @@ final class CollectionStore: ObservableObject {
                 }
                 guard master.count > 1 else { continue }
                 let clip = item.style.moving ? Self.clipLook(master, style: item.style, mask: item.mask) : []
+                let masterJPEGs = Self.encodeMaster(master)
                 DispatchQueue.main.sync {
-                    self.setMotionMaster(master, delay: delay, for: item.id)
+                    self.setMotionMaster(encoded: masterJPEGs, delay: delay, for: item.id)
                     if clip.count > 1 { self.setHotClip(clip, delay: delay, for: item.id) }
                 }
                 guard clip.count > 1, let data = APNG.encode(clip, delay: delay) else { continue }
