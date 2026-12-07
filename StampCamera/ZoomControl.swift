@@ -82,7 +82,7 @@ struct ZoomControl: View {
                 let on = stop == active
                 Text(on ? "\(ZoomScale.label(camera.zoom))×" : ZoomScale.label(stop))
                     .font(.system(size: on ? 13 : 12, weight: .bold, design: .rounded))
-                    .foregroundStyle(on ? Color.yellow : Color.white)
+                    .foregroundStyle(on ? StampPalette.finder : Color.white)
                     .frame(width: on ? 42 : 32, height: on ? 42 : 32)
                     .background(Circle().fill(.black.opacity(0.45)))
                     .contentShape(Circle())
@@ -182,10 +182,10 @@ private struct ZoomDial: View {
             var needle = Path()
             needle.move(to: CGPoint(x: center.x, y: center.y - radius - 4))
             needle.addLine(to: CGPoint(x: center.x, y: center.y - radius + 18))
-            ctx.stroke(needle, with: .color(.yellow), style: StrokeStyle(lineWidth: 3, lineCap: .round))
+            ctx.stroke(needle, with: .color(StampPalette.finder), style: StrokeStyle(lineWidth: 3, lineCap: .round))
             ctx.draw(Text("\(ZoomScale.label(zoom))×")
                 .font(.system(size: 15, weight: .heavy, design: .rounded))
-                .foregroundColor(.yellow), at: CGPoint(x: center.x, y: center.y - radius + 50))
+                .foregroundColor(StampPalette.finder), at: CGPoint(x: center.x, y: center.y - radius + 50))
         }
         .clipped()
         .allowsHitTesting(true)

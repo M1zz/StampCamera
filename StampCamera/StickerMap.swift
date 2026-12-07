@@ -88,7 +88,7 @@ struct StickerMapView: View {
                     .font(.caption2.weight(.bold))
                     .foregroundStyle(.white)
                     .padding(.horizontal, 6).padding(.vertical, 2)
-                    .background(Capsule().fill(Color.green))
+                    .background(Capsule().fill(StampPalette.green))
                     .offset(x: 8, y: -6)
             }
         }

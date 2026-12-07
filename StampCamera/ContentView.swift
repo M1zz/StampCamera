@@ -1083,7 +1083,7 @@ struct AlbumBookCover: View {
                         .font(.system(size: 10, weight: .bold, design: .rounded))
                         .foregroundStyle(.white)
                         .padding(.horizontal, 7).padding(.vertical, 3)
-                        .background(Capsule().fill(Color(hex: 0xE8504E)))
+                        .background(Capsule().fill(StampPalette.ink))
                         .padding(7)
                 }
             }
@@ -1514,7 +1514,7 @@ struct AlbumPageView: View {
                                     .frame(width: 46, height: 58)
                                     .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
                                     .overlay(RoundedRectangle(cornerRadius: 8, style: .continuous)
-                                        .strokeBorder(style == background ? Color(hex: 0xF2B23B) : .white.opacity(0.25),
+                                        .strokeBorder(style == background ? StampPalette.gold : .white.opacity(0.25),
                                                       lineWidth: style == background ? 2.5 : 1))
                                     .overlay(alignment: .topTrailing) {
                                         if !open { PlanLockBadge(feature: .papers).padding(2) }
@@ -1668,7 +1668,7 @@ struct AlbumPageView: View {
                         .font(.system(size: 7, weight: .black, design: .rounded))
                         .foregroundStyle(.white)
                         .padding(.horizontal, 4).padding(.vertical, 2)
-                        .background(Capsule().fill(Color(hex: 0xE8504E)))
+                        .background(Capsule().fill(StampPalette.ink))
                         .offset(x: -3, y: -5)
                 }
             }
@@ -1686,7 +1686,7 @@ struct AlbumPageView: View {
                 if moves && badges {
                     Image(systemName: "livephoto")
                         .font(.system(size: 9, weight: .bold))
-                        .foregroundStyle(Color(hex: 0xFFD60A))
+                        .foregroundStyle(StampPalette.finder)
                         .padding(3)
                         .background(Circle().fill(.black.opacity(0.55)))
                         .offset(x: -2, y: 3)
@@ -1703,7 +1703,7 @@ struct AlbumPageView: View {
                     if selecting {
                         Image(systemName: isTicked ? "checkmark.circle.fill" : "circle")
                             .font(.system(size: 19, weight: .semibold))
-                            .foregroundStyle(isTicked ? Color(hex: 0xF2B23B) : .white.opacity(0.65))
+                            .foregroundStyle(isTicked ? StampPalette.gold : .white.opacity(0.65))
                             .background(Circle().fill(.black.opacity(0.45)).padding(1))
                             .padding(3)
                     }
@@ -1843,7 +1843,7 @@ struct AlbumPageView: View {
                 if gold {
                     Image(systemName: "crown.fill")
                         .font(.system(size: 9, weight: .bold))
-                        .foregroundStyle(Color(hex: 0xB8842B))
+                        .foregroundStyle(StampPalette.crown)
                         .padding(3)
                         .background(Circle().fill(Color(hex: 0xF6DE9A)))
                         .offset(y: -9)
@@ -1912,7 +1912,7 @@ struct AlbumPageView: View {
                     Label("여기에 담기", systemImage: "tray.and.arrow.down")
                 }
                 .buttonStyle(.borderedProminent)
-                .tint(Color(hex: 0xE8504E))
+                .tint(StampPalette.ink)
                 .padding(.top, 4)
             }
         }
@@ -4180,7 +4180,7 @@ struct PrintGuideView: View {
     @ObservedObject private var plans = PunchingPlans.shared
     @State private var paywallFeature: PlanFeature?
 
-    private let gold = Color(hex: 0xF2B23B)
+    private let gold = StampPalette.gold
     private let paper = Color.white.opacity(0.07)
 
     var body: some View {
@@ -4236,7 +4236,7 @@ struct PrintGuideView: View {
                     .frame(maxWidth: .infinity, minHeight: 32)
             }
             .buttonStyle(.borderedProminent)
-            .tint(Color(hex: 0xE8504E))
+            .tint(StampPalette.ink)
             .controlSize(.large)
             .padding(.top, 6)
         }
@@ -4391,7 +4391,7 @@ private struct PrimaryButton: ButtonStyle {
             .scaledFont(15, weight: .semibold, design: .rounded)
             .foregroundStyle(.white)
             .padding(.horizontal, 24).padding(.vertical, 13)
-            .background(Color(hex: 0xE8504E), in: Capsule())
+            .background(StampPalette.ink, in: Capsule())
             .opacity(configuration.isPressed ? 0.8 : 1)
     }
 }

@@ -618,7 +618,7 @@ struct SubjectPickView: View {
             let on = chosen.contains(c.id)
             Image(systemName: on ? "checkmark.circle.fill" : "circle")
                 .symbolRenderingMode(.palette)
-                .foregroundStyle(.white, on ? Color.green : Color.clear)
+                .foregroundStyle(.white, on ? StampPalette.green : Color.clear)
                 .font(.system(size: 26, weight: .semibold))
                 .shadow(color: .black.opacity(0.55), radius: 3)
                 .frame(width: 44, height: 44)
@@ -667,7 +667,7 @@ struct SubjectPickView: View {
             .font(.system(size: 26, weight: .semibold))
             .foregroundStyle(.white)
             .frame(width: 68, height: 68)
-            .background(Circle().fill(hot ? Color.red : Color.black.opacity(0.6)))
+            .background(Circle().fill(hot ? StampPalette.ink : Color.black.opacity(0.6)))
             .overlay(Circle().strokeBorder(.white.opacity(0.35), lineWidth: 1))
             .scaleEffect(hot ? 1.18 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.7), value: hot)
@@ -779,7 +779,7 @@ struct SubjectPickView: View {
             Button { uncheck(c.id) } label: {
                 Image(systemName: "checkmark.circle.fill")
                     .symbolRenderingMode(.palette)
-                    .foregroundStyle(.white, .green)
+                    .foregroundStyle(.white, StampPalette.green)
                     .font(.system(size: 32, weight: .semibold))
                     .shadow(color: .black.opacity(0.5), radius: 4)
                     .frame(width: 48, height: 48)
@@ -876,7 +876,7 @@ struct SubjectPickView: View {
             if stroke.count > 1 {
                 // 끝이 처음 자리에 닿으면 실선으로 바뀐다 — 손을 떼면 도형으로 인식한다는 뜻
                 path(stroke, size, closed: false)
-                    .stroke(closing ? Color.yellow : .white,
+                    .stroke(closing ? StampPalette.finder : .white,
                             style: StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round,
                                                dash: closing ? [] : [8, 7]))
                     .shadow(color: .black.opacity(0.4), radius: 2)
@@ -1069,7 +1069,7 @@ struct SubjectPickView: View {
                             .font(.system(size: 18, weight: .semibold))
                             .frame(width: 40, height: 38)
                             .background(Capsule().fill(Color.white.opacity(0.18)))
-                            .foregroundStyle(moving ? .yellow : .white)
+                            .foregroundStyle(moving ? StampPalette.finder : .white)
                     }
                     .accessibilityLabel("움직임")
                     .accessibilityAddTraits(moving ? .isSelected : [])
@@ -1115,7 +1115,7 @@ struct SubjectPickView: View {
             } else {
                 Image(systemName: "checkmark.circle.fill")
                     .symbolRenderingMode(.palette)
-                    .foregroundStyle(.white, .green)
+                    .foregroundStyle(.white, StampPalette.green)
                     .font(.system(size: 18))
                     .padding(4)
             }

@@ -62,7 +62,7 @@ struct FocusReticle: View {
 
     var body: some View {
         RoundedRectangle(cornerRadius: 4, style: .continuous)
-            .stroke(Color(hex: 0xFFD60A), lineWidth: 1.5)
+            .stroke(StampPalette.finder, lineWidth: 1.5)
             .frame(width: 78, height: 78)
             .scaleEffect(scale)
             .opacity(opacity)

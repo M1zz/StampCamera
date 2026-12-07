@@ -169,3 +169,20 @@ extension Color {
                   blue: Double(hex & 0xFF) / 255)
     }
 }
+
+/// 펀칭의 강조색 — 도장 잉크 · 금박 · 뷰파인더 노랑. 라이트 · 다크 · 고대비 값은 Assets 의 colorset 에.
+/// 흰 글자를 올리는 바탕(StampInk · StampGreen)은 흰 글자와 4.5:1 이상(고대비 7:1)이 되게 골랐다.
+enum StampPalette {
+    /// 도장 잉크 빨강: "모으는 중" · NEW 배지, 꽉 찬 단추 — 흰 글자의 바탕
+    static let ink = Color("StampInk")
+    /// 금박: 고른 표시 · 요금제 강조 글자
+    static let gold = Color("GoldFoil")
+    /// 금박 받침 위 왕관
+    static let crown = Color("CrownGold")
+    /// 뷰파인더 노랑: 배율 · 초점 · 움직이는 스티커 표식
+    static let finder = Color("FinderYellow")
+    /// 소인 초록: 지도 숫자 배지 · 고른 표시 — 흰 글자의 바탕
+    static let green = Color("StampGreen")
+    /// 문제가 생겼을 때의 글자
+    static let warn = Color("InkWarn")
+}

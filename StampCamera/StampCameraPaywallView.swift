@@ -33,8 +33,8 @@ struct PaywallView: View {
     @State private var loading = true
     @State private var redeemingCode = false
 
-    private let gold = Color(hex: 0xF2B23B)
-    private let red = Color(hex: 0xE8504E)
+    private let gold = StampPalette.gold
+    private let red = StampPalette.ink
     private let surface = Color.white.opacity(0.07)
 
     var body: some View {
@@ -49,7 +49,7 @@ struct PaywallView: View {
                     if let message = plans.store.lastError, !plans.store.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .font(.body)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(StampPalette.warn)
                     }
                     legal
                 }
