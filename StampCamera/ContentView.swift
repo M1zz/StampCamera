@@ -129,6 +129,16 @@ struct ContentView: View {
     @State private var focusPoint: CGPoint?
     @State private var focusTapID = 0
 
+    // 첫 실행 안내 (OnboardingView). 새로 깐 사람에게만 — 카메라를 한 번이라도 물어본 사람은 이미 쓰던 사람이다.
+    @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+    @State private var showOnboarding = false
+    /// 카메라 · 위치 권한은 안내가 끝난 뒤 한 번만 묻는다.
+    @State private var cameraAsked = false
+    /// 지금 고르는 사진이 사진 앱에서 온 것 — 움직임을 기다리지 않는다.
+    @State private var shotFromLibrary = false
+    /// 안내에서 고른 사진을 여는 중
+    @State private var openingLibraryPhoto = false
+
     var body: some View {
         // 아이폰 듀오를 펴면 아래(가로면 왼쪽)에 카메라, 위(오른쪽)에 지금 담기는 수집함이 선다.
         // 뜯은 스티커가 접힌 선 너머 수집함에 바로 꽂힌다. 접혀 있으면 카메라만, 지금 화면 그대로.
@@ -145,14 +155,30 @@ struct ContentView: View {
             if ScreenshotScene.isActive {
                 camera.isAuthorized = true
                 await openScreenshotScene()
-                return
             }
             #endif
+        }
+        // 권한은 안내가 끝나고, 안내에서 고른 사진을 다 고른 뒤에 묻는다
+        .task(id: cameraOnHold) {
+            guard !screenshotMode, !cameraOnHold, !cameraAsked else { return }
+            cameraAsked = true
             await camera.requestAccess()
+            location.start()
         }
         // 움직임이 깨진 스티커는 열 때 조용히 바로잡는다 (예전 '스티커 점검')
         .task { collection.repairBrokenMotion() }
-        .onAppear { location.start() }
+        .onAppear(perform: decideOnboarding)
+        .overlay {
+            if showOnboarding {
+                OnboardingView(onFinish: { photo in
+                    if let photo { pickFromLibrary(photo) }
+                    closeOnboarding()
+                }, onSkip: closeOnboarding)
+                .transition(.opacity)
+            }
+        }
+        // 안내 중에 스티커가 들어오거나(받은 묶음) 카메라를 부르면 안내를 접는다
+        .onChange(of: collection.stamps.isEmpty) { _, empty in if !empty, showOnboarding { closeOnboarding() } }
         .onChange(of: camera.capturedImage) { _, newValue in handleCapture(newValue) }
         // 움직임이 도착하면 바로 손떨림을 잡아 둔다 (고르는 화면 · 담기가 같은 것을 쓴다)
         .onChange(of: camera.capturedLiveFrames) { _, frames in
@@ -193,6 +219,7 @@ struct ContentView: View {
             Text(receiveError ?? "")
         }
         .onChange(of: router.cameraRequestID) { _, _ in
+            if showOnboarding { closeOnboarding() }
             showCollection = false
             editTarget = nil
             showNewAlbum = false
@@ -566,6 +593,48 @@ struct ContentView: View {
             }
     }
 
+    // MARK: - Onboarding
+
+    /// 새로 깐 사람에게만 안내를 띄운다. 카메라를 이미 물어봤거나 스티커가 있으면 쓰던 사람 — 본 것으로 적는다.
+    private func decideOnboarding() {
+        #if DEBUG
+        // `-ForceOnboarding`: 쓰던 사람이어도 안내를 띄운다. 출시 빌드에는 없다.
+        if ProcessInfo.processInfo.arguments.contains("-ForceOnboarding") {
+            hasSeenOnboarding = false
+            showOnboarding = true
+            return
+        }
+        #endif
+        guard !hasSeenOnboarding, !screenshotMode else { return }
+        if AVCaptureDevice.authorizationStatus(for: .video) != .notDetermined || !collection.stamps.isEmpty {
+            hasSeenOnboarding = true
+        } else {
+            showOnboarding = true
+        }
+    }
+
+    /// 안내가 떠 있거나, 안내에서 고른 사진을 고르는 동안엔 권한 창을 띄우지 않는다.
+    private var cameraOnHold: Bool { !hasSeenOnboarding || shot != nil || openingLibraryPhoto }
+
+    private func closeOnboarding() {
+        hasSeenOnboarding = true
+        withAnimation(.easeOut(duration: 0.25)) { showOnboarding = false }
+    }
+
+    /// 안내 마지막에 고른 사진 — 찍은 사진과 같은 화면에서 스티커로 만들 것을 고른다.
+    private func pickFromLibrary(_ photo: UIImage) {
+        openingLibraryPhoto = true
+        DispatchQueue.global(qos: .userInitiated).async {
+            let made = PhotoShot.make(photo: photo)
+            DispatchQueue.main.async {
+                openingLibraryPhoto = false
+                steadyMotion = nil
+                shotFromLibrary = made != nil
+                withAnimation(.easeOut(duration: 0.18)) { shot = made }
+            }
+        }
+    }
+
     private var screenshotMode: Bool {
         #if DEBUG
         ScreenshotScene.isActive
@@ -694,6 +763,7 @@ struct ContentView: View {
             DispatchQueue.main.async {
                 guard captureToken == token else { return }      // 그새 다시 찍었다
                 captureInFlight = false
+                shotFromLibrary = false
                 withAnimation(.easeOut(duration: 0.18)) { shot = made }
             }
         }
@@ -706,7 +776,7 @@ struct ContentView: View {
         let style = StampStyle.make(moving: moving, cutout: true)
         let here = location.current
         // 움직임 프레임은 셔터 뒤 1초 남짓 지나 도착한다 — 아직이면 잠깐 기다린다
-        let wait: Double = steadyMotion == nil ? 1.6 : 0
+        let wait: Double = steadyMotion == nil && !shotFromLibrary ? 1.6 : 0
         DispatchQueue.main.asyncAfter(deadline: .now() + wait) {
             // 멈춘 스티커로 담아도 움직임 원본은 함께 남긴다 — 나중에 상세에서 움직이게 바꿀 수 있게
             let motion = steadyMotion.map { (frames: $0, seconds: camera.capturedLiveSeconds) }

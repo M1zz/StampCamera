@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0B0A4D1E0000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A4D1E0000000000000002 /* OnboardingView.swift */; };
 		0BF9EE86DD4E4E2CA0D87FB4 /* StampCameraPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E45EA9F51C24349B3B8AB2B /* StampCameraPaywallView.swift */; };
 		7C3A1E5D9B2F4A6088D1E0C1 /* SubscriptionLegalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C3A1E5D9B2F4A6088D1E0C2 /* SubscriptionLegalLinks.swift */; };
 		40E58A169ED943D1A55796C3 /* StampCameraRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = B735CDBCCAAB48BFB0A4DE64 /* StampCameraRoadmap.swift */; };
@@ -90,6 +91,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		0B0A4D1E0000000000000002 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		586C02912FDB119500D2A003 /* Stickers.xcstickers */ = {isa = PBXFileReference; lastKnownFileType = folder.stickers; name = Stickers.xcstickers; path = "sticker StickerPackExtension/Stickers.xcstickers"; sourceTree = "<group>"; };
 		586C029F2FDB11C300D2A003 /* sticker.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = sticker.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		586C02A12FDB11C300D2A003 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
@@ -244,6 +246,7 @@
 				B735CDBCCAAB48BFB0A4DE64 /* StampCameraRoadmap.swift */,
 				E6120DBF3C192E243A33504F /* StampCameraSupportView.swift */,
 				5C5C0A12D3B04E6F9A1B2C02 /* ScreenshotScene.swift */,
+				0B0A4D1E0000000000000002 /* OnboardingView.swift */,
 				FD0EC3BD71B8807C81EF74EE /* Localizable.xcstrings */,
 				7A1C0DE10000000000000001 /* InfoPlist.xcstrings */,
 				62C9E3B6DD32B67EBBA5A56B /* AppShortcuts.xcstrings */,
@@ -510,6 +513,7 @@
 				40E58A169ED943D1A55796C3 /* StampCameraRoadmap.swift in Sources */,
 				F73CBCCDCA180CAC44AEE8CC /* StampCameraSupportView.swift in Sources */,
 				5C5C0A11D3B04E6F9A1B2C01 /* ScreenshotScene.swift in Sources */,
+				0B0A4D1E0000000000000001 /* OnboardingView.swift in Sources */,
 				A1000018 /* CameraLaunchRouter.swift in Sources */,
 				A1000019 /* OpenKkukCameraIntent.swift in Sources */,
 			);
