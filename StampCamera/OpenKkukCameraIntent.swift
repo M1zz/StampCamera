@@ -12,6 +12,9 @@
 
 import AppIntents
 import CoreSpotlight
+import CoreTransferable
+import UIKit
+import UniformTypeIdentifiers
 
 struct OpenKkukCameraIntent: AppIntent {
     static let title: LocalizedStringResource = "펀칭 카메라 열기"
@@ -43,6 +46,31 @@ struct KkukAppShortcuts: AppShortcutsProvider {
             shortTitle: "카메라 열기",
             systemImageName: "camera.fill"
         )
+        AppShortcut(
+            intent: CopyLatestStickerIntent(),
+            phrases: [
+                "\(.applicationName) 마지막 스티커 복사해줘",
+                "\(.applicationName) 최근 스티커"
+            ],
+            shortTitle: "최근 스티커",
+            systemImageName: "doc.on.doc"
+        )
+        AppShortcut(
+            intent: FindStickersIntent(),
+            phrases: [
+                "\(.applicationName)에서 스티커 찾아줘"
+            ],
+            shortTitle: "스티커 찾기",
+            systemImageName: "magnifyingglass"
+        )
+        AppShortcut(
+            intent: OpenStampIntent(),
+            phrases: [
+                "\(.applicationName)에서 \(\.$target) 열어줘"
+            ],
+            shortTitle: "스티커 열기",
+            systemImageName: "seal"
+        )
     }
 }
 
@@ -70,6 +98,14 @@ struct StampEntity: AppEntity {
         let title = caption.isEmpty ? createdAt.formatted(date: .abbreviated, time: .omitted) : caption
         let subtitle = [album, place].filter { !$0.isEmpty }.joined(separator: " · ")
         return DisplayRepresentation(title: "\(title)", subtitle: "\(subtitle)", image: .init(url: imageURL))
+    }
+}
+
+/// 단축어에서 다음 동작으로 넘기면 스티커 그림(PNG)이, 글을 받는 동작이면 적어 둔 글귀가 간다.
+extension StampEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        FileRepresentation(exportedContentType: .png) { SentTransferredFile($0.imageURL) }
+        ProxyRepresentation(exporting: \.caption)
     }
 }
 
@@ -164,9 +200,81 @@ enum StampLibrary {
 
     /// 앱을 열 때와 뒤로 보낼 때 부른다. 지운 스티커가 남지 않게 통째로 다시 싣는다.
     static func reindex() async {
+        // "펀칭에서 <스티커> 열어줘" 의 스티커 이름을 Siri 가 새로 알게 한다.
+        KkukAppShortcuts.updateAppShortcutParameters()
         guard #available(iOS 18.0, *) else { return }
         let index = CSSearchableIndex.default()
         try? await index.deleteAppEntities(ofType: StampEntity.self)
         try? await index.indexAppEntities(all())
+    }
+}
+
+// MARK: - 최근 스티커 · 스티커 찾기 · 카메라 자리
+//
+// "펀칭 마지막 스티커 복사해줘" — 앱을 열지 않고 가장 최근 스티커를 복사하고 그림(PNG 파일)으로 돌려준다.
+// "펀칭에서 스티커 찾아줘" — 글귀 · 수집함 · 장소로 찾아 스티커 목록으로 돌려준다.
+// 뜯기 · 담기 · 복사 · 보내기는 무료 칸이라 잠그지 않는다(StampCameraPlans.swift).
+
+enum StampIntentError: Error, CustomLocalizedStringResourceConvertible {
+    case noSticker
+
+    var localizedStringResource: LocalizedStringResource {
+        LocalizedStringResource("아직 뜯은 스티커가 없어요.", comment: "Siri: no sticker collected yet")
+    }
+}
+
+/// 가장 최근 스티커를 복사하고 돌려준다. 움직이는 스티커도 멈춘 그림(PNG)으로 간다.
+struct CopyLatestStickerIntent: AppIntent {
+    static let title = LocalizedStringResource("최근 스티커 복사", comment: "Siri: copy the most recent sticker")
+    static let description = IntentDescription(
+        LocalizedStringResource("가장 최근에 뜯은 스티커를 복사하고 다음 동작에 그림으로 넘깁니다.", comment: "Siri: copy latest sticker description")
+    )
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<IntentFile> & ProvidesDialog {
+        guard let latest = StampLibrary.all().last,
+              let data = try? Data(contentsOf: latest.imageURL) else { throw StampIntentError.noSticker }
+        UIPasteboard.general.setData(data, forPasteboardType: UTType.png.identifier)
+        let file = IntentFile(data: data, filename: latest.imageURL.lastPathComponent, type: .png)
+        return .result(value: file, dialog: IntentDialog(LocalizedStringResource(
+            "가장 최근 스티커를 복사했어요. 붙여 넣으면 돼요.", comment: "Siri: latest sticker copied")))
+    }
+}
+
+/// 글귀 · 수집함 이름 · 장소로 스티커를 찾는다.
+struct FindStickersIntent: AppIntent {
+    static let title = LocalizedStringResource("스티커 찾기", comment: "Siri: find stickers by a word")
+    static let description = IntentDescription(
+        LocalizedStringResource("적어 둔 글귀, 수집함 이름, 장소에서 스티커를 찾습니다.", comment: "Siri: find stickers description")
+    )
+
+    @Parameter(title: LocalizedStringResource("찾을 말", comment: "Siri: search word parameter"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("어떤 말로 찾을까요?", comment: "Siri: ask what to search")))
+    var query: String
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$query) 스티커 찾기")
+    }
+
+    func perform() async throws -> some IntentResult & ReturnsValue<[StampEntity]> & ProvidesDialog {
+        let found = Array(try await StampQuery().entities(matching: query).reversed())   // 최근 것부터
+        let dialog = found.isEmpty
+            ? IntentDialog(LocalizedStringResource("‘\(query)’ 스티커가 없어요.", comment: "Siri: no sticker found. Argument is the search word"))
+            : IntentDialog(LocalizedStringResource("‘\(query)’ 스티커: \(found.count)장.", comment: "Siri: stickers found. Arguments: search word, count"))
+        return .result(value: found, dialog: dialog)
+    }
+}
+
+/// 시스템이 '카메라 앱' 으로 부르는 자리(동작 버튼 · 카메라 컨트롤)에 펀칭 카메라를 알린다.
+/// 단축어 목록에는 '펀칭 카메라 열기' 하나만 보이게 숨긴다.
+/// Apple 의 카메라 스키마(.camera.startCapture)는 촬영 모드 · 렌즈를 받아야 해서 맞지 않아 쓰지 않는다.
+struct StartPunchCaptureIntent: CameraCaptureIntent {
+    static let title = LocalizedStringResource("펀칭 카메라 열기", comment: "Siri: open the punching camera")
+    static let isDiscoverable = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult {
+        CameraLaunchRouter.shared.requestCamera()
+        return .result()
     }
 }
