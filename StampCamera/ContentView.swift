@@ -583,7 +583,7 @@ struct ContentView: View {
         switch scene {
         case "reveal": revealID = first
         case "detail": editTarget = EditTarget(id: first)
-        case "album", "arrange", "tags", "map": showCollection = true
+        case "album", "arrange", "tags", "map", "find": showCollection = true
         case "settings", "paywall": showSupport = true   // paywall: 설정이 열리며 요금제를 잇달아 연다
         case "pick":
             // 고르는 화면 (시뮬레이터는 대상을 찾지 못하므로 "사진 그대로"와 직접 그리기만 보인다)
@@ -792,8 +792,9 @@ struct CollectionView: View {
             : UserDefaults.standard.string(forKey: "lastVisitedAlbum") ?? ""
         _path = State(initialValue: (!last.isEmpty && collection.albums.contains(last)) ? [last] : [])
         #if DEBUG
-        if ["tags", "map"].contains(ScreenshotScene.scene ?? "") { _path = State(initialValue: []) }
+        if ["tags", "map", "find"].contains(ScreenshotScene.scene ?? "") { _path = State(initialValue: []) }
         _showMap = State(initialValue: ScreenshotScene.scene == "map")
+        _showSearch = State(initialValue: ScreenshotScene.scene == "find")
         #endif
     }
 
@@ -808,26 +809,32 @@ struct CollectionView: View {
     @State private var importShot: PhotoShot?
     @State private var photoItem: PhotosPickerItem?
 
+    /// 새 짜임(문구점 스티커 걸이) 미리 써 보기. 설정 ▸ 앞으로 만들 기능의 스위치이고 기본은 꺼짐이다.
+    /// 모두에게 낼 때 이 스위치와 `legacy…` 조각, `LegacySearchBar`, `AlbumBookCover` 를 지운다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+    // 새 짜임: 돋보기를 눌렀을 때만 찾기 칸과 태그가 나온다. 사진 고르기는 더하기 안에서 연다.
+    @State private var showSearch = false
+    @FocusState private var searchFocused: Bool
+    @State private var showPhotoPicker = false
+
     private let columns = [GridItem(.adaptive(minimum: 150), spacing: 18)]
 
     var body: some View {
         NavigationStack(path: $path) {
             ScrollView {
-                // 모은 스티커를 둘러보는 자리. 숫자가 쌓였을 때만, 드물게 응원을 부탁한다 (모달 아님)
-                if searchQuery.isEmpty {
-                    LeeoTipAskSlot<StampCameraSpec>(tipJar: StampCameraSpec.tipJar,
-                                                    reached: StampCameraTipMoments.reached(punchedCount: collection.stamps.count))
-                        .padding([.horizontal, .top], 20)
-                    tagShelf
-                    albumShelf
-                } else {
-                    searchResults
-                }
+                if newDesign { rackContent } else { legacyContent }
             }
             .background(Color(hex: 0x141210).ignoresSafeArea())
             // 한 마디 · 장소 · 수집함 · 날짜 · 스티커 글자로 찾기 — 사진 앱 스티커엔 없는 검색
-            .searchable(text: $searchQuery, placement: .navigationBarDrawer(displayMode: .automatic),
-                        prompt: Text("한 마디, 장소, 날짜로 찾기"))
+            .modifier(LegacySearchBar(on: !newDesign, text: $searchQuery))
+            .safeAreaInset(edge: .bottom) {
+                if newDesign, !showSearch {
+                    Button("지도에서 보기") { showMap = true }
+                        .buttonStyle(RackOutlineButton())
+                        .padding(.horizontal, 20).padding(.vertical, 10)
+                        .background(RackPalette.wall)
+                }
+            }
             .sheet(item: $searchTarget) { target in
                 NavigationStack { StampDetailView(collection: collection, stampID: target.id) }
             }
@@ -851,28 +858,11 @@ struct CollectionView: View {
                 // 두 동작을 한 항목 안에 나란히 둬서 시스템이 '...'로 접지
                 // 않고 항상 펼쳐 보이게 한다: 새 수집함 · 사진 가져오기
                 ToolbarItem(placement: .topBarTrailing) {
-                    HStack(spacing: 18) {
-                        Button { showMap = true } label: {
-                            Image(systemName: "map")
-                        }
-                        .accessibilityLabel("지도")
-                        Button {
-                            if plans.canCreateAlbum(having: collection.albums.count) {
-                                newAlbumName = ""; showNewAlbum = true
-                            } else {
-                                paywallFeature = .albums
-                            }
-                        } label: {
-                            Image(systemName: "plus")
-                        }
-                        .accessibilityLabel("새 수집함")
-                        PhotosPicker(selection: $photoItem, matching: .images, photoLibrary: .shared()) {
-                            Image(systemName: "photo.badge.plus")
-                        }
-                        .accessibilityLabel("사진에서 가져오기")
-                    }
+                    if newDesign { rackActions } else { legacyActions }
                 }
             }
+            .photosPicker(isPresented: $showPhotoPicker, selection: $photoItem,
+                          matching: .images, photoLibrary: .shared())
             .alert("새 수집함", isPresented: $showNewAlbum) {
                 TextField("수집함 이름", text: $newAlbumName)
                 Button("취소", role: .cancel) { }
@@ -905,6 +895,111 @@ struct CollectionView: View {
     private var topIsLightPaper: Bool {
         guard let album = path.last else { return false }
         return collection.count(in: album) > 0 && !collection.backgroundStyle(of: album).isDark
+    }
+
+    /// 새 수집함 이름을 묻는다. 무료 한도를 넘으면 요금제를 보여 준다.
+    private func startNewAlbum() {
+        if plans.canCreateAlbum(having: collection.albums.count) {
+            newAlbumName = ""; showNewAlbum = true
+        } else {
+            paywallFeature = .albums
+        }
+    }
+
+    // MARK: 지금 짜임 (스위치가 꺼진 기본)
+
+    @ViewBuilder
+    private var legacyContent: some View {
+        // 모은 스티커를 둘러보는 자리. 숫자가 쌓였을 때만, 드물게 응원을 부탁한다 (모달 아님)
+        if searchQuery.isEmpty {
+            tipSlot
+            tagShelf
+            albumShelf
+        } else {
+            searchResults
+        }
+    }
+
+    private var tipSlot: some View {
+        LeeoTipAskSlot<StampCameraSpec>(tipJar: StampCameraSpec.tipJar,
+                                        reached: StampCameraTipMoments.reached(punchedCount: collection.stamps.count))
+            .padding([.horizontal, .top], 20)
+    }
+
+    private var legacyActions: some View {
+        HStack(spacing: 18) {
+            Button { showMap = true } label: {
+                Image(systemName: "map")
+            }
+            .accessibilityLabel("지도")
+            Button { startNewAlbum() } label: {
+                Image(systemName: "plus")
+            }
+            .accessibilityLabel("새 수집함")
+            PhotosPicker(selection: $photoItem, matching: .images, photoLibrary: .shared()) {
+                Image(systemName: "photo.badge.plus")
+            }
+            .accessibilityLabel("사진에서 가져오기")
+        }
+    }
+
+    // MARK: 새 짜임 (문구점 스티커 걸이)
+
+    @ViewBuilder
+    private var rackContent: some View {
+        if showSearch {
+            RackSearchField(text: $searchQuery, focused: $searchFocused)
+                .padding([.horizontal, .top], 20)
+                .onAppear { searchFocused = true }
+        }
+        if searchQuery.isEmpty {
+            if showSearch { tagShelf } else { tipSlot }
+            rackShelf
+        } else {
+            searchResults
+        }
+    }
+
+    /// 단추 둘: 돋보기(찾기와 태그를 폈다 접는다)와 더하기(새 수집함 · 사진에서 가져오기).
+    private var rackActions: some View {
+        HStack(spacing: 18) {
+            Button {
+                showSearch.toggle()
+                if !showSearch { searchQuery = ""; searchFocused = false }
+            } label: {
+                Image(systemName: "magnifyingglass")
+            }
+            .accessibilityLabel("스티커 찾기")
+            .accessibilityAddTraits(showSearch ? .isSelected : [])
+            Menu {
+                Button { startNewAlbum() } label: {
+                    Label("새 수집함", systemImage: "plus.rectangle.on.rectangle")
+                }
+                Button { showPhotoPicker = true } label: {
+                    Label("사진에서 가져오기", systemImage: "photo.badge.plus")
+                }
+            } label: {
+                Image(systemName: "plus")
+            }
+            .accessibilityLabel("추가")
+        }
+    }
+
+    private var rackShelf: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
+            ForEach(collection.albums, id: \.self) { album in
+                NavigationLink(value: album) {
+                    StickerPackCard(name: album,
+                                    count: collection.count(in: album),
+                                    active: album == collection.activeAlbum,
+                                    stickers: collection.stamps(in: album).prefix(6).map(\.image))
+                }
+                .buttonStyle(.plain)
+            }
+            Button { startNewAlbum() } label: { NewPackCell() }
+                .buttonStyle(.plain)
+        }
+        .padding(20)
     }
 
     /// Loads the chosen library photo and files it straight away.
@@ -1020,6 +1115,21 @@ struct CollectionView: View {
             }
         }
         .padding(20)
+    }
+}
+
+/// 지금 짜임의 찾기 칸: 제목 아래에 늘 펴져 있다. 새 짜임은 돋보기 뒤로 접어 이 칸을 쓰지 않는다.
+private struct LegacySearchBar: ViewModifier {
+    let on: Bool
+    @Binding var text: String
+
+    func body(content: Content) -> some View {
+        if on {
+            content.searchable(text: $text, placement: .navigationBarDrawer(displayMode: .automatic),
+                               prompt: Text("한 마디, 장소, 날짜로 찾기"))
+        } else {
+            content
+        }
     }
 }
 

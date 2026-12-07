@@ -9,6 +9,7 @@
 //    -ScreenshotSeed <폴더>    폴더의 사진(이름순)을 기본 모양 스티커로 담는다.
 //                             파일 이름 앞 "a-" / "b-" … 는 담을 수집함을 고른다(아래 albums).
 //    -ScreenshotScene <장면>  camera · pick · album · tags · map · detail · arrange · settings
+//                             find = 새 수집함 짜임에서 돋보기를 누른 모습 (-leeo.preview.design.new YES 와 함께)
 //
 //  scripts/capture_screenshots.sh 가 이 둘로 docs/screenshots/raw/<언어>/ 를 다시 찍는다.
 //  수집함 이름 · 한 줄 기록 · 장소는 앱 언어를 따른다(SeedText).

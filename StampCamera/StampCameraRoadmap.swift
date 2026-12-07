@@ -17,6 +17,8 @@ import LeeoKit
 
 extension StampCameraSpec {
     static var roadmap: [LeeoRoadmapItem] {[
+        // 새 수집함 짜임(문구점 스티커 걸이) 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 legacy… 조각을 지운다.
+        .newDesign(),
         // MARK: 다음에 만들어요
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: better VoiceOver support"),
