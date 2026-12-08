@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+처음 열면 스티커 만드는 법을 직접 해 볼 수 있어요
+Siri와 단축어로 최근 스티커를 바로 복사해요
+수집함이 멈춤 없이 더 부드럽게 열려요
+색이 더 또렷해져 보기 편해졌어요
+
+### App Store (English)
+
+New first-run guide: make a sticker
+Copy your latest sticker with Siri
+Collections open smoothly, no freezes
+Clearer colors that are easier to see
+
+### App Store (en-GB)
+
+New first-run guide: make a sticker
+Copy your latest sticker with Siri
+Collections open smoothly, no freezes
+Clearer colours that are easier to see
+
+### App Store (zh-Hans)
+
+首次打开时可以亲手试做贴纸
+用 Siri 和快捷指令拷贝最近的贴纸
+收藏册打开更流畅，不再卡顿
+颜色更清晰，看起来更舒服
+
+### App Store (zh-Hant)
+
+首次開啟時可以親手試做貼圖
+用 Siri 和捷徑拷貝最近的貼圖
+收藏冊開啟更順暢，不再卡頓
+顏色更清晰，看起來更舒服
+
+### App Store (Japanese)
+
+初回起動時にステッカー作りを体験できます
+Siriとショートカットで最新のステッカーをコピー
+コレクションが止まらずなめらかに開きます
+色がはっきりして見やすくなりました
+
+### App Store (Russian)
+
+Новый старт: сделайте первый стикер
+Копируйте последний стикер через Siri
+Коллекции открываются без зависаний
+Цвета стали чётче и приятнее для глаз
+
+### App Store (Spanish)
+
+Guía inicial: crea tu primer sticker
+Copia tu último sticker con Siri
+Las colecciones se abren sin bloqueos
+Colores más nítidos y fáciles de ver
+
+### App Store (German)
+
+Neu beim ersten Start: Sticker probieren
+Letzten Sticker mit Siri kopieren
+Sammlungen öffnen sich ohne Hänger
+Klarere Farben, besser erkennbar
+
+### App Store (French)
+
+Premier lancement : créez un autocollant
+Copiez le dernier autocollant avec Siri
+Les collections s’ouvrent sans blocage
+Des couleurs plus nettes et lisibles
+
+### App Store (Italian)
+
+Primo avvio: prova a creare un adesivo
+Copia l’ultimo adesivo con Siri
+Le raccolte si aprono senza blocchi
+Colori più nitidi e facili da leggere
+
+### App Store (pt-BR)
+
+Guia inicial: crie seu primeiro adesivo
+Copie o último adesivo com a Siri
+As coleções abrem sem travar
+Cores mais nítidas e fáceis de ver
+
+### App Store (Thai)
+
+เปิดครั้งแรกได้ลองทำสติกเกอร์ด้วยตัวเอง
+คัดลอกสติกเกอร์ล่าสุดด้วย Siri
+เปิดคอลเลกชันได้ลื่นไหล ไม่ค้าง
+สีคมชัดขึ้น ดูสบายตากว่าเดิม
+
+### App Store (Vietnamese)
+
+Lần đầu mở: tự tay thử tạo nhãn dán
+Sao chép nhãn dán mới nhất bằng Siri
+Bộ sưu tập mở mượt, không còn bị đứng
+Màu sắc rõ hơn, dễ nhìn hơn
+
+### App Store (Czech)
+
+Při prvním spuštění si zkuste samolepku
+Zkopírujte poslední samolepku přes Siri
+Sbírky se otevírají plynule
+Jasnější a lépe čitelné barvy
+
+### App Store (Danish)
+
+Første gang: lav dit eget klistermærke
+Kopier dit nyeste klistermærke med Siri
+Samlinger åbner uden at hænge
+Tydeligere farver, der er lettere at se
+
+### App Store (Greek)
+
+Πρώτο άνοιγμα: φτιάξτε ένα αυτοκόλλητο
+Αντιγράψτε το νέο αυτοκόλλητο με Siri
+Οι συλλογές ανοίγουν χωρίς κολλήματα
+Πιο καθαρά και ευανάγνωστα χρώματα
+
+### App Store (Finnish)
+
+Ensimmäisellä kerralla: kokeile tarraa
+Kopioi uusin tarra Sirillä
+Kokoelmat avautuvat sujuvasti
+Selkeämmät, helpommin erottuvat värit
+
+### App Store (Indonesian)
+
+Panduan awal: coba buat stiker pertamamu
+Salin stiker terbaru dengan Siri
+Koleksi terbuka lancar tanpa macet
+Warna lebih jelas dan nyaman dilihat
+
+### App Store (Norwegian)
+
+Første gang: prøv å lage et klistremerke
+Kopier det nyeste klistremerket med Siri
+Samlinger åpnes uten å henge
+Tydeligere farger som er lettere å se
+
+### App Store (Dutch)
+
+Eerste keer: maak zelf een sticker
+Kopieer je nieuwste sticker met Siri
+Verzamelingen openen zonder haperen
+Duidelijkere kleuren, prettiger te zien
+
+### App Store (Polish)
+
+Pierwsze uruchomienie: zrób naklejkę
+Skopiuj ostatnią naklejkę przez Siri
+Kolekcje otwierają się bez zacięć
+Wyraźniejsze, czytelniejsze kolory
+
+### App Store (Swedish)
+
+Ny start: gör ditt första klistermärke
+Kopiera senaste klistermärket med Siri
+Samlingar öppnas utan att hänga sig
+Tydligare färger som är lättare att se
+
+### App Store (Turkish)
+
+İlk açılışta çıkartma yapmayı deneyin
+Son çıkartmanızı Siri ile kopyalayın
+Koleksiyonlar takılmadan açılır
+Daha net, gözü yormayan renkler
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)
