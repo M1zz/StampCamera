@@ -2108,6 +2108,8 @@ struct StampStylePicker: View {
     let stampID: String
     /// dark = over the reveal's dimmed glass; light = on parchment.
     var dark = true
+    /// 상세 시트의 종이 위. 종이는 기기 밝기를 따르므로 글자도 종이 색을 쓴다.
+    var onPaper = false
 
     var body: some View {
         let current = collection.style(for: stampID)
@@ -2116,14 +2118,14 @@ struct StampStylePicker: View {
             Toggle(isOn: Binding(get: { current.moving }, set: { set(moving: $0) })) {
                 Label("움직이는 스티커", systemImage: "livephoto")
                     .scaledFont(15, weight: .semibold, design: .rounded)
-                    .foregroundStyle(dark ? Color.white : Color(hex: 0x42331E))
+                    .foregroundStyle(dark ? Color.white : onPaper ? Paper.ink : Color(hex: 0x42331E))
             }
             .tint(.green)
             .disabled(!canMove)
             if !canMove {
                 Text("움직임을 담지 못했어요")
                     .scaledFont(12, weight: .medium, design: .rounded)
-                    .foregroundStyle(dark ? Color.white.opacity(0.6) : Color(hex: 0x9A875E))
+                    .foregroundStyle(dark ? Color.white.opacity(0.6) : onPaper ? Paper.faint : Color(hex: 0x9A875E))
             }
         }
     }
@@ -5326,14 +5328,16 @@ struct StampDetailView: View {
     @State private var edge: EdgeMaterial?
     @State private var labelText = ""
     @FocusState private var labelFocused: Bool
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var systemScheme = SystemAppearance.scheme
 
     private var stamp: CollectedStamp? { collection.stamps.first { $0.id == stampID } }
     private var albumLabel: String { stamp?.album ?? CollectionStore.defaultAlbum }
 
     var body: some View {
         ZStack {
-            // one seamless cream sheet — no dark frame, no card outline
-            LinearGradient(colors: [Color(hex: 0xFBFAF7), Color(hex: 0xECE8DF)],
+            // one seamless paper sheet — cream by day, walnut by night
+            LinearGradient(colors: [Paper.top, Paper.bottom],
                            startPoint: .top, endPoint: .bottom)
                 .ignoresSafeArea()
             // Scrolls when the keyboard is up or the note grows past the screen.
@@ -5348,7 +5352,7 @@ struct StampDetailView: View {
                             if collection.restyling.contains(stampID) {
                                 ProgressView()
                                     .controlSize(.large)
-                                    .tint(Color(hex: 0x6B5836))
+                                    .tint(Paper.inkSoft)
                                     .padding(14)
                                     .background(Circle().fill(.ultraThinMaterial))
                                     .accessibilityLabel("스티커를 다시 만드는 중")
@@ -5370,7 +5374,7 @@ struct StampDetailView: View {
                     if collection.originalImage(for: stampID) != nil {
                         Text("꾹 눌러 전체 사진 보기")
                             .scaledFont(11, weight: .medium, design: .rounded)
-                            .foregroundStyle(Color(hex: 0x8C7A52))
+                            .foregroundStyle(Paper.label)
                     }
                     // 쓰기가 맨 위: copy or share — a GIF if it moves, else a
                     // high-res transparent PNG in its current shape.
@@ -5390,7 +5394,7 @@ struct StampDetailView: View {
                     Button { sendToHantam() } label: {
                         Label("한땀에서 도안으로 만들기", systemImage: "square.grid.3x3")
                             .scaledFont(13, weight: .semibold, design: .rounded)
-                            .foregroundStyle(Color(hex: 0x6B5836))
+                            .foregroundStyle(Paper.inkSoft)
                     }
                 }
                 styleSection
@@ -5405,7 +5409,7 @@ struct StampDetailView: View {
                         }
                     }
                     .scaledFont(13, weight: .medium, design: .rounded)
-                    .foregroundStyle(Color(hex: 0x8C7A52))
+                    .foregroundStyle(Paper.label)
                     tagRow(stamp)
                 }
                 ZStack(alignment: .top) {
@@ -5414,12 +5418,12 @@ struct StampDetailView: View {
                     // which painted the prompt white = invisible on parchment)
                     if caption.isEmpty {
                         Text("이건 무슨 순간이에요?")
-                            .foregroundStyle(Color(hex: 0x9A875E))
+                            .foregroundStyle(Paper.faint)
                             .allowsHitTesting(false)
                     }
                     TextField("", text: $caption, axis: .vertical)
-                        .foregroundStyle(Color(hex: 0x42331E))
-                        .tint(Color(hex: 0x42331E))
+                        .foregroundStyle(Paper.ink)
+                        .tint(Paper.ink)
                         .focused($focused)
                 }
                 .scaledFont(17, weight: .medium, design: .serif)
@@ -5429,20 +5433,19 @@ struct StampDetailView: View {
                 .padding(14)
                 .background(
                     RoundedRectangle(cornerRadius: 14, style: .continuous)
-                        .fill(Color.white.opacity(0.4))
+                        .fill(Paper.well)
                         .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
-                            .strokeBorder(Color(hex: 0xCBB585), lineWidth: 1))
+                            .strokeBorder(Paper.line, lineWidth: 1))
                 )
                 .contentShape(Rectangle())
                 .onTapGesture { focused = true }
-                .environment(\.colorScheme, .light)
 
                 albumPicker
 
                 Button(role: .destructive) { showDelete = true } label: {
                     Label("이 스티커 지우기", systemImage: "trash")
                         .scaledFont(14, weight: .semibold, design: .rounded)
-                        .foregroundStyle(Color(hex: 0xB0473E))
+                        .foregroundStyle(Paper.danger)
                 }
                 .padding(.top, 8)
               }
@@ -5478,9 +5481,12 @@ struct StampDetailView: View {
             labelText = decor.label
         }
         .onDisappear(perform: save)
-        // the sheet is now a light cream sheet → light nav bar (dark, readable
-        // toolbar items) instead of the old dark frame
-        .preferredColorScheme(.light)
+        // 앱은 카메라라 늘 어둡게 고정돼 있다. 종이 시트만 기기 밝기를 따른다 —
+        // 낮엔 크림 종이, 밤엔 호두색 종이. 제목줄 · 단추 · 키보드도 같은 밝기로.
+        .preferredColorScheme(systemScheme)
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { systemScheme = SystemAppearance.scheme }
+        }
         .fullScreenCover(isPresented: $showFullImage) {
             if let original = collection.originalImage(for: stampID) {
                 ZStack {
@@ -5557,7 +5563,7 @@ struct StampDetailView: View {
     /// 움직임 토글 — 언제든 멈춘 ↔ 움직이는 스티커로.
     private var styleSection: some View {
         VStack(alignment: .leading, spacing: 8) {
-            StampStylePicker(collection: collection, stampID: stampID, dark: false)
+            StampStylePicker(collection: collection, stampID: stampID, dark: false, onPaper: true)
             // 오려낸 스티커만: 잘못 오려진 곳을 지우거나 되살린다
             if collection.style(for: stampID).cutout {
                 Button {
@@ -5596,7 +5602,7 @@ struct StampDetailView: View {
                             Image(systemName: "xmark").font(.caption2.weight(.bold)).opacity(0.6)
                         }
                         .padding(.horizontal, 11).padding(.vertical, 6)
-                        .background(Capsule().fill(Color(hex: 0x42331E).opacity(0.1)))
+                        .background(Capsule().fill(Paper.ink.opacity(0.1)))
                     }
                     .buttonStyle(.plain)
                 }
@@ -5610,11 +5616,11 @@ struct StampDetailView: View {
                 } label: {
                     Label("태그", systemImage: "tag")
                         .padding(.horizontal, 11).padding(.vertical, 6)
-                        .background(Capsule().strokeBorder(Color(hex: 0xCBB585), lineWidth: 1))
+                        .background(Capsule().strokeBorder(Paper.line, lineWidth: 1))
                 }
             }
             .scaledFont(13, weight: .semibold, design: .rounded)
-            .foregroundStyle(Color(hex: 0x5A4828))
+            .foregroundStyle(Paper.tag)
             .padding(.horizontal, 2)
         }
         .alert("새 태그", isPresented: $showNewTag) {
@@ -5628,7 +5634,7 @@ struct StampDetailView: View {
         VStack(alignment: .leading, spacing: 8) {
             Text("색감")
                 .scaledFont(12, weight: .bold, design: .rounded)
-                .foregroundStyle(Color(hex: 0x8C7A52))
+                .foregroundStyle(Paper.label)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 11) {
                     ForEach(StampInk.allCases) { ink in inkChip(ink) }
@@ -5646,7 +5652,7 @@ struct StampDetailView: View {
             Text("테두리 · 글자")
                 .font(.body.weight(.bold))
                 .fontDesign(.rounded)
-                .foregroundStyle(Color(hex: 0x8C7A52))
+                .foregroundStyle(Paper.label)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
                     ForEach(StickerDecor.Outline.allCases) { o in
@@ -5657,11 +5663,11 @@ struct StampDetailView: View {
                             Text(o.title)
                                 .font(.body.weight(.semibold))
                                 .fontDesign(.rounded)
-                                .foregroundStyle(Color(hex: on ? 0x42331E : 0x9A875E))
+                                .foregroundStyle(on ? Paper.ink : Paper.faint)
                                 .padding(.horizontal, 14).padding(.vertical, 8)
-                                .background(Capsule().fill(Color.white.opacity(on ? 0.6 : 0.25)))
-                                .overlay(Capsule().strokeBorder(on ? Color(hex: 0xB0863E)
-                                                                   : Color(hex: 0xCBB585).opacity(0.6),
+                                .background(Capsule().fill(on ? Paper.well : Paper.well.opacity(0.6)))
+                                .overlay(Capsule().strokeBorder(on ? Paper.accent
+                                                                   : Paper.line.opacity(0.6),
                                                                 lineWidth: on ? 2 : 1))
                         }
                         .buttonStyle(.plain)
@@ -5682,7 +5688,7 @@ struct StampDetailView: View {
                                 .frame(width: 32, height: 32)
                                 .overlay(Circle().strokeBorder(Color.black.opacity(0.15), lineWidth: 1))
                                 .padding(3)
-                                .overlay(Circle().strokeBorder(on ? Color(hex: 0xB0863E) : .clear, lineWidth: 2.5))
+                                .overlay(Circle().strokeBorder(on ? Paper.accent : .clear, lineWidth: 2.5))
                         }
                         .buttonStyle(.plain)
                         .accessibilityLabel(Self.colorName(hex))
@@ -5692,25 +5698,24 @@ struct StampDetailView: View {
             }
             HStack(spacing: 10) {
                 TextField("", text: $labelText,
-                          prompt: Text("스티커에 넣을 글자").foregroundStyle(Color(hex: 0x9A875E)))
+                          prompt: Text("스티커에 넣을 글자").foregroundStyle(Paper.faint))
                     .font(.body.weight(.semibold))
-                    .foregroundStyle(Color(hex: 0x42331E))
-                    .tint(Color(hex: 0x42331E))
+                    .foregroundStyle(Paper.ink)
+                    .tint(Paper.ink)
                     .focused($labelFocused)
                     .submitLabel(.done)
                     .onSubmit(commitLabel)
                     .padding(.horizontal, 12).padding(.vertical, 10)
                     .background(RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .fill(Color.white.opacity(0.4)))
+                        .fill(Paper.well))
                     .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .strokeBorder(Color(hex: 0xCBB585), lineWidth: 1))
+                        .strokeBorder(Paper.line, lineWidth: 1))
                 if labelText.trimmingCharacters(in: .whitespacesAndNewlines) != decor.label {
                     Button("넣기", action: commitLabel)
                         .font(.body.weight(.bold))
-                        .tint(Color(hex: 0x6B5836))
+                        .tint(Paper.inkSoft)
                 }
             }
-            .environment(\.colorScheme, .light)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -5761,13 +5766,13 @@ struct StampDetailView: View {
                 }
                 Text(LocalizedStringKey(ink.rawValue))
                     .font(.system(size: 11, weight: .semibold, design: .rounded))
-                    .foregroundStyle(Color(hex: selected ? 0x42331E : 0x9A875E))
+                    .foregroundStyle(selected ? Paper.ink : Paper.faint)
             }
             .padding(.horizontal, 8).padding(.vertical, 7)
             .background(RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .fill(Color.white.opacity(selected ? 0.55 : 0.25)))
+                .fill(selected ? Paper.well : Paper.well.opacity(0.6)))
             .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .strokeBorder(selected ? Color(hex: 0xB0863E) : Color(hex: 0xCBB585).opacity(0.6),
+                .strokeBorder(selected ? Paper.accent : Paper.line.opacity(0.6),
                               lineWidth: selected ? 2 : 1))
         }
         .buttonStyle(.plain)
@@ -5817,14 +5822,44 @@ struct StampDetailView: View {
                 Image(systemName: "chevron.down").scaledFont(11, weight: .bold)
             }
             .scaledFont(15, weight: .semibold, design: .rounded)
-            .foregroundStyle(Color(hex: 0x6B5836))
+            .foregroundStyle(Paper.inkSoft)
             .padding(.horizontal, 14).padding(.vertical, 9)
-            .background(Capsule().fill(Color.white.opacity(0.45)))
-            .overlay(Capsule().strokeBorder(Color(hex: 0xCBB585), lineWidth: 1))
+            .background(Capsule().fill(Paper.well))
+            .overlay(Capsule().strokeBorder(Paper.line, lineWidth: 1))
         }
     }
 
     private func save() { collection.setCaption(caption, for: stampID) }
+}
+
+/// 스티커 상세 시트의 종이 색. 라이트 · 다크 값은 Assets 의 Paper* colorset 에 짝으로 있다.
+enum Paper {
+    static let top = Color("PaperTop")
+    static let bottom = Color("PaperBottom")
+    /// 본문 글자 · 입력 글자
+    static let ink = Color("PaperInk")
+    /// 단추 글자
+    static let inkSoft = Color("PaperInkSoft")
+    /// 곁들이는 글자 (날짜 · 장소 · 절 제목)
+    static let label = Color("PaperLabel")
+    /// 고르지 않은 칸 · 자리표시 글자
+    static let faint = Color("PaperFaint")
+    static let tag = Color("PaperTag")
+    /// 칸의 테두리
+    static let line = Color("PaperLine")
+    /// 고른 칸의 테두리
+    static let accent = Color("PaperAccent")
+    static let danger = Color("PaperDanger")
+    /// 입력 칸 · 고를 칸의 바탕
+    static let well = Color("PaperWell")
+}
+
+/// 기기 전체의 밝기. 앱 창은 어둡게 고정돼 있어 환경값(colorScheme)으로는 알 수 없다 — 화면의 값을 읽는다.
+enum SystemAppearance {
+    static var scheme: ColorScheme {
+        let screen = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.screen }.first
+        return screen?.traitCollection.userInterfaceStyle == .dark ? .dark : .light
+    }
 }
 
 struct EditTarget: Identifiable {
