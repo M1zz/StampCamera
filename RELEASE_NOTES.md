@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+스티커 상세 화면이 다크 모드를 따라가요
+업데이트하면 새로 좋아진 점을 바로 보여 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en, en)
+
+Sticker details now follow Dark Mode
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Sticker details now follow Dark Mode
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (zh-Hans, zh-Hans)
+
+贴纸详情页会跟随深色模式
+每次更新后，立即看到新的改进
+整体更稳定、更流畅
+
+### App Store (zh-Hant, zh-Hant)
+
+貼紙詳細頁會跟隨深色模式
+每次更新後，立刻看到新的改進
+整體更穩定、更流暢
+
+### App Store (ja, ja)
+
+ステッカー詳細がダークモードに対応しました
+アップデート後に新しくなった点をすぐ確認できます
+全体の安定性と動きを改善しました
+
+### App Store (Russian, ru)
+
+Детали стикера поддерживают тёмный режим
+После обновления сразу видно, что нового
+Приложение стало стабильнее и плавнее
+
+### App Store (Spanish, es)
+
+Los detalles del sticker usan modo oscuro
+Descubre las novedades justo al actualizar
+Más estable y fluida en general
+
+### App Store (German, de)
+
+Sticker-Details folgen dem Dunkelmodus
+Neuerungen siehst du direkt nach dem Update
+Insgesamt stabiler und flüssiger
+
+### App Store (French, fr)
+
+Le détail des stickers suit le mode sombre
+Découvrez les nouveautés dès la mise à jour
+Plus stable et plus fluide
+
+### App Store (Italian, it)
+
+I dettagli degli sticker seguono la modalità scura
+Scopri le novità subito dopo l'aggiornamento
+Più stabile e fluida in generale
+
+### App Store (pt-BR, pt-BR)
+
+Detalhes do adesivo seguem o modo escuro
+Veja as novidades logo depois de atualizar
+Mais estável e fluido no geral
+
+### App Store (Thai, th)
+
+หน้ารายละเอียดสติกเกอร์รองรับโหมดมืด
+ดูสิ่งใหม่ได้ทันทีหลังอัปเดต
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese, vi)
+
+Chi tiết nhãn dán theo chế độ tối
+Xem ngay điểm mới sau mỗi lần cập nhật
+Ổn định và mượt mà hơn
+
+### App Store (Czech, cs)
+
+Detail nálepky sleduje tmavý režim
+Novinky uvidíte hned po aktualizaci
+Celkově stabilnější a plynulejší
+
+### App Store (Danish, da)
+
+Klistermærkedetaljer følger mørk tilstand
+Se nyhederne lige efter opdateringen
+Generelt mere stabil og smidig
+
+### App Store (Greek, el)
+
+Οι λεπτομέρειες αυτοκόλλητου στη σκοτεινή λειτουργία
+Δείτε τι νέο υπάρχει μόλις ενημερώσετε
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish, fi)
+
+Tarran tiedot seuraavat tummaa tilaa
+Näet uudistukset heti päivityksen jälkeen
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (Indonesian, id)
+
+Detail stiker kini mengikuti mode gelap
+Lihat yang baru langsung setelah memperbarui
+Lebih stabil dan lancar
+
+### App Store (Norwegian, nb)
+
+Klistremerkedetaljer følger mørk modus
+Se nyhetene rett etter oppdateringen
+Mer stabil og jevnere i bruk
+
+### App Store (Dutch, nl)
+
+Stickerdetails volgen nu de donkere modus
+Zie direct na de update wat er nieuw is
+Stabieler en soepeler in gebruik
+
+### App Store (Polish, pl)
+
+Szczegóły naklejki w trybie ciemnym
+Nowości zobaczysz zaraz po aktualizacji
+Stabilniejsze i płynniejsze działanie
+
+### App Store (Swedish, sv)
+
+Klistermärkesdetaljer följer mörkt läge
+Se nyheterna direkt efter uppdateringen
+Stabilare och smidigare överlag
+
+### App Store (Turkish, tr)
+
+Çıkartma ayrıntıları koyu modu izliyor
+Güncellemeden hemen sonra yenilikleri görün
+Daha kararlı ve akıcı çalışma
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
