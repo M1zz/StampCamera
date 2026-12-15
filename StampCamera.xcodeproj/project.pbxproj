@@ -19,6 +19,7 @@
 		7A1C0DE10000000000000002 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE10000000000000001 /* InfoPlist.xcstrings */; };
 		7C3A1E5D9B2F4A6088D1E0C1 /* SubscriptionLegalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C3A1E5D9B2F4A6088D1E0C2 /* SubscriptionLegalLinks.swift */; };
 		7D6503E5830F4F97A98687DD /* PlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962416049B644E5D97EC206A /* PlanTests.swift */; };
+		81C530140AFE64EF52A43052 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ADE3544289A92FBFB3140593 /* Foundation.framework */; };
 		936CDD09A98E432076DB7860 /* StampCameraSpec.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBD8E26D269648DB883B473 /* StampCameraSpec.swift */; };
 		9C8F79182FD4FEA000B6DA22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C8F79172FD4FEA000B6DA22 /* Assets.xcassets */; };
 		A1000011 /* StampCameraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001 /* StampCameraApp.swift */; };
@@ -54,6 +55,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		1EC6538B0A37AEBC9B6767CC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000060 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1000040;
+			remoteInfo = StampCamera;
+		};
 		586C02AC2FDB11C400D2A003 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A1000060 /* Project object */;
@@ -94,6 +102,7 @@
 
 /* Begin PBXFileReference section */
 		0B0A4D1E0000000000000002 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		10540529B261BCC6C73A3730 /* StampCameraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StampCameraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		586C02912FDB119500D2A003 /* Stickers.xcstickers */ = {isa = PBXFileReference; lastKnownFileType = folder.stickers; name = Stickers.xcstickers; path = "sticker StickerPackExtension/Stickers.xcstickers"; sourceTree = "<group>"; };
 		586C029F2FDB11C300D2A003 /* sticker.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = sticker.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		586C02A12FDB11C300D2A003 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
@@ -128,6 +137,7 @@
 		A1000208 /* StyleCorrectnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleCorrectnessTests.swift; sourceTree = "<group>"; };
 		A10002F1 /* StampLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StampLibraryTests.swift; sourceTree = "<group>"; };
 		ABBD8E26D269648DB883B473 /* StampCameraSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampCameraSpec.swift; sourceTree = "<group>"; };
+		ADE3544289A92FBFB3140593 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		B735CDBCCAAB48BFB0A4DE64 /* StampCameraRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampCameraRoadmap.swift; sourceTree = "<group>"; };
 		B7C0FFEE00000001 /* StickerArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerArchive.swift; sourceTree = "<group>"; };
 		B7C0FFEE00000002 /* StickerDecor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerDecor.swift; sourceTree = "<group>"; };
@@ -161,6 +171,13 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		4BB2B01ECBA7F08E85651BC8 /* StampCameraUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = StampCameraUITests;
+			sourceTree = "<group>";
+		};
 		586C027C2FDB116900D2A003 /* sticker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -214,6 +231,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5D0E363083ECDA06DB03561B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81C530140AFE64EF52A43052 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A1000020 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -236,6 +261,7 @@
 			isa = PBXGroup;
 			children = (
 				586C02A12FDB11C300D2A003 /* Messages.framework */,
+				CEB9C3B2E4246D9CDFE96D7F /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -251,6 +277,7 @@
 				58EB64D42FDECDA0006D84DF /* keyboard */,
 				586C02A02FDB11C300D2A003 /* Frameworks */,
 				A1000032 /* Products */,
+				4BB2B01ECBA7F08E85651BC8 /* StampCameraUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -298,6 +325,7 @@
 				A1000200 /* StampCameraTests.xctest */,
 				586C029F2FDB11C300D2A003 /* sticker.appex */,
 				58EB64D32FDECDA0006D84DF /* keyboard.appex */,
+				10540529B261BCC6C73A3730 /* StampCameraUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -321,9 +349,38 @@
 			path = StampCameraTests;
 			sourceTree = "<group>";
 		};
+		CEB9C3B2E4246D9CDFE96D7F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				ADE3544289A92FBFB3140593 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		00F856FD96E3EF87827053F0 /* StampCameraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1AC5BD4345072A4B01633AB /* Build configuration list for PBXNativeTarget "StampCameraUITests" */;
+			buildPhases = (
+				8627047504260EA2D11476CA /* Sources */,
+				5D0E363083ECDA06DB03561B /* Frameworks */,
+				AE3E5EFA8F98C5FE1C12E4F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99D070231B54C5517F88869C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4BB2B01ECBA7F08E85651BC8 /* StampCameraUITests */,
+			);
+			name = StampCameraUITests;
+			productName = StampCameraUITests;
+			productReference = 10540529B261BCC6C73A3730 /* StampCameraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		586C029E2FDB11C300D2A003 /* sticker */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 586C02B02FDB11C400D2A003 /* Build configuration list for PBXNativeTarget "sticker" */;
@@ -473,6 +530,7 @@
 				586C029E2FDB11C300D2A003 /* sticker */,
 				A1000230 /* StampCameraTests */,
 				58EB64D22FDECDA0006D84DF /* keyboard */,
+				00F856FD96E3EF87827053F0 /* StampCameraUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -511,6 +569,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AE3E5EFA8F98C5FE1C12E4F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -522,6 +587,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		58EB64CF2FDECDA0006D84DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8627047504260EA2D11476CA /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -590,6 +662,12 @@
 			target = 58EB64D22FDECDA0006D84DF /* keyboard */;
 			targetProxy = 58EB64D82FDECDA0006D84DF /* PBXContainerItemProxy */;
 		};
+		99D070231B54C5517F88869C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = StampCamera;
+			target = A1000040 /* StampCamera */;
+			targetProxy = 1EC6538B0A37AEBC9B6767CC /* PBXContainerItemProxy */;
+		};
 		A1000240 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = A1000040 /* StampCamera */;
@@ -598,6 +676,41 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		182664FC3A664C81AB01C1ED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.StampCamera.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = StampCamera;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		47CD1F7E203DFAD7A011404B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.StampCamera.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = StampCamera;
+			};
+			name = Debug;
+		};
 		586C02B12FDB11C400D2A003 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1120,6 +1233,15 @@
 			buildConfigurations = (
 				A1000250 /* Debug */,
 				A1000251 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D1AC5BD4345072A4B01633AB /* Build configuration list for PBXNativeTarget "StampCameraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				182664FC3A664C81AB01C1ED /* Release */,
+				47CD1F7E203DFAD7A011404B /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
