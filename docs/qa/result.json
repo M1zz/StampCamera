@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "commit": "acd7be3",
+  "verdict": "needs-human",
+  "passed": 18,
+  "failed": 2,
+  "bugs": [
+    {"id": "en-default-collection-korean", "title": "영어로 처음 깔면 기본 수집함 이름이 한국어 '내 수집함'으로 나온다", "severity": "medium", "locale": "en-US", "test": "StampCameraUITests/QALocaleTests/testEnglishDefaultCollectionName"},
+    {"id": "a11y-color-not-selected", "title": "고른 색감이 VoiceOver에 '선택됨'으로 알려지지 않는다", "severity": "low", "locale": "ko", "test": "StampCameraUITests/QACoreTests/testColorChoiceExposedAndPersists"}
+  ],
+  "notChecked": [
+    "메시지 앱 스티커 서랍과 펀칭 키보드(다른 앱 안)",
+    "사람 · 반려동물만 오려내기 품질(카메라 앞이 어두웠음)",
+    "움직이는 스티커의 실제 움직임과 GIF 보내기",
+    "오려낸 모양과 우표 모양 바꾸기",
+    "유료 기능: 인쇄용 PDF, 이미지로 공유, 잠긴 색감 · 속지, 자유롭게 꾸미기(결제 필요)",
+    "구매 복원(Apple 계정 로그인 필요)",
+    "복사 후 다른 앱에 붙이기, 공유 시트 결과, 파일로 꺼내기와 가져오기 왕복, iCloud 백업 및 복원",
+    "바깥 링크(피드백, 리뷰, 약관, 개인정보, 지원, 한땀)",
+    "다른 22개 언어(이번 실행 대상 아님)",
+    "라이트 모드, 아이패드, 무료 수집함 5권 한도"
+  ],
+  "suspects": [
+    {"id": "sticker-text-dropped-without-apply", "title": "스티커 글자를 쓰고 '넣기' 없이 완료하면 경고 없이 사라진다", "severity": "medium", "locale": "ko", "test": "StampCameraUITests/QACoreTests/testStickerTextWithoutApplyIsKeptOrWarned"},
+    {"id": "en-paywall-hyphenation", "title": "영어 요금제 표의 기능 칸이 좁아 단어가 하이픈으로 끊긴다", "severity": "low", "locale": "en-US", "test": "StampCameraUITests/QALocaleTests/testEnglishUS"},
+    {"id": "en-collection-count-unit", "title": "영어 수집함 목록의 장 수에 단위가 없고, 빈 수집함 안내 글이 화면 양끝에 붙는다", "severity": "low", "locale": "en-US", "test": "StampCameraUITests/QALocaleTests/testEnglishUS"},
+    {"id": "stack-count-lag", "title": "담은 뒤 모아보기 장 수가 몇 초 늦게 바뀔 때가 있다", "severity": "low", "locale": "ko", "test": "StampCameraUITests/QACoreTests/testPunchAndSaveShowsInCollection"},
+    {"id": "store-colors-paid", "title": "스토어 설명은 색감 6가지라 하지만 무료에서는 3가지가 잠겨 있다", "severity": "low", "locale": "ko", "test": "StampCameraUITests/QACoreTests/testColorChoiceExposedAndPersists"}
+  ],
+  "device": "iPhone 16 Plus (실기기, POS-KJ29XWKT6H)",
+  "locales": ["ko", "en-US"],
+  "failures": [
+    {"feature": "영어 첫 실행의 기본 수집함", "what": "영어로 새로 깔아 켰는데 수집함 이름이 한국어 '내 수집함'으로 나온다", "test": "StampCameraUITests/QALocaleTests/testEnglishDefaultCollectionName", "locale": "en-US"},
+    {"feature": "스티커 색감 고르기(접근성)", "what": "세피아를 골랐는데 VoiceOver에는 선택됨으로 알려지지 않는다", "test": "StampCameraUITests/QACoreTests/testColorChoiceExposedAndPersists", "locale": "ko"}
+  ]
+}
