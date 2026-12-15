@@ -41,6 +41,16 @@ enum StampCameraSpec: LeeoAppSpec {
                 proOnly: [PlanFeature.arrange.rawValue, PlanFeature.printSheet.rawValue,
                           PlanFeature.albumImage.rawValue]),
             // 팁은 같은 스토어가 들고 있어야 결제 리스너 하나로 센다. ⚠️ 기능을 여는 상품이 아니다.
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [(PlanTier.plus, "Plus"), (.pro, "Pro")].flatMap { tier, name in
+                [(PlanTerm.monthly, LeeoGiftTerm.month), (.yearly, .year)].map { term, giftTerm in
+                    LeeoGiftConfig(productID: PlanProducts.giftID(tier, term),
+                                   grantsProductID: PlanProducts.id(tier, term),
+                                   containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                                   sellsGifts: true, tierName: name, term: giftTerm)
+                }
+            },
             tipJar: LeeoTipJarConfig(productIDs: PlanProducts.tips)
         )
     )
