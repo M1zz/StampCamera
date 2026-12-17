@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+Plus와 Pro 구독을 1개월이나 1년으로 선물할 수 있어요
+선물은 같은 구독보다 20% 싸게 보낼 수 있어요
+요금제와 응원, 선물을 설정 맨 위에 모았어요
+
+### App Store (en, en)
+
+Gift Plus or Pro for one month or one year
+Gifts cost 20% less than the same subscription
+Plans, tips and gifts now sit together at the top of Settings
+
+### App Store (en-GB)
+
+Gift Plus or Pro for one month or one year
+Gifts cost 20% less than the same subscription
+Plans, tips and gifts now sit together at the top of Settings
+
+### App Store (zh-Hans, zh-Hans)
+
+可赠送 1 个月或 1 年的 Plus 和 Pro 订阅
+赠送比同等订阅便宜 20%
+订阅方案、打赏和赠送都集中在设置顶部
+
+### App Store (zh-Hant, zh-Hant)
+
+可贈送 1 個月或 1 年的 Plus 與 Pro 訂閱
+贈送比同等訂閱便宜 20%
+訂閱方案、贊助和贈送都集中在設定最上方
+
+### App Store (ja, ja)
+
+Plus と Pro を1か月または1年分贈れるようになりました
+ギフトは同じサブスクリプションより 20% お得です
+プラン、応援、ギフトを設定の一番上にまとめました
+
+### App Store (Russian, ru)
+
+Дарите Plus или Pro на месяц или на год
+Подарок стоит на 20% дешевле такой же подписки
+Подписка, поддержка и подарки теперь вместе вверху настроек
+
+### App Store (Spanish, es)
+
+Regala Plus o Pro durante un mes o un año
+Los regalos cuestan un 20% menos que la misma suscripción
+Planes, propinas y regalos, juntos al principio de Ajustes
+
+### App Store (German, de)
+
+Verschenke Plus oder Pro für einen Monat oder ein Jahr
+Geschenke kosten 20% weniger als dasselbe Abo
+Abos, Trinkgeld und Geschenke stehen jetzt ganz oben in den Einstellungen
+
+### App Store (French, fr)
+
+Offrez Plus ou Pro pour un mois ou un an
+Les cadeaux coûtent 20% de moins que le même abonnement
+Abonnements, pourboires et cadeaux réunis en haut des Réglages
+
+### App Store (Italian, it)
+
+Regala Plus o Pro per un mese o un anno
+I regali costano il 20% in meno dello stesso abbonamento
+Piani, mance e regali sono ora insieme in cima alle Impostazioni
+
+### App Store (pt-BR, pt-BR)
+
+Presenteie Plus ou Pro por um mês ou um ano
+Presentes custam 20% menos que a mesma assinatura
+Planos, gorjetas e presentes agora ficam juntos no topo dos Ajustes
+
+### App Store (Thai, th)
+
+ส่ง Plus หรือ Pro เป็นของขวัญได้ 1 เดือนหรือ 1 ปี
+ของขวัญถูกกว่าการสมัครแบบเดียวกัน 20%
+รวมแพ็กเกจ การสนับสนุน และของขวัญไว้บนสุดของการตั้งค่า
+
+### App Store (Vietnamese, vi)
+
+Tặng gói Plus hoặc Pro trong một tháng hoặc một năm
+Quà tặng rẻ hơn 20% so với cùng gói
+Gói đăng ký, ủng hộ và quà tặng nay nằm chung ở đầu Cài đặt
+
+### App Store (Czech, cs)
+
+Darujte Plus nebo Pro na měsíc nebo na rok
+Dárek stojí o 20 % méně než stejné předplatné
+Předplatné, podpora a dárky jsou teď pohromadě nahoře v Nastavení
+
+### App Store (Danish, da)
+
+Giv Plus eller Pro i en måned eller et år
+Gaver koster 20 % mindre end samme abonnement
+Abonnementer, drikkepenge og gaver er nu samlet øverst i Indstillinger
+
+### App Store (Greek, el)
+
+Χαρίστε Plus ή Pro για έναν μήνα ή έναν χρόνο
+Τα δώρα κοστίζουν 20% λιγότερο από την ίδια συνδρομή
+Συνδρομές, υποστήριξη και δώρα βρίσκονται μαζί στην κορυφή των Ρυθμίσεων
+
+### App Store (Finnish, fi)
+
+Anna Plus tai Pro lahjaksi kuukaudeksi tai vuodeksi
+Lahja maksaa 20 % vähemmän kuin sama tilaus
+Tilaukset, tuki ja lahjat löytyvät nyt yhdessä asetusten yläosasta
+
+### App Store (Indonesian, id)
+
+Hadiahkan Plus atau Pro selama sebulan atau setahun
+Hadiah 20% lebih murah dari langganan yang sama
+Paket, dukungan, dan hadiah kini berkumpul di bagian atas Pengaturan
+
+### App Store (Norwegian, nb)
+
+Gi Plus eller Pro i gave for en måned eller et år
+Gaver koster 20 % mindre enn samme abonnement
+Abonnementer, støtte og gaver er nå samlet øverst i Innstillinger
+
+### App Store (Dutch, nl)
+
+Geef Plus of Pro cadeau voor een maand of een jaar
+Cadeaus kosten 20% minder dan hetzelfde abonnement
+Abonnementen, fooien en cadeaus staan nu samen bovenaan in Instellingen
+
+### App Store (Polish, pl)
+
+Podaruj Plus lub Pro na miesiąc albo rok
+Prezent kosztuje 20% mniej niż ta sama subskrypcja
+Plany, wsparcie i prezenty są teraz razem na górze Ustawień
+
+### App Store (Swedish, sv)
+
+Ge bort Plus eller Pro i en månad eller ett år
+Presenter kostar 20 % mindre än samma abonnemang
+Abonnemang, dricks och presenter finns nu samlade högst upp i Inställningar
+
+### App Store (Turkish, tr)
+
+Plus veya Pro'yu bir aylığına ya da bir yıllığına hediye edin
+Hediyeler aynı abonelikten %20 daha ucuz
+Planlar, destek ve hediyeler artık Ayarlar'ın en üstünde bir arada
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
