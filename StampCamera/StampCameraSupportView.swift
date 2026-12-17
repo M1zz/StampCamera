@@ -65,6 +65,11 @@ struct StampCameraSupportView: View {
                             Label(LeeoLadderText.switchToLifetimeEntry, systemImage: "infinity")
                         }
                     }
+                    // 개발자 응원하기: 판매 중인 팁이 있어야 선다.
+                    LeeoTipJarLink<StampCameraSpec>(tipJar: StampCameraSpec.tipJar)
+                    if let first = PunchingPlans.shared.store.gifts.first, let last = PunchingPlans.shared.store.gifts.last {
+                        GiftLink(first: first, last: last, gifts: PunchingPlans.shared.store.gifts)
+                    }
                     Button {
                         Task {
                             await plans.restore()
@@ -80,7 +85,7 @@ struct StampCameraSupportView: View {
                     // 구독을 파는 자리에는 약관 · 개인정보 링크가 함께 있어야 한다 (심사 3.1.2(c)).
                     SubscriptionLegalLinks(style: .rows)
                 } header: {
-                    Text("펀칭 Plus · Pro")
+                    Text(LeeoTipText.planSection)
                 } footer: {
                     Text("뜯기, 담기, 메시지와 키보드로 보내기는 언제나 무료예요. 응원하기는 기능을 열지 않아요.")
                 }
@@ -115,11 +120,6 @@ struct StampCameraSupportView: View {
                     LeeoSupportSection<StampCameraSpec>()
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<StampCameraSpec>()
-                    // 개발자 응원하기 — 판매 중인 팁이 있어야 선다.
-                    LeeoTipJarLink<StampCameraSpec>(tipJar: StampCameraSpec.tipJar)
-                    if let first = PunchingPlans.shared.store.gifts.first, let last = PunchingPlans.shared.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: PunchingPlans.shared.store.gifts)
-                    }
                 } header: {
                     Text("지원")
                 }
