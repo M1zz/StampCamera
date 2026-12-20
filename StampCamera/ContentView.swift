@@ -1295,6 +1295,9 @@ struct AlbumPageView: View {
     @State private var renameText = ""
     @State private var showDeleteAlbum = false
     @State private var deleteTarget: CollectedStamp?
+    // 지우는 스티커는 모서리부터 말려 떼어진 뒤에 사라진다 (LeeoKit 효과).
+    @State private var peelingID: String?
+    @State private var peel: Double = 0
 
     // Tapping a stamp opens its detail as a modal (not a pushed page).
     @State private var selectedStamp: CollectedStamp?
@@ -1549,7 +1552,7 @@ struct AlbumPageView: View {
         }
         .confirmationDialog("이 스티커를 삭제할까요?", isPresented: deletePresented,
                             titleVisibility: .visible, presenting: deleteTarget) { stamp in
-            Button("삭제", role: .destructive) { collection.delete(stamp.id) }
+            Button("삭제", role: .destructive) { peelAway(stamp) }
             Button("취소", role: .cancel) { }
         }
         .sheet(item: $sharePayload) { payload in
@@ -1834,6 +1837,19 @@ struct AlbumPageView: View {
         return out
     }
 
+    /// 스티커를 떼어 낸 뒤에 지운다.
+    private func peelAway(_ stamp: CollectedStamp) {
+        peelingID = stamp.id
+        peel = 0
+        withAnimation(.easeIn(duration: 0.55)) { peel = 1 }
+        Task {
+            try? await Task.sleep(for: .seconds(0.6))
+            collection.delete(stamp.id)
+            peelingID = nil
+            peel = 0
+        }
+    }
+
     @ViewBuilder
     private func stampCell(_ stamp: CollectedStamp,
                            gold: Set<String>, firstPlaces: Set<String>, cell: CGFloat,
@@ -1878,6 +1894,7 @@ struct AlbumPageView: View {
                         pageIndex: pageIndex, cellIndex: cellIndex, pageW: pageW)
         } else {
             pocket
+                .leeoPeel(progress: stamp.id == peelingID ? peel : 0)
                 .opacity(selecting && !isTicked ? 0.55 : 1)
                 // the tick badge while picking stickers to move / delete
                 .overlay(alignment: .topTrailing) {
@@ -2003,6 +2020,8 @@ struct AlbumPageView: View {
         // areas (and a stamp's perforations) read as clean white instead of
         // letting the page/shadow show through as a "hole".
         return LiveArt(collection: collection, stamp: stamp, maxPixel: 280)
+            // 골드 에디션 스티커는 홀로그램 — 폰을 기울이면 빛이 흐른다.
+            .leeoFoil(gold, level: .subtle)
             .frame(height: height)
             .frame(maxWidth: .infinity)
             .padding(8)
