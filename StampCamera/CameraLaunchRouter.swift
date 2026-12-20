@@ -40,5 +40,9 @@ final class CameraLaunchRouter: ObservableObject {
         if url.scheme == "kkuk" && (url.host == "camera" || url.path == "/camera") {
             requestCamera()
         }
+        // 위젯에 걸린 스티커 (→ StickerShelf.swift)
+        if url.scheme == "kkuk", url.host == "stamp" {
+            stampRequest = url.lastPathComponent
+        }
     }
 }

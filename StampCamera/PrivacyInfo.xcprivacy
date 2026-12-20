@@ -124,6 +124,7 @@
 			<key>NSPrivacyAccessedAPITypeReasons</key>
 			<array>
 				<string>CA92.1</string>
+				<string>1C8F.1</string>
 			</array>
 		</dict>
 		<!-- 남은 저장 공간: 사용자가 직접 보내는 버그 신고에 붙는 기기 상태 (LeeoKit 버그 신고) -->

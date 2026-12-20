@@ -9,13 +9,19 @@
 /* Begin PBXBuildFile section */
 		0B0A4D1E0000000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0A4D1E0000000000000002 /* OnboardingView.swift */; };
 		0BF9EE86DD4E4E2CA0D87FB4 /* StampCameraPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E45EA9F51C24349B3B8AB2B /* StampCameraPaywallView.swift */; };
+		2ED331B7778DDFFD8C6A92CC /* StickerShelfTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F8CCCF01954CC9F2CF6FC5 /* StickerShelfTests.swift */; };
+		39F64EC7807569F684F49E95 /* StickerWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BFA3CC8AE056348E09656DB3 /* StickerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3A09FB19B357317A7BFC6755 /* StickerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77A9D05CE2917BE9346F26DC /* StickerWidget.swift */; };
 		40E58A169ED943D1A55796C3 /* StampCameraRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = B735CDBCCAAB48BFB0A4DE64 /* StampCameraRoadmap.swift */; };
+		4410AC8EF7516AAADED868B9 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 197B756A0F6037B9ADEEEC74 /* Localizable.xcstrings */; };
 		4C1711F712780281166C8655 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CAC79902DA7285942521C3CF /* PrivacyInfo.xcprivacy */; };
+		4D91BBFEF3413D805FBB0BEA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 72A05C86D7863CE224ECF37E /* PrivacyInfo.xcprivacy */; };
 		586C02A22FDB11C400D2A003 /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 586C02A12FDB11C300D2A003 /* Messages.framework */; };
 		586C02AE2FDB11C400D2A003 /* sticker.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 586C029F2FDB11C300D2A003 /* sticker.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		58EB64DA2FDECDA0006D84DF /* keyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 58EB64D32FDECDA0006D84DF /* keyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		5C5C0A11D3B04E6F9A1B2C01 /* ScreenshotScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5C0A12D3B04E6F9A1B2C02 /* ScreenshotScene.swift */; };
 		6082D95CEEB74C81BC71AB70 /* StampCameraPlans.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C31AE9FC874ACD90E7F695 /* StampCameraPlans.swift */; };
+		77E44DF4B02A9EDBDAD5C6CC /* StickerShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBED7EAF6610D7C08746DCEB /* StickerShelf.swift */; };
 		7A1C0DE10000000000000002 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE10000000000000001 /* InfoPlist.xcstrings */; };
 		7C3A1E5D9B2F4A6088D1E0C1 /* SubscriptionLegalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C3A1E5D9B2F4A6088D1E0C2 /* SubscriptionLegalLinks.swift */; };
 		7D6503E5830F4F97A98687DD /* PlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962416049B644E5D97EC206A /* PlanTests.swift */; };
@@ -40,6 +46,7 @@
 		A1000217 /* LiveStampTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000207 /* LiveStampTests.swift */; };
 		A1000218 /* StyleCorrectnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000208 /* StyleCorrectnessTests.swift */; };
 		A10002F2 /* StampLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10002F1 /* StampLibraryTests.swift */; };
+		AE36A86D8B58C2FF0B01A8C3 /* StickerShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBED7EAF6610D7C08746DCEB /* StickerShelf.swift */; };
 		B7C0FFEE00000011 /* StickerArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C0FFEE00000001 /* StickerArchive.swift */; };
 		B7C0FFEE00000012 /* StickerDecor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C0FFEE00000002 /* StickerDecor.swift */; };
 		B7C0FFEE00000013 /* StickerArchiveTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C0FFEE00000003 /* StickerArchiveTests.swift */; };
@@ -76,6 +83,13 @@
 			remoteGlobalIDString = 58EB64D22FDECDA0006D84DF;
 			remoteInfo = keyboard;
 		};
+		709F62E6252F59467EA3471D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000060 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B8593D50DD720641F14994B9;
+			remoteInfo = StickerWidget;
+		};
 		A1000241 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A1000060 /* Project object */;
@@ -94,6 +108,7 @@
 			files = (
 				586C02AE2FDB11C400D2A003 /* sticker.appex in Embed Foundation Extensions */,
 				58EB64DA2FDECDA0006D84DF /* keyboard.appex in Embed Foundation Extensions */,
+				39F64EC7807569F684F49E95 /* StickerWidget.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -101,8 +116,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		03F8CCCF01954CC9F2CF6FC5 /* StickerShelfTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerShelfTests.swift; sourceTree = "<group>"; };
 		0B0A4D1E0000000000000002 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		10540529B261BCC6C73A3730 /* StampCameraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StampCameraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		197B756A0F6037B9ADEEEC74 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		586C02912FDB119500D2A003 /* Stickers.xcstickers */ = {isa = PBXFileReference; lastKnownFileType = folder.stickers; name = Stickers.xcstickers; path = "sticker StickerPackExtension/Stickers.xcstickers"; sourceTree = "<group>"; };
 		586C029F2FDB11C300D2A003 /* sticker.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = sticker.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		586C02A12FDB11C300D2A003 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
@@ -110,8 +127,12 @@
 		58EB64D32FDECDA0006D84DF /* keyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = keyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		5C5C0A12D3B04E6F9A1B2C02 /* ScreenshotScene.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScreenshotScene.swift; sourceTree = "<group>"; };
 		62C9E3B6DD32B67EBBA5A56B /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		72A05C86D7863CE224ECF37E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		77A9D05CE2917BE9346F26DC /* StickerWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerWidget.swift; sourceTree = "<group>"; };
 		7A1C0DE10000000000000001 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		7C3A1E5D9B2F4A6088D1E0C2 /* SubscriptionLegalLinks.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SubscriptionLegalLinks.swift; sourceTree = "<group>"; };
+		805194C35FC61B7E404DA3F9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8B6C58EBDE11BB187F6EE060 /* StickerWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = StickerWidget.entitlements; sourceTree = "<group>"; };
 		962416049B644E5D97EC206A /* PlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTests.swift; sourceTree = "<group>"; };
 		9C8F79172FD4FEA000B6DA22 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9E45EA9F51C24349B3B8AB2B /* StampCameraPaywallView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampCameraPaywallView.swift; sourceTree = "<group>"; };
@@ -147,9 +168,11 @@
 		B7C0FFEE000000A3 /* StickerPickingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerPickingTests.swift; sourceTree = "<group>"; };
 		B7C0FFEE000000A4 /* StickerMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerMap.swift; sourceTree = "<group>"; };
 		B7C0FFEE000000B7 /* StickerRack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerRack.swift; sourceTree = "<group>"; };
+		BFA3CC8AE056348E09656DB3 /* StickerWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StickerWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		C1C31AE9FC874ACD90E7F695 /* StampCameraPlans.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampCameraPlans.swift; sourceTree = "<group>"; };
 		CAC79902DA7285942521C3CF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		E6120DBF3C192E243A33504F /* StampCameraSupportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StampCameraSupportView.swift; sourceTree = "<group>"; };
+		EBED7EAF6610D7C08746DCEB /* StickerShelf.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerShelf.swift; sourceTree = "<group>"; };
 		FD0EC3BD71B8807C81EF74EE /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -254,6 +277,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B6CC39EC8050E012CCF8FCEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -278,6 +308,7 @@
 				586C02A02FDB11C300D2A003 /* Frameworks */,
 				A1000032 /* Products */,
 				4BB2B01ECBA7F08E85651BC8 /* StampCameraUITests */,
+				BB947EE9D2843395ADAE1824 /* StickerWidget */,
 			);
 			sourceTree = "<group>";
 		};
@@ -314,6 +345,7 @@
 				7A1C0DE10000000000000001 /* InfoPlist.xcstrings */,
 				62C9E3B6DD32B67EBBA5A56B /* AppShortcuts.xcstrings */,
 				CAC79902DA7285942521C3CF /* PrivacyInfo.xcprivacy */,
+				EBED7EAF6610D7C08746DCEB /* StickerShelf.swift */,
 			);
 			path = StampCamera;
 			sourceTree = "<group>";
@@ -326,6 +358,7 @@
 				586C029F2FDB11C300D2A003 /* sticker.appex */,
 				58EB64D32FDECDA0006D84DF /* keyboard.appex */,
 				10540529B261BCC6C73A3730 /* StampCameraUITests.xctest */,
+				BFA3CC8AE056348E09656DB3 /* StickerWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -345,8 +378,22 @@
 				A1000206 /* ColorHexTests.swift */,
 				A1000207 /* LiveStampTests.swift */,
 				A1000208 /* StyleCorrectnessTests.swift */,
+				03F8CCCF01954CC9F2CF6FC5 /* StickerShelfTests.swift */,
 			);
 			path = StampCameraTests;
+			sourceTree = "<group>";
+		};
+		BB947EE9D2843395ADAE1824 /* StickerWidget */ = {
+			isa = PBXGroup;
+			children = (
+				805194C35FC61B7E404DA3F9 /* Info.plist */,
+				197B756A0F6037B9ADEEEC74 /* Localizable.xcstrings */,
+				72A05C86D7863CE224ECF37E /* PrivacyInfo.xcprivacy */,
+				8B6C58EBDE11BB187F6EE060 /* StickerWidget.entitlements */,
+				77A9D05CE2917BE9346F26DC /* StickerWidget.swift */,
+			);
+			name = StickerWidget;
+			path = StickerWidget;
 			sourceTree = "<group>";
 		};
 		CEB9C3B2E4246D9CDFE96D7F /* iOS */ = {
@@ -435,6 +482,7 @@
 			dependencies = (
 				586C02AD2FDB11C400D2A003 /* PBXTargetDependency */,
 				58EB64D92FDECDA0006D84DF /* PBXTargetDependency */,
+				D0EE68EFCAA3FB49E433B1A2 /* PBXTargetDependency */,
 			);
 			name = StampCamera;
 			packageProductDependencies = (
@@ -462,6 +510,23 @@
 			productReference = A1000200 /* StampCameraTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		B8593D50DD720641F14994B9 /* StickerWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD11904B2947580D66F9C8EC /* Build configuration list for PBXNativeTarget "StickerWidget" */;
+			buildPhases = (
+				36033342C7155AD584B26338 /* Sources */,
+				B6CC39EC8050E012CCF8FCEC /* Frameworks */,
+				79FA68A618B0A4FFE1012918 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StickerWidget;
+			productName = StickerWidget;
+			productReference = BFA3CC8AE056348E09656DB3 /* StickerWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -484,6 +549,9 @@
 					A1000230 = {
 						CreatedOnToolsVersion = 15.0;
 						TestTargetID = A1000040;
+					};
+					B8593D50DD720641F14994B9 = {
+						CreatedOnToolsVersion = 26.0;
 					};
 				};
 			};
@@ -531,6 +599,7 @@
 				A1000230 /* StampCameraTests */,
 				58EB64D22FDECDA0006D84DF /* keyboard */,
 				00F856FD96E3EF87827053F0 /* StampCameraUITests */,
+				B8593D50DD720641F14994B9 /* StickerWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -547,6 +616,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		79FA68A618B0A4FFE1012918 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4410AC8EF7516AAADED868B9 /* Localizable.xcstrings in Resources */,
+				4D91BBFEF3413D805FBB0BEA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -579,6 +657,15 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		36033342C7155AD584B26338 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A09FB19B357317A7BFC6755 /* StickerWidget.swift in Sources */,
+				77E44DF4B02A9EDBDAD5C6CC /* StickerShelf.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		586C029B2FDB11C300D2A003 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -627,6 +714,7 @@
 				0B0A4D1E0000000000000001 /* OnboardingView.swift in Sources */,
 				A1000018 /* CameraLaunchRouter.swift in Sources */,
 				A1000019 /* OpenKkukCameraIntent.swift in Sources */,
+				AE36A86D8B58C2FF0B01A8C3 /* StickerShelf.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -646,6 +734,7 @@
 				A1000216 /* ColorHexTests.swift in Sources */,
 				A1000217 /* LiveStampTests.swift in Sources */,
 				A1000218 /* StyleCorrectnessTests.swift in Sources */,
+				2ED331B7778DDFFD8C6A92CC /* StickerShelfTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -672,6 +761,12 @@
 			isa = PBXTargetDependency;
 			target = A1000040 /* StampCamera */;
 			targetProxy = A1000241 /* PBXContainerItemProxy */;
+		};
+		D0EE68EFCAA3FB49E433B1A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = StickerWidget;
+			target = B8593D50DD720641F14994B9 /* StickerWidget */;
+			targetProxy = 709F62E6252F59467EA3471D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -1007,6 +1102,36 @@
 			};
 			name = Release;
 		};
+		5FEF4E265A31312DAFE9C071 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = StickerWidget/StickerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 20;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StickerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "펀칭";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.51.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.StampCamera.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
 		A1000070 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1189,6 +1314,36 @@
 			};
 			name = Release;
 		};
+		B64B42E99D8BFABCDC8019F3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = StickerWidget/StickerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 20;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StickerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "펀칭";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.51.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.StampCamera.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -1246,6 +1401,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		DD11904B2947580D66F9C8EC /* Build configuration list for PBXNativeTarget "StickerWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B64B42E99D8BFABCDC8019F3 /* Release */,
+				5FEF4E265A31312DAFE9C071 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -1254,7 +1418,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.91.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

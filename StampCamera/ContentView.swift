@@ -8,6 +8,7 @@
 //
 
 import SwiftUI
+import WidgetKit
 import AVFoundation
 import CoreImage
 import CoreLocation
@@ -3036,6 +3037,8 @@ final class CollectionStore: ObservableObject {
                     && !wanted.contains(f.lastPathComponent) {
                 try? FileManager.default.removeItem(at: f)
             }
+            // 홈 화면에 걸린 스티커도 새것으로 (→ StickerWidget)
+            WidgetCenter.shared.reloadTimelines(ofKind: "StickerWidget")
         }
     }
 
