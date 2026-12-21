@@ -176,6 +176,8 @@ struct ContentView: View {
                     closeOnboarding()
                 }, onSkip: closeOnboarding)
                 .transition(.opacity)
+                // 시트가 아니라 덮어 그리는 안내라 LeeoKit 이 못 알아챈다 — 이번 실행에는 묻지 않게 알린다.
+                .onAppear { LeeoPromptStage.shared.quietAsks() }
             }
         }
         // 안내 중에 스티커가 들어오거나(받은 묶음) 카메라를 부르면 안내를 접는다

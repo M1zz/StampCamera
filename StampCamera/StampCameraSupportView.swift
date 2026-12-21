@@ -65,6 +65,8 @@ struct StampCameraSupportView: View {
                             Label(LeeoLadderText.switchToLifetimeEntry, systemImage: "infinity")
                         }
                     }
+                    // 내 회원 카드: 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
+                    LeeoMemberCardRow<StampCameraSpec>()
                     // 개발자 응원하기: 판매 중인 팁이 있어야 선다.
                     LeeoTipJarLink<StampCameraSpec>(tipJar: StampCameraSpec.tipJar)
                     if let first = PunchingPlans.shared.store.gifts.first, let last = PunchingPlans.shared.store.gifts.last {
