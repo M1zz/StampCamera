@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+홈 화면 위젯에서 최근 스티커를 볼 수 있어요
+지운 스티커가 살짝 말리며 떼어져요
+골드 에디션은 기울이면 홀로그램처럼 빛나요
+
+### App Store (en, en)
+
+See your latest stickers in a Home Screen widget
+Deleted stickers now curl and peel away
+Gold edition stickers shimmer as you tilt
+
+### App Store (en-GB)
+
+See your latest stickers in a Home Screen widget
+Deleted stickers now curl and peel away
+Gold edition stickers shimmer as you tilt
+
+### App Store (zh-Hans, zh-Hans)
+
+在主屏幕小组件里查看最近的贴纸
+删除的贴纸会卷起并揭下
+倾斜手机，金色版贴纸会闪现全息光泽
+
+### App Store (zh-Hant, zh-Hant)
+
+在主畫面小工具查看最近的貼圖
+刪除的貼圖會捲起並撕下
+傾斜手機，金色版貼圖會閃現全息光澤
+
+### App Store (ja, ja)
+
+最近のステッカーをホーム画面のウィジェットで見られます
+消したステッカーがくるっとはがれます
+ゴールド版は傾けるとホログラムのように光ります
+
+### App Store (Russian, ru)
+
+Последние стикеры в виджете на экране «Домой»
+Удалённые стикеры красиво отклеиваются
+Золотое издание переливается при наклоне
+
+### App Store (Spanish, es)
+
+Tus últimos stickers en un widget de inicio
+Al borrar un sticker, se despega
+La edición dorada brilla al inclinar el iPhone
+
+### App Store (German, de)
+
+Neueste Sticker als Widget auf dem Home-Bildschirm
+Gelöschte Sticker rollen sich ein und lösen sich
+Die Gold-Edition schimmert beim Neigen
+
+### App Store (French, fr)
+
+Vos derniers stickers dans un widget d’accueil
+Les stickers supprimés se décollent
+L’édition or scintille quand vous inclinez
+
+### App Store (Italian, it)
+
+Gli ultimi sticker in un widget nella Home
+Gli sticker eliminati si staccano arricciandosi
+L’edizione oro brilla se inclini l’iPhone
+
+### App Store (pt-BR, pt-BR)
+
+Seus adesivos recentes em um widget
+Ao apagar, o adesivo se descola da página
+A edição dourada brilha ao inclinar o iPhone
+
+### App Store (Thai, th)
+
+ดูสติกเกอร์ล่าสุดได้ในวิดเจ็ตหน้าจอโฮม
+สติกเกอร์ที่ลบจะม้วนแล้วลอกออก
+รุ่นทองเปล่งประกายเมื่อเอียงเครื่อง
+
+### App Store (Vietnamese, vi)
+
+Xem nhãn dán mới nhất trong tiện ích
+Nhãn dán bị xóa sẽ cuộn lại và bong ra
+Phiên bản vàng lấp lánh khi nghiêng máy
+
+### App Store (Czech, cs)
+
+Nejnovější samolepky ve widgetu na ploše
+Smazané samolepky se stočí a odlepí
+Zlatá edice se při naklonění třpytí
+
+### App Store (Danish, da)
+
+Se dine nyeste klistermærker i en widget
+Slettede klistermærker krøller og slipper
+Guldudgaven glimter, når du vipper telefonen
+
+### App Store (Greek, el)
+
+Τα πρόσφατα αυτοκόλλητά σου σε widget
+Όσα διαγράφεις ξεκολλούν από τη σελίδα
+Η χρυσή έκδοση λάμπει όταν γέρνεις το iPhone
+
+### App Store (Finnish, fi)
+
+Uusimmat tarrasi Koti-valikon widgetissä
+Poistettu tarra käpristyy ja irtoaa
+Kultapainos kimaltaa, kun kallistat
+
+### App Store (Indonesian, id)
+
+Lihat stiker terbaru di widget Layar Utama
+Stiker yang dihapus kini terkelupas
+Edisi emas berkilau saat iPhone dimiringkan
+
+### App Store (Norwegian, nb)
+
+Se de nyeste klistremerkene i en widget
+Slettede klistremerker krøller seg og løsner
+Gullutgaven glitrer når du vipper telefonen
+
+### App Store (Dutch, nl)
+
+Je nieuwste stickers in een widget
+Verwijderde stickers krullen op en laten los
+De gouden editie glanst als je kantelt
+
+### App Store (Polish, pl)
+
+Najnowsze naklejki w widżecie
+Usunięte naklejki zwijają się i odklejają
+Złota edycja mieni się przy przechylaniu
+
+### App Store (Swedish, sv)
+
+Se dina senaste klistermärken i en widget
+Raderade klistermärken rullas ihop och lossnar
+Guldutgåvan skimrar när du lutar telefonen
+
+### App Store (Turkish, tr)
+
+Son çıkartmaların Ana Ekran araç takımında
+Silinen çıkartmalar kıvrılıp sökülüyor
+Altın baskı, telefonu eğince parıldıyor
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)

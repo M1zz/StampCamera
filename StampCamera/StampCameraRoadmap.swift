@@ -65,7 +65,7 @@ extension StampCameraSpec {
         .init(id: "edit.eraser", status: .building,
               title: NSLocalizedString("오려낸 가장자리 손보기", comment: "Roadmap item: touch up cut-out edges"),
               detail: NSLocalizedString("잘못 오려진 곳을 지우거나 되살려 스티커를 다듬어요.", comment: "Roadmap item detail: touch up cut-out edges")),
-        .init(id: "widget.stickers", status: .building,
+        .init(id: "widget.stickers", status: .shipped("2026.52.1"),
               title: NSLocalizedString("홈 화면 위젯", comment: "Roadmap item"),
               detail: NSLocalizedString("모은 스티커를 홈 화면에 걸어 둬요.", comment: "Roadmap item detail")),
         .init(id: "ext.search", status: .building,
