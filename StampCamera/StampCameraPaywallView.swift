@@ -111,19 +111,19 @@ struct PaywallView: View {
             Row(title: String(localized: "스티커 뜯기 · 움직이는 스티커"), marks: [.yes, .yes, .yes]),
             Row(title: String(localized: "메시지 · 키보드에서 쓰기"), marks: [.yes, .yes, .yes]),
             Row(title: String(localized: "복사 · 보내기 (GIF · PNG)"), marks: [.yes, .yes, .yes]),
-            Row(title: String(localized: "수집함"), marks: [.text(albums), .text(unlimited), .text(unlimited)],
+            Row(title: PlanFeature.albums.title, marks: [.text(albums), .text(unlimited), .text(unlimited)],
                 feature: .albums),
-            Row(title: String(localized: "속지"),
+            Row(title: PlanFeature.papers.title,
                 marks: [.text(kinds(FreePlan.papers.count)), .text(kinds(BackgroundStyle.allCases.count)),
                         .text(kinds(BackgroundStyle.allCases.count))],
                 feature: .papers),
-            Row(title: String(localized: "색감"),
+            Row(title: PlanFeature.inks.title,
                 marks: [.text(kinds(FreePlan.inks.count)), .text(kinds(StampInk.allCases.count)),
                         .text(kinds(StampInk.allCases.count))],
                 feature: .inks),
-            Row(title: String(localized: "자유롭게 꾸미기"), marks: [.no, .yes, .yes], feature: .arrange),
-            Row(title: String(localized: "인쇄용 스티커 시트 PDF"), marks: [.no, .no, .yes], feature: .printSheet),
-            Row(title: String(localized: "수집함 이미지로 공유"), marks: [.no, .no, .yes], feature: .albumImage),
+            Row(title: PlanFeature.arrange.title, marks: [.no, .yes, .yes], feature: .arrange),
+            Row(title: PlanFeature.printSheet.title, marks: [.no, .no, .yes], feature: .printSheet),
+            Row(title: PlanFeature.albumImage.title, marks: [.no, .no, .yes], feature: .albumImage),
         ]
     }
 
@@ -478,5 +478,53 @@ struct PlanLockBadge: View {
             .padding(5)
             .background(Circle().fill(.black.opacity(0.6)))
             .accessibilityLabel(String(localized: "잠김, \(feature.tier.title)에서 열려요"))
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension PlanFeature {
+    /// 페이월 비교표와 회원 카드 화면이 함께 읽는 이름.
+    var title: String {
+        switch self {
+        case .albums: String(localized: "수집함")
+        case .papers: String(localized: "속지")
+        case .inks: String(localized: "색감")
+        case .arrange: String(localized: "자유롭게 꾸미기")
+        case .printSheet: String(localized: "인쇄용 스티커 시트 PDF")
+        case .albumImage: String(localized: "수집함 이미지로 공유")
+        }
+    }
+
+    /// 얼마나 열리는지. 이름만으로 충분하면 nil.
+    var note: String? {
+        switch self {
+        case .albums: String(localized: "무제한")
+        case .papers: String(localized: "\(BackgroundStyle.allCases.count)종")
+        case .inks:   String(localized: "\(StampInk.allCases.count)종")
+        case .arrange, .printSheet, .albumImage: nil
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .albums: "books.vertical.fill"
+        case .papers: "doc.richtext"
+        case .inks: "paintpalette.fill"
+        case .arrange: "hand.draw.fill"
+        case .printSheet: "printer.fill"
+        case .albumImage: "square.and.arrow.up"
+        }
+    }
+}
+
+extension PlanTier {
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: PlanFeature.allCases.filter { $0.tier <= self }
+                            .sorted { $0.tier > $1.tier }
+                            .map { .init(icon: $0.systemImage, title: $0.title, detail: $0.note) })
     }
 }

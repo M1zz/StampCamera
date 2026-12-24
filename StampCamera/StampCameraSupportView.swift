@@ -40,13 +40,15 @@ struct StampCameraSupportView: View {
             List {
                 Section {
                     // 산 사람은 눌러서 내 회원 카드로 들어간다
-                    LeeoPlanLink<StampCameraSpec> {
+                    LeeoPlanLink<StampCameraSpec>(plans.tier.plan) {
                         HStack {
                             Label("지금 쓰는 칸", systemImage: "seal")
                             Spacer()
                             Text(plans.tier.title).foregroundStyle(.secondary)
                         }
                         .accessibilityElement(children: .combine)
+                    } plans: {
+                        PaywallView()
                     }
                     if plans.tier < .pro {
                         Button {

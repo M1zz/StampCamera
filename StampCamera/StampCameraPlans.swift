@@ -37,7 +37,7 @@ enum PlanTier: Int, Comparable, CaseIterable {
 }
 
 /// 값을 받고 여는 것들.
-enum PlanFeature: String, Identifiable {
+enum PlanFeature: String, CaseIterable, Identifiable {
     /// 여섯 번째 수집함부터.
     case albums
     /// 무료 셋 밖의 속지.
