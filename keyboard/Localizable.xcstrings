@@ -198,7 +198,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para usar los stickers, activa «Permitir acceso completo».\nAjustes ▸ General ▸ Teclado ▸ Punching Stickers ▸ Permitir acceso completo"
+            "value" : "Para usar los stickers, activa «Permitir acceso total».\nAjustes ▸ General ▸ Teclado ▸ Punching Stickers ▸ Permitir acceso total"
           }
         },
         "de" : {
@@ -222,19 +222,19 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para usar os adesivos, ative “Permitir acesso total”.\nAjustes ▸ Geral ▸ Teclado ▸ Punching Adesivos ▸ Permitir acesso total"
+            "value" : "Para usar os adesivos, ative “Permitir Acesso Total”.\nAjustes ▸ Geral ▸ Teclado ▸ Punching Adesivos ▸ Permitir Acesso Total"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zet ‘Volledige toegang toestaan’ aan om stickers te gebruiken.\nInstellingen ▸ Algemeen ▸ Toetsenbord ▸ Punching Stickers ▸ Volledige toegang toestaan"
+            "value" : "Zet ‘Geef volledige toegang’ aan om stickers te gebruiken.\nInstellingen ▸ Algemeen ▸ Toetsenbord ▸ Punching Stickers ▸ Geef volledige toegang"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby używać naklejek, włącz „Zezwalaj na pełny dostęp”.\nUstawienia ▸ Ogólne ▸ Klawiatura ▸ Naklejki Punching ▸ Zezwalaj na pełny dostęp"
+            "value" : "Aby używać naklejek, włącz „Pełny dostęp”.\nUstawienia ▸ Ogólne ▸ Klawiatura ▸ Naklejki Punching ▸ Pełny dostęp"
           }
         },
         "tr" : {
@@ -252,25 +252,25 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Για να χρησιμοποιήσεις τα αυτοκόλλητα, ενεργοποίησε το «Να επιτρέπεται η πλήρης πρόσβαση».\nΡυθμίσεις ▸ Γενικά ▸ Πληκτρολόγιο ▸ Αυτοκόλλητα Punching ▸ Να επιτρέπεται η πλήρης πρόσβαση"
+            "value" : "Για να χρησιμοποιήσεις τα αυτοκόλλητα, ενεργοποίησε την «Πλήρης πρόσβαση».\nΡυθμίσεις ▸ Γενικά ▸ Πληκτρολόγιο ▸ Αυτοκόλλητα Punching ▸ Πλήρης πρόσβαση"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jos haluat käyttää tarroja, ota käyttöön ”Salli täysi pääsy”.\nAsetukset ▸ Yleiset ▸ Näppäimistö ▸ Punching-tarrat ▸ Salli täysi pääsy"
+            "value" : "Jos haluat käyttää tarroja, ota käyttöön ”Salli täysi käyttöoikeus”.\nAsetukset ▸ Yleiset ▸ Näppäimistö ▸ Punching-tarrat ▸ Salli täysi käyttöoikeus"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "หากต้องการใช้สติกเกอร์ ให้เปิด “อนุญาตการเข้าถึงทั้งหมด”\nการตั้งค่า ▸ ทั่วไป ▸ คีย์บอร์ด ▸ สติกเกอร์ Punching ▸ อนุญาตการเข้าถึงทั้งหมด"
+            "value" : "หากต้องการใช้สติกเกอร์ ให้เปิด “อนุญาตการเข้าถึงทั้งหมด”\nการตั้งค่า ▸ ทั่วไป ▸ แป้นพิมพ์ ▸ สติกเกอร์ Punching ▸ อนุญาตการเข้าถึงทั้งหมด"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chceš-li používat nálepky, zapni „Povolit úplný přístup“.\nNastavení ▸ Obecné ▸ Klávesnice ▸ Nálepky Punching ▸ Povolit úplný přístup"
+            "value" : "Chceš-li používat nálepky, zapni „Povolit plný přístup“.\nNastavení ▸ Obecné ▸ Klávesnice ▸ Nálepky Punching ▸ Povolit plný přístup"
           }
         },
         "da" : {
@@ -282,13 +282,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Untuk memakai stiker, aktifkan “Izinkan Akses Penuh”.\nPengaturan ▸ Umum ▸ Keyboard ▸ Stiker Punching ▸ Izinkan Akses Penuh"
+            "value" : "Untuk memakai stiker, aktifkan “Izinkan Akses Penuh”.\nPengaturan ▸ Umum ▸ Papan Ketik ▸ Stiker Punching ▸ Izinkan Akses Penuh"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For å bruke klistremerker må du slå på «Tillat full tilgang».\nInnstillinger ▸ Generelt ▸ Tastatur ▸ Punching-klistremerker ▸ Tillat full tilgang"
+            "value" : "For å bruke klistremerker må du slå på «Gi full tilgang».\nInnstillinger ▸ Generelt ▸ Tastatur ▸ Punching-klistremerker ▸ Gi full tilgang"
           }
         },
         "sv" : {
@@ -323,7 +323,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching でステッカーをはがすと、\nここに表示されます。"
+            "value" : "Punching でステッカーを型抜きすると、\nここに表示されます。"
           }
         },
         "zh-Hans" : {
@@ -341,13 +341,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Оторвите стикеры в Punching —\nи они появятся здесь."
+            "value" : "Отделите стикеры в Punching —\nи они появятся здесь."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arranca stickers en Punching\ny aparecerán aquí."
+            "value" : "Troquela stickers en Punching\ny aparecerán aquí."
           }
         },
         "de" : {
@@ -377,13 +377,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scheur stickers af in Punching\nen ze verschijnen hier."
+            "value" : "Pons stickers uit in Punching\nen ze verschijnen hier."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oderwij naklejki w Punching,\na pojawią się tutaj."
+            "value" : "Wykrój naklejki w Punching,\na pojawią się tutaj."
           }
         },
         "tr" : {
@@ -395,13 +395,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy bấm nhãn dán trong Punching\nvà chúng sẽ hiện ở đây."
+            "value" : "Hãy tách nhãn dán trong Punching\nvà chúng sẽ hiện ở đây."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Απόσπασε αυτοκόλλητα στο Punching\nκαι θα εμφανιστούν εδώ."
+            "value" : "Κόψε αυτοκόλλητα στο Punching\nκαι θα εμφανιστούν εδώ."
           }
         },
         "fi" : {
@@ -413,37 +413,37 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ฉีกสติกเกอร์ใน Punching\nแล้วจะแสดงที่นี่"
+            "value" : "ไดคัทสติกเกอร์ใน Punching\nแล้วจะแสดงที่นี่"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odtrhni nálepky v Punching\na objeví se tady."
+            "value" : "Vysekni nálepky v Punching\na objeví se tady."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riv klistermærker af i Punching,\nså dukker de op her."
+            "value" : "Stans klistermærker ud i Punching,\nså dukker de op her."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobek stiker di Punching\ndan stiker akan muncul di sini."
+            "value" : "Buat stiker di Punching\ndan stiker akan muncul di sini."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riv av klistremerker i Punching,\nså dukker de opp her."
+            "value" : "Stans ut klistremerker i Punching,\nså dukker de opp her."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riv loss klistermärken i Punching,\nså dyker de upp här."
+            "value" : "Stansa ut klistermärken i Punching,\nså dyker de upp här."
           }
         }
       }
@@ -454,7 +454,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "복사됨 — 붙여넣기 하세요"
+            "value" : "복사됨 — 붙여넣으세요"
           }
         },
         "en" : {

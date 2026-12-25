@@ -174,7 +174,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching でステッカーをはがすと、\nここに表示されます。"
+            "value" : "Punching でステッカーを型抜きすると、\nここに表示されます。"
           }
         },
         "zh-Hans" : {
@@ -192,13 +192,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Оторвите стикеры в Punching —\nи они появятся здесь."
+            "value" : "Отделите стикеры в Punching —\nи они появятся здесь."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arranca stickers en Punching\ny aparecerán aquí."
+            "value" : "Troquela stickers en Punching\ny aparecerán aquí."
           }
         },
         "de" : {
@@ -228,13 +228,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scheur stickers af in Punching\nen ze verschijnen hier."
+            "value" : "Pons stickers uit in Punching\nen ze verschijnen hier."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oderwij naklejki w Punching,\na pojawią się tutaj."
+            "value" : "Wykrój naklejki w Punching,\na pojawią się tutaj."
           }
         },
         "tr" : {
@@ -246,13 +246,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy bấm nhãn dán trong Punching\nvà chúng sẽ hiện ở đây."
+            "value" : "Hãy tách nhãn dán trong Punching\nvà chúng sẽ hiện ở đây."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Απόσπασε αυτοκόλλητα στο Punching\nκαι θα εμφανιστούν εδώ."
+            "value" : "Κόψε αυτοκόλλητα στο Punching\nκαι θα εμφανιστούν εδώ."
           }
         },
         "fi" : {
@@ -264,37 +264,37 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ฉีกสติกเกอร์ใน Punching\nแล้วจะแสดงที่นี่"
+            "value" : "ไดคัทสติกเกอร์ใน Punching\nแล้วจะแสดงที่นี่"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odtrhni nálepky v Punching\na objeví se tady."
+            "value" : "Vysekni nálepky v Punching\na objeví se tady."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riv klistermærker af i Punching,\nså dukker de op her."
+            "value" : "Stans klistermærker ud i Punching,\nså dukker de op her."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobek stiker di Punching\ndan stiker akan muncul di sini."
+            "value" : "Buat stiker di Punching\ndan stiker akan muncul di sini."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riv av klistremerker i Punching,\nså dukker de opp her."
+            "value" : "Stans ut klistremerker i Punching,\nså dukker de opp her."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riv loss klistermärken i Punching,\nså dyker de upp här."
+            "value" : "Stansa ut klistermärken i Punching,\nså dyker de upp här."
           }
         }
       }
@@ -353,7 +353,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zum Teilen von Sticker ist die „App Group“-Einrichtung nötig.\n(Prüfe die Signierungseinstellungen von App und Erweiterung)"
+            "value" : "Zum Teilen von Stickern ist die „App Group“-Einrichtung nötig.\n(Prüfe die Signierungseinstellungen von App und Erweiterung)"
           }
         },
         "fr" : {
@@ -443,7 +443,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "För att dela klistermärken krävs ”App Group”-inställning.\n(Kontrollera signeringsinställningarna för appen och tillägget)"
+            "value" : "För att dela klistermärken krävs inställningen ”App Group”.\n(Kontrollera signeringsinställningarna för appen och tillägget)"
           }
         }
       }
@@ -602,7 +602,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hledání nálepek"
+            "value" : "Hledat nálepky"
           }
         },
         "da" : {
@@ -644,7 +644,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarrojen haku"
+            "value" : "Etsi tarroja"
           }
         },
         "fr" : {
@@ -692,7 +692,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyszukiwanie naklejek"
+            "value" : "Szukaj naklejek"
           }
         },
         "pt-BR" : {

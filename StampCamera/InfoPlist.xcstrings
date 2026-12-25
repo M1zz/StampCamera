@@ -170,7 +170,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching používá fotoaparát, aby měnil okamžiky v nálepky."
+            "value" : "Punching používá fotoaparát, aby z okamžiků vysekával nálepky."
           }
         },
         "da" : {
@@ -188,37 +188,37 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Punching χρησιμοποιεί την κάμερα για να μετατρέπει στιγμές σε αυτοκόλλητα."
+            "value" : "Το Punching χρησιμοποιεί την κάμερα για να κόβει αυτοκόλλητα από τις στιγμές σου."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching uses the camera to turn moments into stickers with the puncher."
+            "value" : "Punching uses the camera so you can punch moments out as stickers."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching uses the camera to turn moments into stickers with the puncher."
+            "value" : "Punching uses the camera so you can punch moments out as stickers."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching usa la cámara para convertir momentos en stickers."
+            "value" : "Punching usa la cámara para troquelar momentos y convertirlos en stickers."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching käyttää kameraa muuttaakseen hetket tarroiksi."
+            "value" : "Punching käyttää kameraa, jotta voit irrottaa hetkiä tarroiksi kuviolävistäjällä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching utilise l’appareil photo pour transformer vos instants en autocollants."
+            "value" : "Punching utilise l’appareil photo pour détacher vos instants en autocollants."
           }
         },
         "id" : {
@@ -230,13 +230,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching usa la fotocamera per trasformare i momenti in adesivi."
+            "value" : "Punching usa la fotocamera per staccare i tuoi momenti e farne adesivi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching は、ひとときをステッカーにはがすためにカメラを使用します。"
+            "value" : "Punching は、ひとときをステッカーに型抜きするためにカメラを使用します。"
           }
         },
         "ko" : {
@@ -248,31 +248,31 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching bruker kameraet til å gjøre øyeblikk om til klistremerker."
+            "value" : "Punching bruker kameraet til å stanse ut øyeblikk som klistremerker."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching gebruikt de camera om momenten in stickers te veranderen."
+            "value" : "Punching gebruikt de camera om momenten als sticker uit te ponsen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching używa aparatu, aby zamieniać chwile w naklejki."
+            "value" : "Punching używa aparatu, aby wykrawać naklejki z Twoich chwil."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Punching usa a câmera para transformar momentos em adesivos."
+            "value" : "O Punching usa a câmera para destacar seus momentos e transformá-los em adesivos."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching использует камеру, чтобы превращать мгновения в стикеры."
+            "value" : "Камера нужна Punching, чтобы фигурным дыроколом превращать мгновения в стикеры."
           }
         },
         "sv" : {
@@ -290,7 +290,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching, anları çıkartmaya dönüştürmek için kamerayı kullanır."
+            "value" : "Punching, anları çıkartma olarak koparmak için kamerayı kullanır."
           }
         },
         "vi" : {
@@ -302,13 +302,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching 使用相机，把瞬间撕成贴纸。"
+            "value" : "Punching 使用相机，把瞬间撕下来做成贴纸。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punching 使用相機，把瞬間撕成貼圖。"
+            "value" : "Punching 使用相機，把瞬間撕下來變成貼圖。"
           }
         }
       }
@@ -320,13 +320,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slouží k zaznamenání místa, kde byla nálepka odtržena."
+            "value" : "Slouží k zaznamenání místa, kde byla nálepka vyseknuta."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bruges til at registrere, hvor et klistermærke blev revet af."
+            "value" : "Bruges til at registrere, hvor et klistermærke blev stanset ud."
           }
         },
         "de" : {
@@ -338,7 +338,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείται για την καταγραφή του σημείου όπου αποσπάστηκε ένα αυτοκόλλητο."
+            "value" : "Η τοποθεσία χρησιμοποιείται για να καταγράφεται πού έκοψες κάθε αυτοκόλλητο."
           }
         },
         "en" : {
@@ -356,7 +356,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se usa para registrar dónde se arrancó un sticker."
+            "value" : "Se usa para registrar dónde se troqueló un sticker."
           }
         },
         "fi" : {
@@ -374,7 +374,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dipakai untuk mencatat tempat stiker disobek."
+            "value" : "Dipakai untuk mencatat tempat stiker dibuat."
           }
         },
         "it" : {
@@ -386,7 +386,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ステッカーにはがした場所を記録するために位置情報を使用します。"
+            "value" : "ステッカーに型抜きした場所を記録するために位置情報を使用します。"
           }
         },
         "ko" : {
@@ -398,19 +398,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brukes til å registrere hvor et klistremerke ble revet av."
+            "value" : "Brukes til å registrere hvor et klistremerke ble stanset ut."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wordt gebruikt om vast te leggen waar een sticker is afgescheurd."
+            "value" : "Wordt gebruikt om vast te leggen waar een sticker is uitgeponst."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Służy do zapisywania miejsca, w którym oderwano naklejkę."
+            "value" : "Służy do zapisywania miejsca, w którym wykrojono naklejkę."
           }
         },
         "pt-BR" : {
@@ -422,19 +422,19 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужно, чтобы записывать место, где оторван стикер."
+            "value" : "Нужно, чтобы записывать место, где вы отделили стикер от снимка."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Används för att registrera var ett klistermärke revs loss."
+            "value" : "Används för att registrera var ett klistermärke stansades ut."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใช้เพื่อบันทึกสถานที่ที่ฉีกสติกเกอร์"
+            "value" : "ใช้เพื่อบันทึกสถานที่ที่ไดคัทสติกเกอร์"
           }
         },
         "tr" : {
@@ -446,7 +446,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dùng để ghi lại nơi nhãn dán được bấm ra."
+            "value" : "Dùng để ghi lại nơi nhãn dán được tách ra."
           }
         },
         "zh-Hans" : {

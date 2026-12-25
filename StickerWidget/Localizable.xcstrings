@@ -48,7 +48,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mes stickers"
+            "value" : "Mes autocollants"
           }
         },
         "es" : {
@@ -60,7 +60,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I miei sticker"
+            "value" : "I miei adesivi"
           }
         },
         "pt-BR" : {
@@ -90,7 +90,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Moje samolepky"
+            "value" : "Moje nálepky"
           }
         },
         "da" : {
@@ -154,7 +154,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "찍은 스티커가 여기 걸려요"
+            "value" : "뜯은 스티커가 여기 걸려요"
           }
         },
         "en" : {
@@ -190,13 +190,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hier hängen deine Sticker"
+            "value" : "Hier hängen bald deine Sticker"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vos stickers s’afficheront ici"
+            "value" : "Vos autocollants s’afficheront ici"
           }
         },
         "es" : {
@@ -208,7 +208,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qui vedrai i tuoi sticker"
+            "value" : "Qui vedrai i tuoi adesivi"
           }
         },
         "pt-BR" : {
@@ -238,13 +238,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tady uvidíte své samolepky"
+            "value" : "Tady uvidíš své nálepky"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her hænger dine klistermærker"
+            "value" : "Her kommer dine klistermærker til at hænge"
           }
         },
         "el" : {
@@ -268,7 +268,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her henger klistremerkene dine"
+            "value" : "Her kommer klistremerkene dine til å henge"
           }
         },
         "nl" : {
@@ -344,7 +344,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Affichez vos stickers sur l’écran d’accueil."
+            "value" : "Affichez vos autocollants sur l’écran d’accueil."
           }
         },
         "es" : {
@@ -356,7 +356,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Appendi i tuoi sticker alla schermata Home."
+            "value" : "Appendi i tuoi adesivi alla schermata Home."
           }
         },
         "pt-BR" : {
@@ -386,7 +386,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vystavte si samolepky na ploše."
+            "value" : "Vystav si nasbírané nálepky na ploše."
           }
         },
         "da" : {
@@ -398,7 +398,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κρέμασε τα αυτοκόλλητά σου στην οθόνη αφετηρίας."
+            "value" : "Κρέμασε τα αυτοκόλλητά σου στην οθόνη Αφετηρίας."
           }
         },
         "fi" : {
