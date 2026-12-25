@@ -48801,7 +48801,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet na ekran początkowy"
+            "value" : "Widżet na ekran główny"
           }
         },
         "sv" : {
@@ -48949,7 +48949,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Powieś zebrane naklejki na ekranie początkowym."
+            "value" : "Powieś zebrane naklejki na ekranie głównym."
           }
         },
         "sv" : {
