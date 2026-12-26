@@ -40,6 +40,7 @@ struct KkukAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenKkukCameraIntent(),
             phrases: [
+                "\(.applicationName) 카메라 켜 줘",
                 "\(.applicationName) 열기",
                 "\(.applicationName)으로 사진 찍기"
             ],
@@ -49,6 +50,7 @@ struct KkukAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CopyLatestStickerIntent(),
             phrases: [
+                "\(.applicationName)에서 최근 스티커 복사해 줘",
                 "\(.applicationName) 마지막 스티커 복사해줘",
                 "\(.applicationName) 최근 스티커"
             ],
@@ -58,6 +60,7 @@ struct KkukAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: FindStickersIntent(),
             phrases: [
+                "\(.applicationName)에서 내 스티커 찾을래",
                 "\(.applicationName)에서 스티커 찾아줘"
             ],
             shortTitle: "스티커 찾기",
@@ -66,6 +69,7 @@ struct KkukAppShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenStampIntent(),
             phrases: [
+                "\(.applicationName)에서 \(\.$target) 보여 줘",
                 "\(.applicationName)에서 \(\.$target) 열어줘"
             ],
             shortTitle: "스티커 열기",
