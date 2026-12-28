@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+Siri에게 더 편한 말로 부탁할 수 있어요
+설정에서 지금 쓰는 요금제를 바로 확인해요
+구매한 분은 설정에서 회원 카드를 볼 수 있어요
+문구를 더 자연스럽게 다듬었어요
+
+### App Store (en)
+
+Ask Siri in more natural ways
+See your current plan in Settings
+Buyers can view a member card in Settings
+Wording reads more naturally throughout
+
+### App Store (en-GB)
+
+Ask Siri in more natural ways
+See your current plan in Settings
+Buyers can view a member card in Settings
+Wording reads more naturally throughout
+
+### App Store (zh-Hans)
+
+可以用更自然的说法让 Siri 帮忙
+在设置中一眼看到当前方案
+已购买的用户可在设置中查看会员卡
+界面文字更自然、更好读
+
+### App Store (zh-Hant)
+
+可以用更自然的說法請 Siri 幫忙
+在設定中一眼看到目前方案
+已購買的使用者可在設定中查看會員卡
+介面文字更自然、更好讀
+
+### App Store (ja)
+
+Siriにもっと自然な言い方で頼めます
+設定で今のプランをすぐ確認できます
+購入した方は設定で会員カードを見られます
+表示の言葉をより自然に整えました
+
+### App Store (Russian)
+
+Просите Siri более естественными фразами
+Текущий тариф сразу виден в настройках
+Карта участника в настройках для купивших
+Тексты в приложении стали естественнее
+
+### App Store (Spanish)
+
+Pídeselo a Siri con frases más naturales
+Consulta tu plan actual en Ajustes
+Si compraste, verás tu tarjeta de miembro
+Los textos ahora suenan más naturales
+
+### App Store (German)
+
+Bitte Siri mit natürlicheren Sätzen
+Dein aktueller Tarif in den Einstellungen
+Nach dem Kauf: Mitgliedskarte ansehen
+Texte in der App klingen jetzt natürlicher
+
+### App Store (French)
+
+Parlez à Siri plus naturellement
+Votre offre actuelle visible dans Réglages
+Après achat, voyez votre carte de membre
+Des textes plus naturels dans toute l'app
+
+### App Store (Italian)
+
+Chiedi a Siri con frasi più naturali
+Vedi il tuo piano attuale in Impostazioni
+Dopo l'acquisto vedi la tessera socio
+Testi più naturali in tutta l'app
+
+### App Store (pt-BR)
+
+Peça à Siri com frases mais naturais
+Veja seu plano atual nos Ajustes
+Comprou? Veja seu cartão de membro
+Textos mais naturais em todo o app
+
+### App Store (Thai)
+
+สั่ง Siri ด้วยคำพูดที่เป็นธรรมชาติขึ้น
+ดูแพ็กเกจที่ใช้อยู่ได้ทันทีในการตั้งค่า
+ผู้ที่ซื้อแล้วดูบัตรสมาชิกได้ในการตั้งค่า
+ปรับข้อความในแอปให้อ่านเป็นธรรมชาติขึ้น
+
+### App Store (Vietnamese)
+
+Nhờ Siri bằng những câu nói tự nhiên hơn
+Xem ngay gói đang dùng trong Cài đặt
+Người đã mua xem được thẻ thành viên
+Câu chữ trong ứng dụng tự nhiên hơn
+
+### App Store (Czech)
+
+Řekněte si Siri přirozenějšími větami
+Aktuální tarif najdete hned v Nastavení
+Po nákupu uvidíte členskou kartu
+Texty v aplikaci znějí přirozeněji
+
+### App Store (Danish)
+
+Spørg Siri med mere naturlige sætninger
+Se din nuværende plan i Indstillinger
+Efter køb kan du se dit medlemskort
+Teksterne i appen lyder mere naturlige
+
+### App Store (Greek)
+
+Μιλήστε στο Siri με πιο φυσικές φράσεις
+Το τρέχον πρόγραμμά σας στις Ρυθμίσεις
+Μετά την αγορά, δείτε την κάρτα μέλους
+Πιο φυσικά κείμενα σε όλη την εφαρμογή
+
+### App Store (Finnish)
+
+Pyydä Siriltä luontevammilla lauseilla
+Näet nykyisen pakettisi asetuksista
+Oston jälkeen näet jäsenkorttisi
+Sovelluksen tekstit ovat luontevampia
+
+### App Store (Indonesian)
+
+Minta ke Siri dengan kalimat lebih alami
+Lihat paket Anda saat ini di Pengaturan
+Setelah membeli, lihat kartu anggota Anda
+Teks di aplikasi kini terasa lebih alami
+
+### App Store (Norwegian Bokmål)
+
+Spør Siri med mer naturlige setninger
+Se planen du har nå i Innstillinger
+Etter kjøp kan du se medlemskortet ditt
+Tekstene i appen er mer naturlige
+
+### App Store (Dutch)
+
+Vraag het Siri met natuurlijkere zinnen
+Je huidige plan staat in Instellingen
+Na aankoop zie je je lidmaatschapskaart
+Teksten in de app lezen nu natuurlijker
+
+### App Store (Polish)
+
+Poproś Siri bardziej naturalnymi słowami
+Sprawdź swój obecny plan w Ustawieniach
+Po zakupie zobaczysz kartę członkowską
+Teksty w aplikacji brzmią naturalniej
+
+### App Store (Swedish)
+
+Be Siri med mer naturliga fraser
+Se din nuvarande plan i Inställningar
+Efter köp kan du se ditt medlemskort
+Texterna i appen låter mer naturliga
+
+### App Store (Turkish)
+
+Siri'den daha doğal cümlelerle isteyin
+Geçerli planınızı Ayarlar'da hemen görün
+Satın alanlar üye kartını görebilir
+Uygulamadaki metinler artık daha doğal
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
