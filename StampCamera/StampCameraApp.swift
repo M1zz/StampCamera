@@ -35,7 +35,7 @@ struct StampCameraApp: App {
                 .onOpenURL { router.handle(url: $0) }
                 // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 요금제를 연다 (LeeoKit).
                 .leeoSaleBanner { showsSalePaywall = true }
-                .sheet(isPresented: $showsSalePaywall) { PaywallView() }
+                .sheet(isPresented: $showsSalePaywall) { PaywallView(source: "sale") }
                 // 영수증을 읽고 요금제를 불러온다 (팁 상품도 같은 스토어가 불러온다)
                 .task { await PunchingPlans.shared.refresh() }
                 // 모은 스티커를 Siri · Spotlight 가 찾게 — 열 때와 뒤로 보낼 때 다시 싣는다

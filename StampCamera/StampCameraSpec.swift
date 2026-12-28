@@ -38,6 +38,8 @@ enum StampCameraSpec: LeeoAppSpec {
                 freeLimits: [PlanFeature.albums.rawValue: FreePlan.albumLimit,
                              PlanFeature.papers.rawValue: FreePlan.papers.count,
                              PlanFeature.inks.rawValue: FreePlan.inks.count],
+                // proOnly 는 "무료 몫이 없는 것" 이라는 뜻이다(Pro 칸이라는 뜻이 아니다).
+                // 순서 바꾸기는 Plus 부터, 인쇄 시트와 이미지 공유는 Pro 에서 열린다. 어느 칸인지는 `PlanFeature.tier` 한 곳에 있다.
                 proOnly: [PlanFeature.arrange.rawValue, PlanFeature.printSheet.rawValue,
                           PlanFeature.albumImage.rawValue]),
             // 팁은 같은 스토어가 들고 있어야 결제 리스너 하나로 센다. ⚠️ 기능을 여는 상품이 아니다.
