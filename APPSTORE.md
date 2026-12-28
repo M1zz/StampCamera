@@ -62,6 +62,12 @@ https://m1zz.github.io/StampCamera/
 
 모든 스티커와 사진은 기기 안에만 저장돼요.
 
+무료 · Plus · Pro
+뜯기, 담기, 메시지와 키보드로 보내기, 복사와 공유는 무료로 끝없이 써요. 수집함 5권, 속지 3종, 색감 3종도 무료예요.
+Plus는 수집함 무제한, 속지 10종, 색감 6종, 스티커 순서 바꾸기를 열어요.
+Pro는 Plus의 모든 것에 인쇄용 스티커 시트(PDF)와 수집함 이미지 공유를 더해요.
+Plus와 Pro는 주 · 월 · 연 구독이나 평생 구매 중에서 고를 수 있어요.
+
 구독 안내
 펀칭 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -128,6 +134,12 @@ Punching は、カメラに映った場面をステッカーにはがすカメ�
 前に撮った写真もステッカーにして、ブックに入れられます。
 
 すべてのステッカーと写真は、デバイスの中にだけ保存されます。
+
+無料 · Plus · Pro
+ステッカー作り、保存、メッセージやキーボードでの送信、コピーと共有は無料でいくらでも使えます。ブック5冊、台紙3種類、色合い3種類も無料です。
+Plusでは、ブックが無制限に、台紙は10種類、色合いは6種類になり、ステッカーの並べ替えもできます。
+Proでは、Plusのすべてに加えて、印刷用ステッカーシート(PDF)とブックの画像共有が使えます。
+PlusとProは、週・月・年のサブスクリプションか買い切りから選べます。
 
 サブスクリプションについて
 Punching の Plus と Pro は自動更新のサブスクリプションです。 期間終了の24時間前までに解約しない限り、Apple Account に自動で請求され更新されます。設定のサブスクリプション管理からいつでも解約できます。
@@ -196,6 +208,12 @@ Turn photos you took earlier into stickers and add them to a book.
 
 All your stickers and photos are stored only on your device.
 
+Free · Plus · Pro
+Punching, saving, sending from Messages and the keyboard, copying and sharing are free with no limit. Five books, three papers and three looks are free too.
+Plus opens unlimited books, all ten papers, all six looks, and reordering your stickers.
+Pro adds the printable sticker sheet (PDF) and sharing a book as an image on top of everything in Plus.
+Plus and Pro are available as a weekly, monthly or yearly subscription, or as a one-time lifetime purchase.
+
 Subscriptions
 Punching Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the current period ends. Manage or cancel anytime in Settings.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -262,6 +280,12 @@ Import from Photos
 Turn photos you took earlier into stickers and add them to a book.
 
 All your stickers and photos are stored only on your device.
+
+Free · Plus · Pro
+Punching, saving, sending from Messages and the keyboard, copying and sharing are free with no limit. Five books, three papers and three looks are free too.
+Plus opens unlimited books, all ten papers, all six looks, and reordering your stickers.
+Pro adds the printable sticker sheet (PDF) and sharing a book as an image on top of everything in Plus.
+Plus and Pro are available as a weekly, monthly or yearly subscription, or as a one-off lifetime purchase.
 
 Subscriptions
 Punching Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless cancelled at least 24 hours before the current period ends. Manage or cancel any time in Settings.
@@ -330,6 +354,12 @@ Punching 是一款把镜头里的画面撕成贴纸的相机 App。
 
 所有贴纸和照片都只保存在你的设备中。
 
+免费 · Plus · Pro
+制作贴纸、收藏、在信息和键盘中发送、拷贝与分享都可以免费无限使用。5 本收藏册、3 种内页、3 种色调也免费。
+Plus 解锁无限收藏册、全部 10 种内页、全部 6 种色调，以及调整贴纸顺序。
+Pro 在 Plus 的基础上增加可打印贴纸页 (PDF) 和以图片分享收藏册。
+Plus 和 Pro 可选择按周、按月、按年订阅，或一次买断。
+
 订阅说明
 Punching Plus 和 Pro 均为自动续期订阅。 费用从你的 Apple 账户扣除，除非在当期结束前至少 24 小时取消，否则将自动续期。可随时在“设置”中管理或取消。
 使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -396,6 +426,12 @@ Punching 是一款把鏡頭裡的畫面撕成貼圖的相機 App。
 以前拍的照片也能做成貼圖，收進收藏冊。
 
 所有貼圖和照片都只儲存在你的裝置中。
+
+免費 · Plus · Pro
+製作貼圖、收藏、在訊息和鍵盤中傳送、拷貝與分享都可以免費無限使用。5 本收藏冊、3 種內頁、3 種色調也免費。
+Plus 解鎖無限收藏冊、全部 10 種內頁、全部 6 種色調，以及調整貼圖順序。
+Pro 在 Plus 的基礎上增加可列印貼紙頁 (PDF) 和以圖片分享收藏冊。
+Plus 和 Pro 可選擇按週、按月、按年訂閱，或一次買斷。
 
 訂閱說明
 Punching Plus 與 Pro 皆為自動續訂訂閱。 費用會從你的 Apple 帳號扣款，除非在當期結束前至少 24 小時取消，否則將自動續訂。可隨時在「設定」中管理或取消。
@@ -464,6 +500,12 @@ Punching — камера, которая отрывает всё, что вы �
 
 Все стикеры и фото хранятся только на вашем устройстве.
 
+Бесплатно · Plus · Pro
+Создавать стикеры, сохранять их, отправлять из Сообщений и с клавиатуры, копировать и делиться можно бесплатно и без ограничений. Бесплатно доступны 5 альбомов, 3 вида бумаги и 3 стиля.
+Plus открывает неограниченное число альбомов, все 10 видов бумаги, все 6 стилей и изменение порядка стикеров.
+Pro добавляет ко всему, что есть в Plus, лист стикеров для печати (PDF) и возможность поделиться альбомом как картинкой.
+Plus и Pro доступны по подписке на неделю, месяц или год либо как разовая покупка навсегда.
+
 Подписки
 Punching Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Аккаунта Apple, и подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -530,6 +572,12 @@ Importa desde Fotos
 Convierte en stickers las fotos que hiciste antes y añádelas a un álbum.
 
 Todos tus stickers y fotos se guardan solo en tu dispositivo.
+
+Gratis · Plus · Pro
+Crear stickers, guardarlos, enviarlos desde Mensajes y el teclado, copiarlos y compartirlos es gratis y sin límite. También son gratis 5 álbumes, 3 papeles y 3 tonos.
+Plus abre álbumes ilimitados, los 10 papeles, los 6 tonos y la opción de reordenar tus stickers.
+Pro añade a todo lo de Plus la hoja de stickers para imprimir (PDF) y compartir un álbum como imagen.
+Plus y Pro están disponibles como suscripción semanal, mensual o anual, o como compra única de por vida.
 
 Suscripciones
 Las suscripciones a Punching Plus y Pro son de renovación automática. El cargo se realiza en tu cuenta de Apple y la suscripción se renueva salvo que la canceles al menos 24 horas antes de que termine el periodo. Puedes gestionarla o cancelarla cuando quieras en Ajustes.
@@ -598,6 +646,12 @@ Verwandle früher aufgenommene Fotos in Sticker und füge sie einer Sammlung hin
 
 Alle Sticker und Fotos werden nur auf deinem Gerät gespeichert.
 
+Kostenlos · Plus · Pro
+Sticker stanzen, sammeln, in Nachrichten und über die Tastatur senden, kopieren und teilen ist kostenlos und unbegrenzt. Auch 5 Sammlungen, 3 Papiere und 3 Looks sind kostenlos.
+Plus öffnet unbegrenzt viele Sammlungen, alle 10 Papiere, alle 6 Looks und das Umsortieren deiner Sticker.
+Pro bietet zusätzlich zu allem aus Plus den Sticker-Bogen zum Drucken (PDF) und das Teilen einer Sammlung als Bild.
+Plus und Pro gibt es als Wochen-, Monats- oder Jahresabo oder als einmaligen Kauf auf Lebenszeit.
+
 Abonnements
 Punching Plus und Pro sind sich automatisch verlängernde Abos. Die Zahlung erfolgt über deinen Apple Account. Das Abo verlängert sich, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums kündigst. Verwalten oder kündigen kannst du jederzeit in den Einstellungen.
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -664,6 +718,12 @@ Importer depuis Photos
 Transformez en autocollants des photos prises plus tôt et ajoutez-les à un classeur.
 
 Tous vos autocollants et photos restent uniquement sur votre appareil.
+
+Gratuit · Plus · Pro
+Créer des autocollants, les ranger, les envoyer depuis Messages et le clavier, les copier et les partager : tout cela est gratuit et sans limite. 5 classeurs, 3 papiers et 3 rendus sont aussi gratuits.
+Plus ouvre les classeurs illimités, les 10 papiers, les 6 rendus et la réorganisation de vos autocollants.
+Pro ajoute à tout le contenu de Plus la planche d’autocollants à imprimer (PDF) et le partage d’un classeur en image.
+Plus et Pro sont proposés en abonnement hebdomadaire, mensuel ou annuel, ou en achat unique à vie.
 
 Abonnements
 Les abonnements Punching Plus et Pro sont à renouvellement automatique. Le paiement est débité sur votre compte Apple, et l’abonnement est reconduit sauf résiliation au moins 24 heures avant la fin de la période en cours. Gérez-le ou résiliez-le à tout moment dans Réglages.
@@ -732,6 +792,12 @@ Trasforma in adesivi le foto scattate in precedenza e aggiungile a un album.
 
 Tutti i tuoi adesivi e le tue foto restano solo sul tuo dispositivo.
 
+Gratis · Plus · Pro
+Creare adesivi, conservarli, inviarli da Messaggi e dalla tastiera, copiarli e condividerli è gratis e senza limiti. Sono gratis anche 5 album, 3 tipi di carta e 3 stili.
+Plus apre album illimitati, tutti i 10 tipi di carta, tutti i 6 stili e la possibilità di riordinare gli adesivi.
+Pro aggiunge a tutto ciò che offre Plus il foglio di adesivi da stampare (PDF) e la condivisione di un album come immagine.
+Plus e Pro sono disponibili con abbonamento settimanale, mensile o annuale, oppure con un acquisto unico a vita.
+
 Abbonamenti
 Gli abbonamenti Punching Plus e Pro si rinnovano automaticamente. Il pagamento viene addebitato sul tuo Account Apple e l’abbonamento si rinnova se non lo disdici almeno 24 ore prima della fine del periodo. Puoi gestirlo o disdirlo in qualsiasi momento in Impostazioni.
 Condizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -798,6 +864,12 @@ Importe das Fotos
 Transforme em adesivos as fotos que você tirou antes e adicione-as a um álbum.
 
 Todos os seus adesivos e fotos ficam guardados somente no seu aparelho.
+
+Grátis · Plus · Pro
+Criar adesivos, guardar, enviar pelo Mensagens e pelo teclado, copiar e compartilhar é grátis e sem limite. Também são grátis 5 álbuns, 3 papéis e 3 estilos.
+O Plus libera álbuns ilimitados, os 10 papéis, os 6 estilos e a reordenação dos adesivos.
+O Pro acrescenta a tudo do Plus a folha de adesivos para imprimir (PDF) e o compartilhamento de um álbum como imagem.
+Plus e Pro estão disponíveis em assinatura semanal, mensal ou anual, ou em compra única vitalícia.
 
 Assinaturas
 As assinaturas Punching Plus e Pro são renovadas automaticamente. A cobrança é feita na sua Conta Apple, e a assinatura é renovada a menos que você cancele pelo menos 24 horas antes do fim do período. Gerencie ou cancele quando quiser em Ajustes.
@@ -866,6 +938,12 @@ Verander eerder gemaakte foto’s in stickers en voeg ze toe aan een verzameling
 
 Al je stickers en foto’s worden alleen op je apparaat bewaard.
 
+Gratis · Plus · Pro
+Stickers maken, bewaren, versturen via Berichten en het toetsenbord, kopiëren en delen is gratis en onbeperkt. Ook 5 verzamelingen, 3 soorten papier en 3 looks zijn gratis.
+Plus opent onbeperkt verzamelingen, alle 10 soorten papier, alle 6 looks en het herschikken van je stickers.
+Pro voegt aan alles van Plus het stickervel om te printen (pdf) en het delen van een verzameling als afbeelding toe.
+Plus en Pro zijn er als week-, maand- of jaarabonnement, of als eenmalige aankoop voor altijd.
+
 Abonnementen
 Punching Plus en Pro zijn automatisch verlengende abonnementen. De betaling loopt via je Apple Account en het abonnement wordt verlengd, tenzij je minstens 24 uur voor het einde van de periode opzegt. Beheer of zeg op wanneer je wilt in Instellingen.
 Gebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -932,6 +1010,12 @@ Importuj ze Zdjęć
 Zamień wcześniej zrobione zdjęcia w naklejki i dodaj je do albumu.
 
 Wszystkie naklejki i zdjęcia są przechowywane wyłącznie na Twoim urządzeniu.
+
+Za darmo · Plus · Pro
+Tworzenie naklejek, zbieranie ich, wysyłanie z Wiadomości i klawiatury, kopiowanie i udostępnianie jest darmowe i bez limitu. Za darmo masz też 5 albumów, 3 rodzaje papieru i 3 style.
+Plus otwiera nieograniczoną liczbę albumów, wszystkie 10 rodzajów papieru, wszystkie 6 stylów i zmianę kolejności naklejek.
+Pro dodaje do wszystkiego z Plus arkusz naklejek do druku (PDF) i udostępnianie albumu jako obrazu.
+Plus i Pro są dostępne w subskrypcji tygodniowej, miesięcznej lub rocznej albo jako jednorazowy zakup na zawsze.
 
 Subskrypcje
 Punching Plus i Pro to subskrypcje odnawiane automatycznie. Opłata jest pobierana z Twojego konta Apple, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu. Zarządzaj subskrypcją lub anuluj ją w dowolnej chwili w Ustawieniach.
@@ -1000,6 +1084,12 @@ Daha önce çektiğin fotoğrafları çıkartmaya dönüştürüp bir koleksiyon
 
 Tüm çıkartmaların ve fotoğrafların yalnızca cihazında saklanır.
 
+Ücretsiz · Plus · Pro
+Çıkartma oluşturmak, biriktirmek, Mesajlar ve klavyeden göndermek, kopyalamak ve paylaşmak ücretsiz ve sınırsızdır. 5 koleksiyon, 3 kâğıt ve 3 filtre de ücretsizdir.
+Plus; sınırsız koleksiyonu, 10 kâğıdın ve 6 filtrenin tamamını ve çıkartmaları yeniden sıralamayı açar.
+Pro, Plus’taki her şeye yazdırmalık çıkartma sayfasını (PDF) ve koleksiyonu görsel olarak paylaşmayı ekler.
+Plus ve Pro; haftalık, aylık veya yıllık abonelikle ya da tek seferlik ömür boyu satın almayla kullanılabilir.
+
 Abonelikler
 Punching Plus ve Pro otomatik yenilenen aboneliklerdir. Ödeme Apple Hesabınızdan alınır ve dönem bitmeden en az 24 saat önce iptal edilmezse abonelik yenilenir. Ayarlar'dan istediğiniz zaman yönetebilir veya iptal edebilirsiniz.
 Kullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1066,6 +1156,12 @@ Nhập từ Ảnh
 Biến những bức ảnh đã chụp trước đó thành nhãn dán và thêm vào bộ sưu tập.
 
 Mọi nhãn dán và ảnh chỉ được lưu trong thiết bị của bạn.
+
+Miễn phí · Plus · Pro
+Tạo nhãn dán, lưu lại, gửi từ Tin nhắn và bàn phím, sao chép và chia sẻ đều miễn phí và không giới hạn. 5 bộ sưu tập, 3 loại giấy nền và 3 màu ảnh cũng miễn phí.
+Plus mở không giới hạn bộ sưu tập, đủ 10 loại giấy nền, đủ 6 màu ảnh và sắp xếp lại thứ tự nhãn dán.
+Pro có mọi thứ của Plus, thêm tờ nhãn dán để in (PDF) và chia sẻ bộ sưu tập dưới dạng ảnh.
+Plus và Pro có gói đăng ký theo tuần, tháng, năm hoặc mua một lần dùng trọn đời.
 
 Gói đăng ký
 Punching Plus và Pro là các gói đăng ký tự động gia hạn. Phí được tính vào Tài khoản Apple của bạn và gói sẽ tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong Cài đặt.
@@ -1134,6 +1230,12 @@ Punching: Ζωντανά αυτοκόλλητα
 
 Όλα τα αυτοκόλλητα και οι φωτογραφίες αποθηκεύονται μόνο στη συσκευή σου.
 
+Δωρεάν · Plus · Pro
+Η δημιουργία αυτοκόλλητων, η αποθήκευση, η αποστολή από τα Μηνύματα και το πληκτρολόγιο, η αντιγραφή και η κοινοποίηση είναι δωρεάν και χωρίς όριο. Δωρεάν είναι επίσης 5 άλμπουμ, 3 χαρτιά και 3 φίλτρα.
+Το Plus ανοίγει απεριόριστα άλμπουμ, και τα 10 χαρτιά, και τα 6 φίλτρα, καθώς και την αλλαγή σειράς των αυτοκόλλητων.
+Το Pro προσθέτει σε όλα όσα έχει το Plus το φύλλο αυτοκόλλητων προς εκτύπωση (PDF) και την κοινοποίηση άλμπουμ ως εικόνα.
+Τα Plus και Pro διατίθενται με εβδομαδιαία, μηνιαία ή ετήσια συνδρομή, ή με εφάπαξ αγορά για πάντα.
+
 Συνδρομές
 Τα Punching Plus και Pro είναι συνδρομές με αυτόματη ανανέωση. Η χρέωση γίνεται στον λογαριασμό Apple σου και η συνδρομή ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Διαχειρίσου ή ακύρωσε τη συνδρομή οποτεδήποτε από τις Ρυθμίσεις.
 Όροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1200,6 +1302,12 @@ Tuo Kuvista
 Muuta aiemmin ottamasi kuvat tarroiksi ja lisää ne albumiin.
 
 Kaikki tarrasi ja kuvasi tallennetaan vain laitteellesi.
+
+Ilmainen · Plus · Pro
+Tarrojen tekeminen, tallentaminen, lähettäminen Viesteistä ja näppäimistöltä sekä kopiointi ja jakaminen ovat ilmaisia ilman rajoituksia. Ilmaiseksi saat myös 5 albumia, 3 paperia ja 3 ilmettä.
+Plus avaa rajattomasti albumeita, kaikki 10 paperia, kaikki 6 ilmettä ja tarrojen järjestyksen muuttamisen.
+Pro lisää kaiken Plussaan kuuluvan päälle tulostettavan tarra-arkin (PDF) ja albumin jakamisen kuvana.
+Plus ja Pro ovat saatavilla viikko-, kuukausi- tai vuositilauksena tai kertaostoksena pysyvästi.
 
 Tilaukset
 Punching Plus ja Pro ovat automaattisesti uusiutuvia tilauksia. Maksu veloitetaan Apple-tililtäsi, ja tilaus uusiutuu, ellei sitä peruta vähintään 24 tuntia ennen jakson päättymistä. Hallitse tai peru tilaus milloin tahansa Asetuksissa.
@@ -1268,6 +1376,12 @@ Punching คือแอปกล้องที่ฉีกสิ่งที�
 
 สติกเกอร์และรูปภาพทั้งหมดถูกเก็บไว้ในอุปกรณ์ของคุณเท่านั้น
 
+ฟรี · Plus · Pro
+การสร้างสติกเกอร์ เก็บสะสม ส่งจากแอปข้อความและคีย์บอร์ด คัดลอกและแชร์ ใช้ได้ฟรีไม่จำกัด อัลบั้ม 5 เล่ม กระดาษ 3 แบบ และโทนภาพ 3 แบบก็ฟรีเช่นกัน
+Plus ปลดล็อกอัลบั้มไม่จำกัด กระดาษครบ 10 แบบ โทนภาพครบ 6 แบบ และการจัดลำดับสติกเกอร์ใหม่
+Pro มีทุกอย่างใน Plus พร้อมแผ่นสติกเกอร์สำหรับพิมพ์ (PDF) และการแชร์อัลบั้มเป็นรูปภาพ
+Plus และ Pro เลือกได้ทั้งแบบสมาชิกรายสัปดาห์ รายเดือน รายปี หรือซื้อครั้งเดียวใช้ได้ตลอด
+
 การสมัครสมาชิก
 Punching Plus และ Pro เป็นการสมัครสมาชิกที่ต่ออายุอัตโนมัติ ระบบจะเรียกเก็บเงินจากบัญชี Apple ของคุณและต่ออายุให้ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า
 ข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1334,6 +1448,12 @@ Import z Fotek
 Změň dřív pořízené fotky v nálepky a přidej je do alba.
 
 Všechny nálepky a fotky se ukládají jen do tvého zařízení.
+
+Zdarma · Plus · Pro
+Vytváření nálepek, ukládání, posílání ze Zpráv a z klávesnice, kopírování a sdílení je zdarma a bez omezení. Zdarma je také 5 alb, 3 papíry a 3 styly.
+Plus otevírá neomezený počet alb, všech 10 papírů, všech 6 stylů a změnu pořadí nálepek.
+Pro přidává ke všemu z Plus arch nálepek k vytištění (PDF) a sdílení alba jako obrázku.
+Plus i Pro lze pořídit jako týdenní, měsíční nebo roční předplatné, nebo jednorázově navždy.
 
 Předplatné
 Punching Plus a Pro jsou automaticky obnovovaná předplatná. Platba se strhává z tvého Apple účtu a předplatné se obnoví, pokud ho nezrušíš alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžeš kdykoli v Nastavení.
@@ -1402,6 +1522,12 @@ Gør tidligere tagne fotos til klistermærker, og føj dem til et album.
 
 Alle dine klistermærker og fotos gemmes kun på din enhed.
 
+Gratis · Plus · Pro
+Det er gratis og uden grænser at lave klistermærker, gemme dem, sende dem fra Beskeder og tastaturet, kopiere og dele dem. 5 album, 3 slags papir og 3 looks er også gratis.
+Plus åbner ubegrænsede album, alle 10 slags papir, alle 6 looks og muligheden for at ændre rækkefølgen på dine klistermærker.
+Pro giver dig alt i Plus samt arket med klistermærker til print (PDF) og deling af et album som billede.
+Plus og Pro fås som ugentligt, månedligt eller årligt abonnement eller som et engangskøb for altid.
+
 Abonnementer
 Punching Plus og Pro er abonnementer, der fornyes automatisk. Betalingen trækkes på din Apple-konto, og abonnementet fornyes, medmindre du opsiger det mindst 24 timer før perioden slutter. Administrer eller opsig når som helst i Indstillinger.
 Brugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1468,6 +1594,12 @@ Impor dari Foto
 Ubah foto yang kamu ambil sebelumnya menjadi stiker dan tambahkan ke album.
 
 Semua stiker dan fotomu hanya disimpan di perangkatmu.
+
+Gratis · Plus · Pro
+Membuat stiker, menyimpannya, mengirim dari Pesan dan keyboard, menyalin, dan membagikan semuanya gratis tanpa batas. 5 album, 3 kertas, dan 3 gaya juga gratis.
+Plus membuka album tanpa batas, semua 10 kertas, semua 6 gaya, dan mengatur ulang urutan stiker.
+Pro menambahkan lembar stiker untuk dicetak (PDF) dan berbagi album sebagai gambar di atas semua yang ada di Plus.
+Plus dan Pro tersedia sebagai langganan mingguan, bulanan, atau tahunan, atau pembelian sekali untuk selamanya.
 
 Langganan
 Punching Plus dan Pro adalah langganan yang diperpanjang otomatis. Pembayaran ditagihkan ke Akun Apple Anda dan langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir. Kelola atau batalkan kapan saja di Pengaturan.
@@ -1536,6 +1668,12 @@ Gjør bilder du har tatt tidligere, om til klistremerker, og legg dem til i et a
 
 Alle klistremerkene og bildene dine lagres bare på enheten din.
 
+Gratis · Plus · Pro
+Det er gratis og uten grenser å lage klistremerker, lagre dem, sende dem fra Meldinger og tastaturet, kopiere og dele dem. 5 album, 3 typer papir og 3 filtre er også gratis.
+Plus åpner ubegrenset med album, alle 10 typer papir, alle 6 filtre og muligheten til å endre rekkefølgen på klistremerkene.
+Pro gir deg alt i Plus, pluss klistremerkearket til utskrift (PDF) og deling av et album som bilde.
+Plus og Pro fås som ukentlig, månedlig eller årlig abonnement, eller som et engangskjøp for alltid.
+
 Abonnementer
 Punching Plus og Pro er abonnementer som fornyes automatisk. Betalingen belastes Apple-kontoen din, og abonnementet fornyes med mindre du sier det opp minst 24 timer før perioden er over. Administrer eller si opp når som helst i Innstillinger.
 Bruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -1602,6 +1740,12 @@ Importera från Bilder
 Förvandla foton du tagit tidigare till klistermärken och lägg till dem i ett album.
 
 Alla dina klistermärken och foton sparas bara på din enhet.
+
+Gratis · Plus · Pro
+Att göra klistermärken, spara dem, skicka dem från Meddelanden och tangentbordet, kopiera och dela är gratis och utan gräns. 5 album, 3 papper och 3 looks är också gratis.
+Plus öppnar obegränsat antal album, alla 10 papper, alla 6 looks och möjligheten att ändra ordningen på dina klistermärken.
+Pro ger dig allt i Plus samt klistermärkesarket för utskrift (PDF) och att dela ett album som bild.
+Plus och Pro finns som vecko-, månads- eller årsprenumeration, eller som ett engångsköp för alltid.
 
 Prenumerationer
 Punching Plus och Pro är prenumerationer som förnyas automatiskt. Betalningen dras från ditt Apple-konto och prenumerationen förnyas om du inte avslutar den minst 24 timmar innan perioden slutar. Hantera eller avsluta när som helst i Inställningar.

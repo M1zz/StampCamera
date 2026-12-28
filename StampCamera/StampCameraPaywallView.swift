@@ -17,6 +17,8 @@ import LeeoKit
 struct PaywallView: View {
     /// 어디서 들어왔는가. 비교표에서 그 줄을, 그 기능이 든 칸을 강조한다.
     var highlight: PlanFeature?
+    /// 막힌 자리가 아닌 곳에서 열렸을 때 통계에 남길 이름 (설정 · 할인 배너).
+    var source = "settings"
 
     @ObservedObject private var plans = PunchingPlans.shared
     @Environment(\.dismiss) private var dismiss
@@ -78,7 +80,7 @@ struct PaywallView: View {
                 Task { await plans.refresh() }
             }
             .task {
-                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? "settings"))
+                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? source))
                 await loadPlans()
             }
         }
@@ -88,9 +90,25 @@ struct PaywallView: View {
     // MARK: 머리
 
     private var header: some View {
-        Text("펀칭 Plus · Pro")
-            .font(.title2.bold())
-            .foregroundStyle(.white)
+        VStack(alignment: .leading, spacing: 8) {
+            Text("펀칭 Plus · Pro")
+                .font(.title2.bold())
+                .foregroundStyle(.white)
+            // 막힌 자리에서 왔으면 그것으로 무엇을 얻는지 한 줄로 먼저 말한다.
+            if let lead = highlight?.lead {
+                Text(lead)
+                    .font(.body)
+                    .foregroundStyle(.white.opacity(0.85))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            // 수집함 한도에 막혔으면 돈을 내지 않고 계속 쓰는 길도 함께 적는다 (지우면 자리가 난다: canCreateAlbum).
+            if highlight == .albums {
+                Text("비어 있거나 안 쓰는 수집함을 지우면 무료로도 새 수집함을 만들 수 있어요.")
+                    .font(.body)
+                    .foregroundStyle(.white.opacity(0.6))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
     }
 
     // MARK: 비교표
@@ -493,6 +511,16 @@ extension PlanFeature {
         case .arrange: String(localized: "자유롭게 꾸미기")
         case .printSheet: String(localized: "인쇄용 스티커 시트 PDF")
         case .albumImage: String(localized: "수집함 이미지로 공유")
+        }
+    }
+
+    /// 페이월 머리의 한 줄. 기능 이름이 아니라 그것으로 얻는 것을 말한다.
+    var lead: String {
+        switch self {
+        case .albums: String(localized: "주제마다 수집함을 따로 두고, 모으는 만큼 늘려요.")
+        case .papers, .inks, .arrange: String(localized: "속지와 색감, 순서까지 골라 수집함을 내 취향대로 꾸며요.")
+        case .printSheet: String(localized: "모은 스티커를 칼선이 들어간 시트로 뽑아 진짜 스티커로 붙여요.")
+        case .albumImage: String(localized: "수집함 한 권을 이미지 한 장으로 만들어 보여 줘요.")
         }
     }
 

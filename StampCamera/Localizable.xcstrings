@@ -48965,6 +48965,751 @@
           }
         }
       }
+    },
+    "주제마다 수집함을 따로 두고, 모으는 만큼 늘려요." : {
+      "comment" : "Paywall lead when the user hit the free book limit: what unlimited books gets them",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vlastní album pro každé téma a další podle toho, jak sbírka roste."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Et album til hvert tema, og flere efterhånden som samlingen vokser."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege für jedes Thema eine eigene Sammlung an und füge neue hinzu, wenn du mehr sammelst."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ένα άλμπουμ για κάθε θέμα, και όσα ακόμα χρειαστείς όσο μεγαλώνει η συλλογή σου."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep a book for every theme, and add more as your collection grows."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep a book for every theme, and add more as your collection grows."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten un álbum para cada tema y añade más a medida que crece tu colección."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oma albumi joka aiheelle, ja lisää sitä mukaa kuin kokoelma kasvaa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un classeur par thème, et autant de nouveaux que votre collection en demande."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Satu album untuk tiap tema, dan tambah terus seiring koleksimu bertambah."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un album per ogni tema, e ne aggiungi altri man mano che la collezione cresce."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テーマごとにブックを分けて、集めた分だけ増やせます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주제마다 수집함을 따로 두고, 모으는 만큼 늘려요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ett album for hvert tema, og flere etter hvert som samlingen vokser."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een verzameling voor elk thema, en zoveel nieuwe als je nodig hebt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Osobny album na każdy temat i kolejne, gdy kolekcja rośnie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tenha um álbum para cada tema e crie mais conforme a coleção cresce."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заведите альбом для каждой темы и добавляйте новые, когда коллекция растёт."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ett album för varje tema, och fler i takt med att samlingen växer."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แยกอัลบั้มตามหัวข้อ และเพิ่มได้เรื่อย ๆ ตามที่สะสม"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her konuya ayrı bir koleksiyon aç, biriktirdikçe yenilerini ekle."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi chủ đề một bộ sưu tập, sưu tầm bao nhiêu thêm bấy nhiêu."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每个主题一本收藏册，收集多少就添多少。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每個主題一本收藏冊，收集多少就加多少。"
+          }
+        }
+      }
+    },
+    "속지와 색감, 순서까지 골라 수집함을 내 취향대로 꾸며요." : {
+      "comment" : "Paywall lead when the user tapped a locked paper, look, or the reorder mode",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyber si papír, styl i pořadí a uprav si každé album podle sebe."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vælg papir, look og rækkefølge, og gør hvert album til dit eget."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle Papier, Look und Reihenfolge und gestalte jede Sammlung ganz nach deinem Geschmack."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διάλεξε χαρτί, φίλτρο και σειρά και φτιάξε κάθε άλμπουμ όπως σου αρέσει."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick the paper, the look and the order, and make each book your own."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick the paper, the look and the order, and make each book your own."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige el papel, el tono y el orden, y deja cada álbum a tu gusto."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valitse paperi, ilme ja järjestys ja tee jokaisesta albumista oman näköisesi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez le papier, le rendu et l’ordre pour composer chaque classeur à votre goût."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih kertas, gaya, dan urutan, lalu hias tiap album sesuai seleramu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli carta, stile e ordine e rendi ogni album davvero tuo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "台紙も色合いも並び順も選んで、ブックを自分好みに仕上げられます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "속지와 색감, 순서까지 골라 수집함을 내 취향대로 꾸며요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Velg papir, filter og rekkefølge, og gjør hvert album til ditt eget."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies het papier, de look en de volgorde en maak elke verzameling helemaal van jou."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz papier, styl i kolejność i urządź każdy album po swojemu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolha o papel, o estilo e a ordem e deixe cada álbum do seu jeito."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбирайте бумагу, стиль и порядок и оформляйте альбом по своему вкусу."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Välj papper, look och ordning och gör varje album till ditt eget."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกกระดาษ โทนภาพ และลำดับ แล้วแต่งอัลบั้มในแบบของคุณ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kâğıdı, filtreyi ve sırayı seç, her koleksiyonu kendi zevkine göre süsle."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn giấy nền, màu ảnh và thứ tự để trang trí bộ sưu tập theo gu của bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "内页、色调和顺序都由你挑，把收藏册装饰成自己喜欢的样子。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "內頁、色調和順序都由你挑，把收藏冊裝飾成自己喜歡的樣子。"
+          }
+        }
+      }
+    },
+    "모은 스티커를 칼선이 들어간 시트로 뽑아 진짜 스티커로 붙여요." : {
+      "comment" : "Paywall lead when the user tapped the locked printable sticker sheet",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vytiskni si sbírku na arch s ořezovými linkami a lep ji jako opravdové nálepky."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print din samling på et ark med skærelinjer, og sæt dem op som rigtige klistermærker."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drucke deine Sammlung auf einen Bogen mit Schnittlinien und klebe sie als echte Sticker auf."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τύπωσε τη συλλογή σου σε φύλλο με γραμμές κοπής και κόλλησέ τα σαν αληθινά αυτοκόλλητα."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print your collection on a sheet with cut lines and stick it anywhere as real stickers."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print your collection on a sheet with cut lines and stick it anywhere as real stickers."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imprime tu colección en una hoja con líneas de corte y pégala como stickers de verdad."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tulosta kokoelmasi leikkuuviivoilla varustetulle arkille ja liimaa oikeina tarroina."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imprimez votre collection sur une planche avec lignes de découpe et collez de vrais autocollants."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cetak koleksimu di lembar bergaris potong dan tempel sebagai stiker sungguhan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stampa la tua collezione su un foglio con le linee di taglio e attaccala come veri adesivi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "集めたステッカーをカット線入りのシートで印刷して、本物のステッカーとして貼れます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모은 스티커를 칼선이 들어간 시트로 뽑아 진짜 스티커로 붙여요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriv ut samlingen på et ark med skjærelinjer, og lim dem opp som ekte klistremerker."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Print je verzameling op een vel met snijlijnen en plak ze als echte stickers."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wydrukuj kolekcję na arkuszu z liniami cięcia i naklejaj jak prawdziwe naklejki."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imprima sua coleção em uma folha com linhas de corte e cole como adesivos de verdade."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Распечатайте коллекцию на листе с линиями реза и клейте как настоящие стикеры."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skriv ut samlingen på ett ark med skärlinjer och sätt upp dem som riktiga klistermärken."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์สติกเกอร์ที่สะสมไว้เป็นแผ่นพร้อมเส้นตัด แล้วแปะเป็นสติกเกอร์จริง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biriktirdiklerini kesim çizgili bir sayfaya yazdır, gerçek çıkartma olarak yapıştır."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In bộ sưu tập ra tờ có sẵn đường cắt và dán như nhãn dán thật."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把收集的贴纸印成带裁切线的贴纸页，变成真正的贴纸贴起来。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把收集的貼圖印成帶裁切線的貼紙頁，變成真正的貼紙貼起來。"
+          }
+        }
+      }
+    },
+    "수집함 한 권을 이미지 한 장으로 만들어 보여 줘요." : {
+      "comment" : "Paywall lead when the user tapped the locked 'share book as image'",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Udělej z celého alba jediný obrázek, kterým se můžeš pochlubit."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lav et helt album om til ét billede, du kan vise frem."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mach aus einer ganzen Sammlung ein einziges Bild zum Zeigen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάνε ένα ολόκληρο άλμπουμ μία εικόνα για να το δείξεις."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn a whole book into a single image you can show off."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn a whole book into a single image you can show off."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convierte un álbum entero en una sola imagen para enseñarlo."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tee kokonaisesta albumista yksi kuva, jonka voit näyttää muille."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transformez un classeur entier en une seule image à montrer."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jadikan satu album utuh sebagai satu gambar untuk dipamerkan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trasforma un intero album in un’unica immagine da mostrare."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブック1冊を1枚の画像にして、そのまま見せられます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수집함 한 권을 이미지 한 장으로 만들어 보여 줘요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gjør et helt album om til ett bilde du kan vise fram."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maak van een hele verzameling één afbeelding om te laten zien."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamień cały album w jeden obraz, którym łatwo się pochwalić."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transforme um álbum inteiro em uma única imagem para mostrar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Превратите целый альбом в одну картинку, которой легко поделиться."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gör om ett helt album till en enda bild att visa upp."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รวมทั้งอัลบั้มเป็นรูปเดียวไว้อวดได้เลย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bütün bir koleksiyonu tek bir görsele dönüştür ve göster."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biến cả một bộ sưu tập thành một tấm ảnh để khoe."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把一整本收藏册变成一张图片，直接拿去分享。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "把一整本收藏冊變成一張圖片，直接拿去分享。"
+          }
+        }
+      }
+    },
+    "비어 있거나 안 쓰는 수집함을 지우면 무료로도 새 수집함을 만들 수 있어요." : {
+      "comment" : "Paywall, free way out at the book limit: deleting a book frees a slot. Deleting a book also deletes its stickers, so say 'empty or unused'",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smaž prázdné nebo nepoužívané album a nové si vytvoříš zdarma."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slet et tomt eller ubrugt album, så kan du lave et nyt gratis."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösche eine leere oder ungenutzte Sammlung, dann kannst du kostenlos eine neue anlegen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διάγραψε ένα άδειο ή αχρησιμοποίητο άλμπουμ και μπορείς να φτιάξεις καινούριο δωρεάν."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete an empty or unused book and you can make a new one for free."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete an empty or unused book and you can make a new one for free."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si eliminas un álbum vacío o que no uses, puedes crear otro gratis."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista tyhjä tai käyttämätön albumi, niin voit luoda uuden ilmaiseksi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimez un classeur vide ou inutilisé pour en créer un nouveau gratuitement."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus album yang kosong atau tidak terpakai, lalu kamu bisa membuat yang baru gratis."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina un album vuoto o che non usi e potrai crearne uno nuovo gratis."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空のブックや使っていないブックを削除すれば、無料のままでも新しく作れます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "비어 있거나 안 쓰는 수집함을 지우면 무료로도 새 수집함을 만들 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slett et tomt eller ubrukt album, så kan du lage et nytt gratis."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder een lege of ongebruikte verzameling en je kunt gratis een nieuwe maken."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń pusty lub nieużywany album, a nowy utworzysz za darmo."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apague um álbum vazio ou sem uso e você pode criar outro de graça."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалите пустой или ненужный альбом, и новый можно будет создать бесплатно."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radera ett tomt eller oanvänt album så kan du skapa ett nytt gratis."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบอัลบั้มที่ว่างหรือไม่ได้ใช้ แล้วสร้างอัลบั้มใหม่ได้ฟรี"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boş ya da kullanmadığın bir koleksiyonu silersen ücretsiz olarak yenisini açabilirsin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa một bộ sưu tập trống hoặc không dùng nữa là bạn có thể tạo bộ mới miễn phí."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删掉空的或不用的收藏册，免费也能再新建一本。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪掉空的或不用的收藏冊，免費也能再新增一本。"
+          }
+        }
+      }
     }
   },
   "version" : "1.1"
