@@ -85,7 +85,7 @@ enum ScreenshotScene {
                         latte: ("Latte de día lluvioso", "Lavapiés")),
             "de": .init(albumA: "Alltag", albumB: "Café-Tagebuch",
                         walk: ("So reagiert er auf „Gassi?“", "Tempelhofer Feld"),
-                        window: ("Fensterplatz – schon wieder meiner", "Prenzlauer Berg"),
+                        window: ("Fensterplatz, schon wieder meiner", "Prenzlauer Berg"),
                         latte: ("Latte an einem Regentag", "Kreuzberg")),
             "fr": .init(albumA: "Au quotidien", albumB: "Journal de cafés",
                         walk: ("Voilà l’effet du mot « balade »", "Buttes-Chaumont"),

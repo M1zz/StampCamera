@@ -566,7 +566,7 @@ struct SubjectPickView: View {
         .ignoresSafeArea()
         .overlay(alignment: .top) {
             Label("밝은 것을 누르거나, 원하는 곳을 손가락으로 둘러 그려 보세요", systemImage: "hand.draw")
-                .scaledFont(15, weight: .semibold, design: .rounded)
+                .scaledFont(17, weight: .semibold, design: .rounded)
                 .foregroundStyle(.white)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 16).padding(.vertical, 10)
@@ -1087,7 +1087,7 @@ struct SubjectPickView: View {
                 .disabled(chosen.isEmpty)
                 .opacity(chosen.isEmpty ? 0.4 : 1)
             }
-            .scaledFont(15, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(.white)
             .lineLimit(1)
             .buttonStyle(.plain)
@@ -1332,7 +1332,7 @@ struct EdgeEditView: View {
                         dismiss()
                     } label: { Label("자동으로 다시 오려내기", systemImage: "wand.and.stars") }
                 }
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
             }
             .padding(20)
             .navigationTitle("오려낸 가장자리 손보기")

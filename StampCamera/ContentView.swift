@@ -352,7 +352,7 @@ struct ContentView: View {
             if let captureNote {
                 VStack {
                     Text(captureNote)
-                        .scaledFont(14, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                         .foregroundStyle(.white)
                         .padding(.horizontal, 16).padding(.vertical, 9)
                         .background(Capsule().fill(.black.opacity(0.6)))
@@ -508,7 +508,7 @@ struct ContentView: View {
                     .lineLimit(1)
                 Image(systemName: "chevron.down").scaledFont(10, weight: .bold)
             }
-            .scaledFont(14, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(.white)
             .frame(maxWidth: 140)
             .padding(.horizontal, 12).padding(.vertical, 9)
@@ -925,7 +925,7 @@ struct CollectionView: View {
                         Button { dismiss() } label: {
                             Label("카메라", systemImage: "chevron.backward")
                         }
-                        .scaledFont(15, weight: .semibold)
+                        .scaledFont(17, weight: .semibold)
                     }
                 }
                 // 두 동작을 한 항목 안에 나란히 둬서 시스템이 '...'로 접지
@@ -1162,7 +1162,7 @@ struct CollectionView: View {
                             searchQuery = tag
                         } label: {
                             Text(verbatim: "#" + tag)
-                                .scaledFont(14, weight: .semibold, design: .rounded)
+                                .scaledFont(17, weight: .semibold, design: .rounded)
                                 .foregroundStyle(.white)
                                 .padding(.horizontal, 12).padding(.vertical, 7)
                                 .background(Capsule().fill(Color.white.opacity(0.14)))
@@ -1275,11 +1275,11 @@ struct AlbumBookCover: View {
 
             VStack(alignment: .leading, spacing: 1) {
                 Text(name)
-                    .font(.system(size: 15, weight: .bold, design: .rounded))
+                    .font(.system(.body, design: .rounded, weight: .bold))
                     .foregroundStyle(.white)
                     .lineLimit(1)
                 Text("\(count)장")
-                    .font(.system(size: 12, weight: .medium, design: .rounded))
+                    .font(.system(.body, design: .rounded, weight: .medium))
                     .leeoRolling(count)
                     .foregroundStyle(.white.opacity(0.5))
             }
@@ -1440,7 +1440,7 @@ struct AlbumPageView: View {
                             .accessibilityHidden(true)
                             .foregroundStyle(.white.opacity(0.3))
                         Text("\(filter.title)에 해당하는 스티커가 아직 없어요")
-                            .scaledFont(14, weight: .medium, design: .rounded)
+                            .scaledFont(17, weight: .medium, design: .rounded)
                             .foregroundStyle(.white.opacity(0.6))
                     }
                     .frame(maxWidth: .infinity)
@@ -1495,7 +1495,7 @@ struct AlbumPageView: View {
                                 selectedIDs.removeAll()
                             }
                         }
-                        .scaledFont(14, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                     }
                 }
                 ToolbarItem(placement: .topBarTrailing) { albumMenu }
@@ -1648,13 +1648,13 @@ struct AlbumPageView: View {
                 Haptics.tick()
                 selectedIDs = allPicked ? [] : allIDs
             }
-            .scaledFont(14, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .tint(.white)
             Spacer()
             Text(selectedIDs.isEmpty ? String(localized: "스티커를 골라주세요")
                                      : String(localized: "\(selectedIDs.count)장 선택됨"))
                 .leeoRolling(selectedIDs.count)
-                .scaledFont(14, weight: .semibold, design: .rounded)
+                .scaledFont(17, weight: .semibold, design: .rounded)
                 .foregroundStyle(.white.opacity(0.75))
             Spacer()
             if !otherAlbums.isEmpty {
@@ -1668,14 +1668,14 @@ struct AlbumPageView: View {
                     }
                 } label: {
                     Label("옮기기", systemImage: "folder")
-                        .scaledFont(15, weight: .bold, design: .rounded)
+                        .scaledFont(17, weight: .bold, design: .rounded)
                 }
                 .tint(.white)
                 .disabled(selectedIDs.isEmpty)
             }
             Button(role: .destructive) { showDeleteSelected = true } label: {
                 Label("삭제", systemImage: "trash")
-                    .scaledFont(15, weight: .bold, design: .rounded)
+                    .scaledFont(17, weight: .bold, design: .rounded)
             }
             .tint(.red)
             .disabled(selectedIDs.isEmpty)
@@ -1709,7 +1709,7 @@ struct AlbumPageView: View {
                                         if !open { PlanLockBadge(feature: .papers).padding(2) }
                                     }
                                 Text(style.title)
-                                    .font(.system(size: 10, weight: .semibold, design: .rounded))
+                                    .font(.system(.body, design: .rounded, weight: .semibold))
                                     .foregroundStyle(.white.opacity(style == background ? 1 : 0.6))
                             }
                         }
@@ -1723,12 +1723,12 @@ struct AlbumPageView: View {
             HStack {
                 if plans.allows(.arrange) {
                     Text("스티커를 꾹 눌러 원하는 자리로 옮겨요")
-                        .scaledFont(12, weight: .medium, design: .rounded)
+                        .scaledFont(17, weight: .medium, design: .rounded)
                         .foregroundStyle(.white.opacity(0.65))
                 } else {
                     Button { paywallFeature = .arrange } label: {
                         Label("스티커 순서 바꾸기는 Plus에서 열려요", systemImage: "lock.fill")
-                            .scaledFont(12, weight: .semibold, design: .rounded)
+                            .scaledFont(17, weight: .semibold, design: .rounded)
                     }
                     .tint(.white)
                 }
@@ -1740,7 +1740,7 @@ struct AlbumPageView: View {
                             collection.resetOrder(album)
                         }
                     }
-                    .scaledFont(13, weight: .semibold, design: .rounded)
+                    .scaledFont(17, weight: .semibold, design: .rounded)
                     .tint(.white)
                 }
             }
@@ -2109,8 +2109,8 @@ struct AlbumPageView: View {
             Text("아직 비어 있는 수집함이에요")
                 .foregroundStyle(.white.opacity(0.7))
             if collection.activeAlbum == album {
-                Text("여기에 담는 중 — 카메라로 스티커를 뜯어 채워보세요")
-                    .scaledFont(13)
+                Text("여기에 담는 중이에요. 카메라로 스티커를 뜯어 채워보세요")
+                    .scaledFont(17)
                     .foregroundStyle(.white.opacity(0.45))
             } else {
                 Button { collection.setActive(album) } label: {
@@ -2142,14 +2142,14 @@ struct StampStylePicker: View {
         VStack(alignment: .leading, spacing: 4) {
             Toggle(isOn: Binding(get: { current.moving }, set: { set(moving: $0) })) {
                 Label("움직이는 스티커", systemImage: "livephoto")
-                    .scaledFont(15, weight: .semibold, design: .rounded)
+                    .scaledFont(17, weight: .semibold, design: .rounded)
                     .foregroundStyle(dark ? Color.white : onPaper ? Paper.ink : Color(hex: 0x42331E))
             }
             .tint(.green)
             .disabled(!canMove)
             if !canMove {
                 Text("움직임을 담지 못했어요")
-                    .scaledFont(12, weight: .medium, design: .rounded)
+                    .scaledFont(17, weight: .medium, design: .rounded)
                     .foregroundStyle(dark ? Color.white.opacity(0.6) : onPaper ? Paper.faint : Color(hex: 0x9A875E))
             }
         }
@@ -4401,11 +4401,11 @@ struct PrintGuideView: View {
                     step(2, "색감 고르기", "paintbrush.pointed.fill",
                          "갓 나온 스티커 카드에 한 마디를 적고, ‘자세히’에서 세피아·흑백 같은 색감을 입혀보세요. 색감은 언제든 바꿔도 화질이 상하지 않아요.")
                     step(3, "수집함에 모으기", "book.closed.fill",
-                         "스티커 시트는 수집함 단위로 만들어져요. 인쇄하고 싶은 스티커를 한 수집함에 모으세요 — 수집함에서 ‘선택’ 후 ‘옮기기’로 한 번에 옮길 수 있어요.")
+                         "스티커 시트는 수집함 단위로 만들어져요. 인쇄하고 싶은 스티커를 한 수집함에 모으세요. 수집함에서 ‘선택’ 후 ‘옮기기’로 한 번에 옮길 수 있어요.")
                     step(4, "인쇄용 시트 만들기", "square.on.square",
                          "수집함 오른쪽 위 ⋯ 메뉴 → ‘쓰기’ → ‘인쇄용 스티커 시트 (PDF)’. 인쇄소에 바로 건넬 수 있는 300dpi PDF가 만들어져요. ‘파일에 저장’으로 보관하거나 AirDrop·메일로 보내세요.")
                     step(5, "인쇄하기", "printer.fill",
-                         "집에서: A4·레터 라벨/스티커 용지(무광 추천)에 ‘실제 크기(100%)’로 인쇄하세요 — ‘용지에 맞춤’은 꼭 끄기.\n인쇄소·스티커 업체: PDF를 그대로 전달하면 돼요. 마젠타 점선이 칼선(kiss-cut), 모서리 표시가 재단 기준이에요.")
+                         "집에서: A4·레터 라벨/스티커 용지(무광 추천)에 ‘실제 크기(100%)’로 인쇄하세요. ‘용지에 맞춤’은 꼭 끄기.\n인쇄소·스티커 업체: PDF를 그대로 전달하면 돼요. 마젠타 점선이 칼선(kiss-cut), 모서리 표시가 재단 기준이에요.")
                     step(6, "오려서 붙이기", "scissors",
                          "점선을 따라 가위나 커팅기로 오리면 완성! 봉투, 다이어리, 노트북… 어디든 붙여보세요.")
 
@@ -4463,10 +4463,10 @@ struct PrintGuideView: View {
 
             VStack(alignment: .leading, spacing: 4) {
                 Label(title, systemImage: icon)
-                    .scaledFont(15, weight: .bold, design: .rounded)
+                    .scaledFont(17, weight: .bold, design: .rounded)
                     .foregroundStyle(.white)
                 Text(body)
-                    .scaledFont(13.5, weight: .regular, design: .rounded)
+                    .scaledFont(17, weight: .regular, design: .rounded)
                     .foregroundStyle(.white.opacity(0.65))
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -4479,14 +4479,14 @@ struct PrintGuideView: View {
     private var tips: some View {
         VStack(alignment: .leading, spacing: 8) {
             Label("알아두면 좋아요", systemImage: "lightbulb.fill")
-                .scaledFont(14, weight: .bold, design: .rounded)
+                .scaledFont(17, weight: .bold, design: .rounded)
                 .foregroundStyle(gold)
             VStack(alignment: .leading, spacing: 6) {
                 Text("• 인쇄용 시트는 모두 우표 모양으로 나와요. 칼선이 톱니 모양 그대로라, 떼어내면 진짜 우표처럼 생긴 스티커가 돼요(약 5cm, 한 페이지 12장).")
                 Text("• 원본 사진을 간직한 스티커는 인쇄 때 300dpi로 새로 구워져 또렷하게 나와요.")
-                Text("• 진짜 우편요금 우표는 아니에요 — 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!")
+                Text("• 진짜 우편요금 우표는 아니에요. 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!")
             }
-            .scaledFont(13, weight: .regular, design: .rounded)
+            .scaledFont(17, weight: .regular, design: .rounded)
             .foregroundStyle(.white.opacity(0.65))
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -4597,7 +4597,7 @@ private struct CollectFX: View {
 private struct PrimaryButton: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaledFont(15, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(.white)
             .padding(.horizontal, 24).padding(.vertical, 13)
             .background(StampPalette.ink, in: Capsule())
@@ -4609,7 +4609,7 @@ private struct PrimaryButton: ButtonStyle {
 private struct RevealActionChip: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaledFont(15, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(.white)
             .frame(maxWidth: .infinity)
             .padding(.vertical, 12)
@@ -4622,7 +4622,7 @@ private struct RevealActionChip: ButtonStyle {
 private struct StampActionChip: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaledFont(14, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(Color(hex: 0xE9D9AE))
             .frame(maxWidth: .infinity)
             .padding(.vertical, 11)
@@ -4689,7 +4689,7 @@ struct CaptureRevealView: View {
 
                     VStack(spacing: 8) {
                         Text("NEW")
-                            .scaledFont(11, weight: .black, design: .rounded)
+                            .scaledFont(17, weight: .black, design: .rounded)
                             .tracking(3)
                             .foregroundStyle(Color(hex: 0x3A2C12))
                             .padding(.horizontal, 10).padding(.vertical, 4)
@@ -4705,7 +4705,7 @@ struct CaptureRevealView: View {
 
                     // a quiet nudge until the back has been found once
                     Text("스티커를 빙글 돌려보세요")
-                        .scaledFont(12, weight: .medium, design: .rounded)
+                        .scaledFont(17, weight: .medium, design: .rounded)
                         .foregroundStyle(.white.opacity(0.45))
                         .opacity(flipped ? 0 : 1)
                         .animation(.easeOut(duration: 0.3), value: flipped)
@@ -4914,7 +4914,7 @@ struct CaptureRevealView: View {
                   axis: .vertical)
             .lineLimit(1...3)
             .focused($focused)
-            .scaledFont(15, weight: .medium, design: .rounded)
+            .scaledFont(17, weight: .medium, design: .rounded)
             .foregroundStyle(.white)
             .tint(Color(hex: 0xFFD966))
             .multilineTextAlignment(.center)
@@ -4941,7 +4941,7 @@ struct CaptureRevealView: View {
             HStack(spacing: 26) {
                 Button(action: discard) {
                     Label("버리기", systemImage: "trash")
-                        .scaledFont(14, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                         .foregroundStyle(Color(hex: 0xFF9C9C).opacity(0.85))
                 }
                 // 뜯자마자 쓰기 — 움직이면 GIF, 아니면 PNG 로 공유 시트
@@ -4952,7 +4952,7 @@ struct CaptureRevealView: View {
                     }
                 } label: {
                     Label("보내기", systemImage: "paperplane")
-                        .scaledFont(14, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                         .foregroundStyle(.white.opacity(0.85))
                 }
                 Button {
@@ -4960,7 +4960,7 @@ struct CaptureRevealView: View {
                     onDetail()
                 } label: {
                     Label("자세히", systemImage: "slider.horizontal.3")
-                        .scaledFont(14, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                         .foregroundStyle(.white.opacity(0.65))
                 }
             }
@@ -5104,8 +5104,8 @@ struct ParchmentCard: View {
                 .resizable().scaledToFit()
                 .frame(height: 110)
                 .shadow(color: .black.opacity(0.28), radius: 4, y: 3)
-            Text(stamp.caption.isEmpty ? "—" : stamp.caption)
-                .scaledFont(13, weight: .medium, design: .serif)
+            Text(stamp.caption.isEmpty ? "-" : stamp.caption)
+                .scaledFont(17, weight: .medium, design: .serif)
                 .foregroundStyle(Color(hex: stamp.caption.isEmpty ? 0xB0A074 : 0x4A3A22))
                 .lineLimit(2)
                 .multilineTextAlignment(.center)
@@ -5199,7 +5199,7 @@ struct StampRevealView: View {
                         withAnimation(.easeOut(duration: 0.22)) { stampOnly.toggle() }
                     } label: {
                         Label(stampOnly ? String(localized: "전체사진") : String(localized: "우표만"), systemImage: stampOnly ? "photo" : "seal")
-                            .scaledFont(15, weight: .semibold)
+                            .scaledFont(17, weight: .semibold)
                             .foregroundStyle(.white)
                             .padding(.horizontal, 14).padding(.vertical, 8)
                             .background(Capsule().fill(Color.white.opacity(0.18)))
@@ -5207,7 +5207,7 @@ struct StampRevealView: View {
                 }
                 Button { editing = true } label: {
                     Label("편집", systemImage: "pencil")
-                        .scaledFont(15, weight: .semibold)
+                        .scaledFont(17, weight: .semibold)
                         .foregroundStyle(.white)
                         .padding(.horizontal, 14).padding(.vertical, 8)
                         .background(Capsule().fill(Color.white.opacity(0.18)))
@@ -5402,7 +5402,7 @@ struct StampDetailView: View {
                         }
                     if collection.originalImage(for: stampID) != nil {
                         Text("꾹 눌러 전체 사진 보기")
-                            .scaledFont(11, weight: .medium, design: .rounded)
+                            .scaledFont(17, weight: .medium, design: .rounded)
                             .foregroundStyle(Paper.label)
                     }
                     // 쓰기가 맨 위: copy or share — a GIF if it moves, else a
@@ -5422,7 +5422,7 @@ struct StampDetailView: View {
                     // 이 스티커 그림을 한땀(비즈 · 십자수 도안 앱)으로 넘긴다
                     Button { sendToHantam() } label: {
                         Label("한땀에서 도안으로 만들기", systemImage: "square.grid.3x3")
-                            .scaledFont(13, weight: .semibold, design: .rounded)
+                            .scaledFont(17, weight: .semibold, design: .rounded)
                             .foregroundStyle(Paper.inkSoft)
                     }
                 }
@@ -5437,7 +5437,7 @@ struct StampDetailView: View {
                             Label(stamp.place, systemImage: "mappin.and.ellipse")
                         }
                     }
-                    .scaledFont(13, weight: .medium, design: .rounded)
+                    .scaledFont(17, weight: .medium, design: .rounded)
                     .foregroundStyle(Paper.label)
                     tagRow(stamp)
                 }
@@ -5473,7 +5473,7 @@ struct StampDetailView: View {
 
                 Button(role: .destructive) { showDelete = true } label: {
                     Label("이 스티커 지우기", systemImage: "trash")
-                        .scaledFont(14, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                         .foregroundStyle(Paper.danger)
                 }
                 .padding(.top, 8)
@@ -5602,7 +5602,7 @@ struct StampDetailView: View {
                     }
                 } label: {
                     Label("오려낸 가장자리 손보기", systemImage: "eraser")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                 }
                 .padding(.top, 4)
             }
@@ -5648,7 +5648,7 @@ struct StampDetailView: View {
                         .background(Capsule().strokeBorder(Paper.line, lineWidth: 1))
                 }
             }
-            .scaledFont(13, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(Paper.tag)
             .padding(.horizontal, 2)
         }
@@ -5662,7 +5662,7 @@ struct StampDetailView: View {
     private var inkSection: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("색감")
-                .scaledFont(12, weight: .bold, design: .rounded)
+                .scaledFont(17, weight: .bold, design: .rounded)
                 .foregroundStyle(Paper.label)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 11) {
@@ -5794,7 +5794,7 @@ struct StampDetailView: View {
                     if !open { PlanLockBadge(feature: .inks) }
                 }
                 Text(LocalizedStringKey(ink.rawValue))
-                    .font(.system(size: 11, weight: .semibold, design: .rounded))
+                    .font(.system(.body, design: .rounded, weight: .semibold))
                     .foregroundStyle(selected ? Paper.ink : Paper.faint)
             }
             .padding(.horizontal, 8).padding(.vertical, 7)
@@ -5850,7 +5850,7 @@ struct StampDetailView: View {
                 Text(albumLabel)
                 Image(systemName: "chevron.down").scaledFont(11, weight: .bold)
             }
-            .scaledFont(15, weight: .semibold, design: .rounded)
+            .scaledFont(17, weight: .semibold, design: .rounded)
             .foregroundStyle(Paper.inkSoft)
             .padding(.horizontal, 14).padding(.vertical, 9)
             .background(Capsule().fill(Paper.well))
@@ -5935,7 +5935,7 @@ struct PageDots: View {
         Group {
             if count > 8 {
                 Text("\(min(current, count - 1) + 1) / \(count)")
-                    .scaledFont(12, weight: .semibold, design: .rounded)
+                    .scaledFont(17, weight: .semibold, design: .rounded)
                     .foregroundStyle(.white)
                     .leeoRolling(current)
             } else {

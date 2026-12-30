@@ -63,11 +63,11 @@ struct StickerPackCard: View {
                 .frame(width: 30, height: 8)
                 .padding(.bottom, 3)
             Text(verbatim: name)
-                .scaledFont(15, weight: .bold, design: .rounded)
+                .scaledFont(17, weight: .bold, design: .rounded)
                 .lineLimit(1)
                 .minimumScaleFactor(0.75)
             subtitle
-                .scaledFont(12, weight: .medium, design: .rounded)
+                .scaledFont(17, weight: .medium, design: .rounded)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
         }
@@ -123,7 +123,7 @@ struct NewPackCell: View {
             .accessibilityHidden(true)
             .overlay {
                 Label("새 수집함", systemImage: "plus")
-                    .scaledFont(14, weight: .semibold, design: .rounded)
+                    .scaledFont(17, weight: .semibold, design: .rounded)
                     .foregroundStyle(RackPalette.muted)
                     .multilineTextAlignment(.center)
                     .padding(8)
@@ -158,7 +158,7 @@ struct RackSearchField: View {
                 .accessibilityLabel("지우기")
             }
         }
-        .scaledFont(16)
+        .scaledFont(17)
         .padding(.horizontal, 12).padding(.vertical, 10)
         .overlay(RoundedRectangle(cornerRadius: 4, style: .continuous)
             .strokeBorder(RackPalette.muted, lineWidth: 1))
@@ -169,7 +169,7 @@ struct RackSearchField: View {
 struct RackOutlineButton: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaledFont(16, weight: .bold, design: .rounded)
+            .scaledFont(17, weight: .bold, design: .rounded)
             .foregroundStyle(.white)
             .frame(maxWidth: .infinity, minHeight: 50)
             .background(RackPalette.wall)
