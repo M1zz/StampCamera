@@ -11,6 +11,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import UIKit
 import Vision
 import CoreImage
@@ -549,7 +550,7 @@ struct SubjectPickView: View {
                 } else {
                     badges(frame, trash: trashSpot(geo.size))
                     if stroke.isEmpty, dragging == nil, let c = candidates.first(where: { $0.id == focus }) {
-                        Color.black.opacity(0.5)
+                        LeeoScrim()
                             .contentShape(Rectangle())
                             .onTapGesture { withAnimation(.easeOut(duration: 0.18)) { focus = nil } }
                         spotlight(c, in: geo.size)
@@ -1078,6 +1079,7 @@ struct SubjectPickView: View {
                 if let destination { destination }
                 Button(action: save) {
                     Text("\(chosen.count)개 담기")
+                        .leeoRolling(chosen.count)
                         .padding(.horizontal, 16).padding(.vertical, 9)
                         .background(Capsule().fill(Color.white))
                         .foregroundStyle(.black)
@@ -1104,10 +1106,12 @@ struct SubjectPickView: View {
                     LiveStampView(frames: frames, delay: clipDelay).padding(6)
                 } else if let thumb = c.thumb {
                     Image(uiImage: thumb).resizable().scaledToFit().padding(6)
+                        .transition(.leeoBlur)
                 } else {
                     ProgressView().tint(.white)
                 }
             }
+            .animation(.easeOut(duration: 0.3), value: c.thumb != nil)
             .frame(width: 72, height: 72)
             .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(.ultraThinMaterial))
             if moving, clips[c.id] == nil {

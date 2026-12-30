@@ -209,7 +209,7 @@ struct StampCameraSupportView: View {
                 HStack {
                     Label("스티커를 파일로 꺼내기", systemImage: "archivebox")
                     Spacer()
-                    if makingBackup { ProgressView() }
+                    LeeoPhaseIcon(makingBackup ? .loading : .idle)
                 }
             }
             .disabled(makingBackup || collection.stamps.isEmpty)
