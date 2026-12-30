@@ -1124,6 +1124,7 @@ struct CollectionView: View {
             } else {
                 VStack(alignment: .leading, spacing: 12) {
                     Text("\(hits.count)장")
+                        .leeoRolling(hits.count)
                         .font(.body.weight(.semibold))
                         .foregroundStyle(.white.opacity(0.7))
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 96), spacing: 14)], spacing: 16) {
@@ -1279,6 +1280,7 @@ struct AlbumBookCover: View {
                     .lineLimit(1)
                 Text("\(count)장")
                     .font(.system(size: 12, weight: .medium, design: .rounded))
+                    .leeoRolling(count)
                     .foregroundStyle(.white.opacity(0.5))
             }
         }
@@ -1574,7 +1576,7 @@ struct AlbumPageView: View {
         .overlay {
             if exporting {
                 ZStack {
-                    Color.black.opacity(0.35).ignoresSafeArea()
+                    LeeoScrim()
                     ProgressView("스티커 시트 만드는 중…")
                         .padding(20)
                         .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 14))
@@ -1651,6 +1653,7 @@ struct AlbumPageView: View {
             Spacer()
             Text(selectedIDs.isEmpty ? String(localized: "스티커를 골라주세요")
                                      : String(localized: "\(selectedIDs.count)장 선택됨"))
+                .leeoRolling(selectedIDs.count)
                 .scaledFont(14, weight: .semibold, design: .rounded)
                 .foregroundStyle(.white.opacity(0.75))
             Spacer()
@@ -5370,6 +5373,8 @@ struct StampDetailView: View {
                 if let stamp {
                     LiveArt(collection: collection, stamp: stamp, maxPixel: nil)
                         .frame(maxHeight: 190)
+                        // 다시 만드는 동안은 흐릿하게, 끝나면 선명하게
+                        .leeoBlurIn(!collection.restyling.contains(stampID))
                         .shadow(color: .black.opacity(0.35), radius: 12, y: 8)
                         // 원본에서 다시 만드는 동안
                         .overlay {
@@ -5932,7 +5937,7 @@ struct PageDots: View {
                 Text("\(min(current, count - 1) + 1) / \(count)")
                     .scaledFont(12, weight: .semibold, design: .rounded)
                     .foregroundStyle(.white)
-                    .monospacedDigit()
+                    .leeoRolling(current)
             } else {
                 HStack(spacing: 6) {
                     ForEach(0..<max(count, 1), id: \.self) { i in
