@@ -221,7 +221,7 @@ struct PaywallView: View {
                 .fontWeight(.bold)
                 .foregroundStyle(gold)
         case .no:
-            Text(verbatim: "–").foregroundStyle(.white.opacity(0.35))
+            Text(verbatim: "-").foregroundStyle(.white.opacity(0.35))
         case .text(let s):
             Text(s).foregroundStyle(.white).lineLimit(1).minimumScaleFactor(0.8)
         }

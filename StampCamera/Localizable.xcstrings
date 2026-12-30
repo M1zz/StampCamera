@@ -1809,7 +1809,7 @@
         }
       }
     },
-    "• 종이 말고 디지털로도: 모든 스티커는 자동으로 메시지 스티커가 돼요 — 메시지 앱 스티커 서랍에서 바로 붙이고, 움직이는 스티커는 움직이며 붙어요." : {
+    "• 종이 말고 디지털로도: 모든 스티커는 자동으로 메시지 스티커가 돼요. 메시지 앱 스티커 서랍에서 바로 붙이고, 움직이는 스티커는 움직이며 붙어요." : {
       "extractionState" : "manual",
       "localizations" : {
         "cs" : {
@@ -1827,7 +1827,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Auch digital: Jeder Sticker wird automatisch zu einem Nachrichten-Sticker – klebe ihn direkt aus der Sticker-Ablage in Nachrichten auf; bewegte Sticker bewegen sich dabei."
+            "value" : "• Auch digital: Jeder Sticker wird automatisch zu einem Nachrichten-Sticker. Klebe ihn direkt aus der Sticker-Ablage in Nachrichten auf; bewegte Sticker bewegen sich dabei."
           }
         },
         "el" : {
@@ -1839,13 +1839,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Digital works too: every sticker automatically becomes a Messages sticker — place it straight from the Messages sticker drawer, and moving stickers keep moving once they’re placed."
+            "value" : "• Digital works too: every sticker automatically becomes a Messages sticker. Place it straight from the Messages sticker drawer, and moving stickers keep moving once they’re placed."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Digital works too: every sticker automatically becomes a Messages sticker — place it straight from the Messages sticker drawer, and moving stickers keep moving once they’re placed."
+            "value" : "• Digital works too: every sticker automatically becomes a Messages sticker. Place it straight from the Messages sticker drawer, and moving stickers keep moving once they’re placed."
           }
         },
         "es" : {
@@ -1887,7 +1887,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• 종이 말고 디지털로도: 모든 스티커는 자동으로 메시지 스티커가 돼요 — 메시지 앱 스티커 서랍에서 바로 붙이고, 움직이는 스티커는 움직이며 붙어요."
+            "value" : "• 종이 말고 디지털로도: 모든 스티커는 자동으로 메시지 스티커가 돼요. 메시지 앱 스티커 서랍에서 바로 붙이고, 움직이는 스티커는 움직이며 붙어요."
           }
         },
         "nb" : {
@@ -1917,7 +1917,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Можно и без бумаги: каждый стикер автоматически становится стикером для «Сообщений» — клейте его прямо из панели стикеров, живые приклеиваются в движении."
+            "value" : "• Можно и без бумаги: каждый стикер автоматически становится стикером для «Сообщений». Клейте его прямо из панели стикеров, живые приклеиваются в движении."
           }
         },
         "sv" : {
@@ -1947,54 +1947,54 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• 不只是纸质，数码也行：每张贴纸都会自动成为信息贴纸——直接从“信息”的贴纸抽屉里贴上去，动态贴纸会动着贴上。"
+            "value" : "• 不只是纸质，数码也行：每张贴纸都会自动成为信息贴纸，直接从“信息”的贴纸抽屉里贴上去，动态贴纸会动着贴上。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• 不只是紙本，數位也行：每張貼圖都會自動成為訊息貼圖——直接從「訊息」的貼圖抽屜貼上去，動態貼圖會動著貼上。"
+            "value" : "• 不只是紙本，數位也行：每張貼圖都會自動成為訊息貼圖，直接從「訊息」的貼圖抽屜貼上去，動態貼圖會動著貼上。"
           }
         }
       }
     },
-    "• 진짜 우편요금 우표는 아니에요 — 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!" : {
+    "• 진짜 우편요금 우표는 아니에요. 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!" : {
       "extractionState" : "manual",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Nejsou to opravdové poštovní známky — ozdobuj dopisy, jak chceš, ale místo pro známku nech té opravdové!"
+            "value" : "• Nejsou to opravdové poštovní známky. Ozdobuj dopisy, jak chceš, ale místo pro známku nech té opravdové!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Det er ikke rigtige frimærker til porto — pynt dine breve, så meget du vil, men overlad frimærkets plads til et ægte frimærke!"
+            "value" : "• Det er ikke rigtige frimærker til porto. Pynt dine breve, så meget du vil, men overlad frimærkets plads til et ægte frimærke!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Das sind keine echten Postwertzeichen – dekoriere deine Briefe nach Lust und Laune, aber lass den Platz für die Briefmarke der echten!"
+            "value" : "• Das sind keine echten Postwertzeichen. Dekoriere deine Briefe nach Lust und Laune, aber lass den Platz für die Briefmarke der echten!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Δεν είναι αληθινά ταχυδρομικά γραμματόσημα — στόλισε τα γράμματά σου όσο θες, αλλά άφησε τη θέση του γραμματοσήμου στο αληθινό!"
+            "value" : "• Δεν είναι αληθινά ταχυδρομικά γραμματόσημα. Στόλισε τα γράμματά σου όσο θες, αλλά άφησε τη θέση του γραμματοσήμου στο αληθινό!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• These aren’t real postage stamps — decorate your letters all you like, but leave the stamp corner to the real thing!"
+            "value" : "• These aren’t real postage stamps. Decorate your letters all you like, but leave the stamp corner to the real thing!"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• These aren’t real postage stamps — decorate your letters all you like, but leave the stamp corner to the real thing!"
+            "value" : "• These aren’t real postage stamps. Decorate your letters all you like, but leave the stamp corner to the real thing!"
           }
         },
         "es" : {
@@ -2006,7 +2006,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Nämä eivät ole aitoja postimerkkejä – koristele kirjeitäsi vapaasti, mutta jätä postimerkin paikka aidolle!"
+            "value" : "• Nämä eivät ole aitoja postimerkkejä. Koristele kirjeitäsi vapaasti, mutta jätä postimerkin paikka aidolle!"
           }
         },
         "fr" : {
@@ -2018,7 +2018,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Ini bukan perangko pos sungguhan — hias suratmu sepuasnya, tapi tempat perangko biarkan untuk perangko asli!"
+            "value" : "• Ini bukan perangko pos sungguhan. Hias suratmu sepuasnya, tapi tempat perangko biarkan untuk perangko asli!"
           }
         },
         "it" : {
@@ -2036,13 +2036,13 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• 진짜 우편요금 우표는 아니에요 — 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!"
+            "value" : "• 진짜 우편요금 우표는 아니에요. 편지 장식은 마음껏, 우표 자리는 진짜 우표에게 양보!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Klistremerkene gjelder ikke som porto – pynt brevene så mye du vil, men overlat frimerkeplassen til et ekte frimerke!"
+            "value" : "• Klistremerkene gjelder ikke som porto. Pynt brevene så mye du vil, men overlat frimerkeplassen til et ekte frimerke!"
           }
         },
         "nl" : {
@@ -2066,13 +2066,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Это не настоящие почтовые марки — украшайте письма сколько угодно, но место для марки оставьте настоящей!"
+            "value" : "• Это не настоящие почтовые марки. Украшайте письма сколько угодно, но место для марки оставьте настоящей!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Det här är inte riktiga portofrimärken – dekorera breven hur du vill, men lämna platsen för frimärket åt ett riktigt!"
+            "value" : "• Det här är inte riktiga portofrimärken. Dekorera breven hur du vill, men lämna platsen för frimärket åt ett riktigt!"
           }
         },
         "th" : {
@@ -2090,19 +2090,19 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• Đây không phải tem bưu chính thật — cứ thoải mái trang trí thư, nhưng chỗ dán tem hãy nhường cho tem thật!"
+            "value" : "• Đây không phải tem bưu chính thật. Cứ thoải mái trang trí thư, nhưng chỗ dán tem hãy nhường cho tem thật!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• 这不是真正的邮资邮票——装饰信件尽管用，邮票的位置还是留给真邮票吧！"
+            "value" : "• 这不是真正的邮资邮票。装饰信件尽管用，邮票的位置还是留给真邮票吧！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "• 這不是真正的郵資郵票——裝飾信件儘管用，郵票的位置還是留給真郵票吧！"
+            "value" : "• 這不是真正的郵資郵票。裝飾信件儘管用，郵票的位置還是留給真郵票吧！"
           }
         }
       }
@@ -4461,7 +4461,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Напишите пару слов на только что созданной карточке стикера, затем нажмите «Подробнее» и примените стиль — например, сепию или чёрно-белый. Стиль можно менять в любой момент без потери качества."
+            "value" : "Напишите пару слов на только что созданной карточке стикера, затем нажмите «Подробнее» и примените стиль, например сепию или чёрно-белый. Стиль можно менять в любой момент без потери качества."
           }
         },
         "sv" : {
@@ -5497,7 +5497,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её не позднее чем за 24 часа до конца периода. Оплата списывается с вашего Аккаунта Apple. Если вы получили скидку для новых подписчиков, после её окончания подписка продлевается по обычной цене. Управлять подпиской и отменять её можно в настройках учётной записи App Store. Покупка навсегда — разовый платёж, а не подписка."
+            "value" : "Подписка продлевается автоматически по той же цене, если не отменить её не позднее чем за 24 часа до конца периода. Оплата списывается с вашего Аккаунта Apple. Если вы получили скидку для новых подписчиков, после её окончания подписка продлевается по обычной цене. Управлять подпиской и отменять её можно в настройках учётной записи App Store. Покупка навсегда оплачивается один раз, это не подписка."
           }
         },
         "sv" : {
@@ -11631,19 +11631,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ulož všechny nálepky i s původními fotkami do jednoho souboru. Import jen přidává – stávající nálepky se nemažou."
+            "value" : "Ulož všechny nálepky i s původními fotkami do jednoho souboru. Import jen přidává, stávající nálepky se nemažou."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gem alle dine klistermærker, med de originale billeder, i én fil. Import tilføjer kun – dem, du allerede har, bliver ikke slettet."
+            "value" : "Gem alle dine klistermærker, med de originale billeder, i én fil. Import tilføjer kun. Dem, du allerede har, bliver ikke slettet."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sichere alle Sticker samt Originalfotos in einer einzigen Datei. Beim Importieren wird nur hinzugefügt – vorhandene Sticker bleiben erhalten."
+            "value" : "Sichere alle Sticker samt Originalfotos in einer einzigen Datei. Beim Importieren wird nur hinzugefügt, vorhandene Sticker bleiben erhalten."
           }
         },
         "el" : {
@@ -11673,7 +11673,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tallenna kaikki tarrasi alkuperäisine kuvineen yhteen tiedostoon. Tuonti vain lisää tarroja – nykyisiä ei poisteta."
+            "value" : "Tallenna kaikki tarrasi alkuperäisine kuvineen yhteen tiedostoon. Tuonti vain lisää tarroja, nykyisiä ei poisteta."
           }
         },
         "fr" : {
@@ -11709,7 +11709,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lagre alle klistremerkene dine, med originalbildene, i én fil. Import legger bare til – de du allerede har, blir ikke slettet."
+            "value" : "Lagre alle klistremerkene dine, med originalbildene, i én fil. Import legger bare til. De du allerede har, blir ikke slettet."
           }
         },
         "nl" : {
@@ -11721,7 +11721,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisz wszystkie naklejki razem z oryginalnymi zdjęciami w jednym pliku. Import tylko dodaje – obecne naklejki nie są usuwane."
+            "value" : "Zapisz wszystkie naklejki razem z oryginalnymi zdjęciami w jednym pliku. Import tylko dodaje, obecne naklejki nie są usuwane."
           }
         },
         "pt-BR" : {
@@ -11733,13 +11733,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сохраните все стикеры вместе с исходными фото в одном файле. При импорте стикеры только добавляются — имеющиеся не удаляются."
+            "value" : "Сохраните все стикеры вместе с исходными фото в одном файле. При импорте стикеры только добавляются, имеющиеся не удаляются."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spara alla dina klistermärken, med originalbilderna, i en enda fil. Import lägger bara till – de du redan har tas aldrig bort."
+            "value" : "Spara alla dina klistermärken, med originalbilderna, i en enda fil. Import lägger bara till. De du redan har tas aldrig bort."
           }
         },
         "th" : {
@@ -15300,7 +15300,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Смените iPhone — и собранные стикеры сохранятся через iCloud."
+            "value" : "Смените iPhone, и собранные стикеры сохранятся через iCloud."
           }
         },
         "sv" : {
@@ -17891,7 +17891,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sende eine ganze Sammlung als Datei – die andere Person öffnet sie und nutzt sie sofort."
+            "value" : "Sende eine ganze Sammlung als Datei. Die andere Person öffnet sie und nutzt sie sofort."
           }
         },
         "el" : {
@@ -17981,7 +17981,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправьте весь альбом одним файлом — получатель откроет его и сразу сможет пользоваться."
+            "value" : "Отправьте весь альбом одним файлом, и получатель откроет его и сразу сможет пользоваться."
           }
         },
         "sv" : {
@@ -18934,7 +18934,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "So viele Sammlungen, wie du willst – Papiere und Looks nach deinem Geschmack."
+            "value" : "So viele Sammlungen, wie du willst, dazu Papiere und Looks nach deinem Geschmack."
           }
         },
         "el" : {
@@ -19024,7 +19024,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сколько угодно альбомов, бумага и стиль — на ваш вкус."
+            "value" : "Сколько угодно альбомов, бумага и стиль на ваш вкус."
           }
         },
         "sv" : {
@@ -20250,7 +20250,7 @@
         }
       }
     },
-    "스티커 시트는 수집함 단위로 만들어져요. 인쇄하고 싶은 스티커를 한 수집함에 모으세요 — 수집함에서 ‘선택’ 후 ‘옮기기’로 한 번에 옮길 수 있어요." : {
+    "스티커 시트는 수집함 단위로 만들어져요. 인쇄하고 싶은 스티커를 한 수집함에 모으세요. 수집함에서 ‘선택’ 후 ‘옮기기’로 한 번에 옮길 수 있어요." : {
       "extractionState" : "manual",
       "localizations" : {
         "cs" : {
@@ -20280,13 +20280,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sticker sheets are made one book at a time. Gather the stickers you want to print in one book — in the book, tap “Select”, then “Move” to move many at once."
+            "value" : "Sticker sheets are made one book at a time. Gather the stickers you want to print in one book. In the book, tap “Select”, then “Move” to move many at once."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sticker sheets are made one book at a time. Gather the stickers you want to print in one book — in the book, tap “Select”, then “Move” to move many at once."
+            "value" : "Sticker sheets are made one book at a time. Gather the stickers you want to print in one book. In the book, tap “Select”, then “Move” to move many at once."
           }
         },
         "es" : {
@@ -20328,7 +20328,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "스티커 시트는 수집함 단위로 만들어져요. 인쇄하고 싶은 스티커를 한 수집함에 모으세요 — 수집함에서 ‘선택’ 후 ‘옮기기’로 한 번에 옮길 수 있어요."
+            "value" : "스티커 시트는 수집함 단위로 만들어져요. 인쇄하고 싶은 스티커를 한 수집함에 모으세요. 수집함에서 ‘선택’ 후 ‘옮기기’로 한 번에 옮길 수 있어요."
           }
         },
         "nb" : {
@@ -20388,13 +20388,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "贴纸页是以收藏册为单位制作的。把想打印的贴纸收进同一个收藏册吧——在收藏册里点“选择”，再点“移动”，就能一次移走多张。"
+            "value" : "贴纸页是以收藏册为单位制作的。把想打印的贴纸收进同一个收藏册吧。在收藏册里点“选择”，再点“移动”，就能一次移走多张。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "貼紙頁是以收藏冊為單位製作的。把想列印的貼圖收進同一個收藏冊吧——在收藏冊裡點「選取」，再點「移動」，就能一次移走多張。"
+            "value" : "貼紙頁是以收藏冊為單位製作的。把想列印的貼圖收進同一個收藏冊吧。在收藏冊裡點「選取」，再點「移動」，就能一次移走多張。"
           }
         }
       }
@@ -24420,43 +24420,43 @@
         }
       }
     },
-    "여기에 담는 중 — 카메라로 스티커를 뜯어 채워보세요" : {
+    "여기에 담는 중이에요. 카메라로 스티커를 뜯어 채워보세요" : {
       "extractionState" : "manual",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sbírá se sem — vysekávej nálepky fotoaparátem a naplň ho"
+            "value" : "Sbírá se sem. Vysekávej nálepky fotoaparátem a naplň ho"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samler her — stans klistermærker ud med kameraet for at fylde albummet"
+            "value" : "Samler her. Stans klistermærker ud med kameraet for at fylde albummet"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hier wird gesammelt – trenne mit der Kamera Sticker ab, um die Sammlung zu füllen"
+            "value" : "Hier wird gesammelt. Trenne mit der Kamera Sticker ab, um die Sammlung zu füllen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γεμίζει τώρα — κόψε αυτοκόλλητα με την κάμερα για να μπουν εδώ"
+            "value" : "Γεμίζει τώρα. Κόψε αυτοκόλλητα με την κάμερα για να μπουν εδώ"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collecting here — punch out stickers with the camera to fill it"
+            "value" : "Collecting here. Punch out stickers with the camera to fill it"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collecting here — punch out stickers with the camera to fill it"
+            "value" : "Collecting here. Punch out stickers with the camera to fill it"
           }
         },
         "es" : {
@@ -24468,7 +24468,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kerätään tähän – irrota tarroja kameralla ja täytä albumi"
+            "value" : "Kerätään tähän. Irrota tarroja kameralla ja täytä albumi"
           }
         },
         "fr" : {
@@ -24480,7 +24480,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mengumpulkan di sini — buat stiker dengan kamera untuk mengisinya"
+            "value" : "Mengumpulkan di sini. Buat stiker dengan kamera untuk mengisinya"
           }
         },
         "it" : {
@@ -24492,19 +24492,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ここに入れています — カメラでステッカーを型抜きして増やしましょう"
+            "value" : "ここに入れています。カメラでステッカーを型抜きして増やしましょう"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "여기에 담는 중 — 카메라로 스티커를 뜯어 채워보세요"
+            "value" : "여기에 담는 중이에요. 카메라로 스티커를 뜯어 채워보세요"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samler her – stans ut klistremerker med kameraet for å fylle albumet"
+            "value" : "Samler her. Stans ut klistremerker med kameraet for å fylle albumet"
           }
         },
         "nl" : {
@@ -24528,43 +24528,43 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Собираем сюда — отделяйте стикеры камерой, чтобы наполнить альбом"
+            "value" : "Собираем сюда. Отделяйте стикеры камерой, чтобы наполнить альбом"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Samlar här – stansa ut klistermärken med kameran för att fylla albumet"
+            "value" : "Samlar här. Stansa ut klistermärken med kameran för att fylla albumet"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "กำลังสะสมที่นี่ — ไดคัทสติกเกอร์ด้วยกล้องเพื่อเติมให้เต็ม"
+            "value" : "กำลังสะสมที่นี่ ไดคัทสติกเกอร์ด้วยกล้องเพื่อเติมให้เต็ม"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buraya toplanıyor — doldurmak için kamerayla çıkartma kopar"
+            "value" : "Buraya toplanıyor. Doldurmak için kamerayla çıkartma kopar"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang gom vào đây — hãy tách nhãn dán bằng camera để lấp đầy"
+            "value" : "Đang gom vào đây. Hãy tách nhãn dán bằng camera để lấp đầy"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在收进这里 — 用相机撕下贴纸来填满它"
+            "value" : "正在收进这里，用相机撕下贴纸来填满它"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "目前放到這裡 — 用相機撕下貼圖來填滿它"
+            "value" : "目前放到這裡，用相機撕下貼圖來填滿它"
           }
         }
       }
@@ -24677,7 +24677,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Шесть шагов — и стикер из телефона оказывается на вашем столе."
+            "value" : "Шесть шагов, и стикер из телефона оказывается на вашем столе."
           }
         },
         "sv" : {
@@ -25780,7 +25780,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nichts zum Ausschneiden – als Briefmarke abgetrennt"
+            "value" : "Nichts zum Ausschneiden, als Briefmarke abgetrennt"
           }
         },
         "el" : {
@@ -32925,7 +32925,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schneide an der gestrichelten Linie mit Schere oder Schneideplotter aus – fertig! Klebe sie auf Umschläge, Kalender, Laptops … überallhin."
+            "value" : "Schneide an der gestrichelten Linie mit Schere oder Schneideplotter aus, fertig! Klebe sie auf Umschläge, Kalender, Laptops … überallhin."
           }
         },
         "el" : {
@@ -33015,7 +33015,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вырежьте по пунктиру ножницами или режущим плоттером — и готово! Клейте на конверты, ежедневники, ноутбуки… куда угодно."
+            "value" : "Вырежьте по пунктиру ножницами или режущим плоттером, и готово! Клейте на конверты, ежедневники, ноутбуки… куда угодно."
           }
         },
         "sv" : {
@@ -34917,7 +34917,7 @@
         }
       }
     },
-    "집에서: A4·레터 라벨/스티커 용지(무광 추천)에 ‘실제 크기(100%)’로 인쇄하세요 — ‘용지에 맞춤’은 꼭 끄기.\n인쇄소·스티커 업체: PDF를 그대로 전달하면 돼요. 마젠타 점선이 칼선(kiss-cut), 모서리 표시가 재단 기준이에요." : {
+    "집에서: A4·레터 라벨/스티커 용지(무광 추천)에 ‘실제 크기(100%)’로 인쇄하세요. ‘용지에 맞춤’은 꼭 끄기.\n인쇄소·스티커 업체: PDF를 그대로 전달하면 돼요. 마젠타 점선이 칼선(kiss-cut), 모서리 표시가 재단 기준이에요." : {
       "extractionState" : "manual",
       "localizations" : {
         "cs" : {
@@ -34935,25 +34935,25 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zu Hause: Drucke auf A4- oder Letter-Etiketten- bzw. Stickerpapier (matt empfohlen) in „Tatsächlicher Größe (100 %)“ – „An Papierformat anpassen“ unbedingt ausschalten.\nDruckerei oder Sticker-Hersteller: Gib einfach das PDF weiter. Die magentafarbene Strichlinie ist die Schnittlinie (Kiss-Cut), die Eckmarken sind die Beschnittmarken."
+            "value" : "Zu Hause: Drucke auf A4- oder Letter-Etiketten- bzw. Stickerpapier (matt empfohlen) in „Tatsächlicher Größe (100 %)“. „An Papierformat anpassen“ unbedingt ausschalten.\nDruckerei oder Sticker-Hersteller: Gib einfach das PDF weiter. Die magentafarbene Strichlinie ist die Schnittlinie (Kiss-Cut), die Eckmarken sind die Beschnittmarken."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στο σπίτι: τύπωσε σε χαρτί ετικετών ή αυτοκόλλητων A4 ή Letter (προτιμότερο ματ) με «Πραγματικό μέγεθος (100%)» — κλείσε οπωσδήποτε το «Προσαρμογή στη σελίδα».\nΣε τυπογραφείο ή εταιρεία αυτοκόλλητων: δώσε απλώς το PDF. Η διακεκομμένη γραμμή ματζέντα είναι η γραμμή ημιτομής (kiss-cut) και τα σημάδια στις γωνίες είναι οι οδηγοί κοπής."
+            "value" : "Στο σπίτι: τύπωσε σε χαρτί ετικετών ή αυτοκόλλητων A4 ή Letter (προτιμότερο ματ) με «Πραγματικό μέγεθος (100%)». Κλείσε οπωσδήποτε το «Προσαρμογή στη σελίδα».\nΣε τυπογραφείο ή εταιρεία αυτοκόλλητων: δώσε απλώς το PDF. Η διακεκομμένη γραμμή ματζέντα είναι η γραμμή ημιτομής (kiss-cut) και τα σημάδια στις γωνίες είναι οι οδηγοί κοπής."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "At home: print on A4 or Letter label/sticker paper (matte recommended) at “Actual Size (100%)” — make sure “Fit to Page” is off.\nPrint shops and sticker makers: just hand over the PDF. The magenta dashed line is the kiss-cut line, and the corner marks are the trim guides."
+            "value" : "At home: print on A4 or Letter label/sticker paper (matte recommended) at “Actual Size (100%)”. Make sure “Fit to Page” is off.\nPrint shops and sticker makers: just hand over the PDF. The magenta dashed line is the kiss-cut line, and the corner marks are the trim guides."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "At home: print on A4 label/sticker paper (matte recommended) at “Actual Size (100%)” — make sure “Fit to Page” is off.\nPrint shops and sticker makers: just hand over the PDF. The magenta dashed line is the kiss-cut line, and the corner marks are the trim guides."
+            "value" : "At home: print on A4 label/sticker paper (matte recommended) at “Actual Size (100%)”. Make sure “Fit to Page” is off.\nPrint shops and sticker makers: just hand over the PDF. The magenta dashed line is the kiss-cut line, and the corner marks are the trim guides."
           }
         },
         "es" : {
@@ -34995,7 +34995,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "집에서: A4·레터 라벨/스티커 용지(무광 추천)에 ‘실제 크기(100%)’로 인쇄하세요 — ‘용지에 맞춤’은 꼭 끄기.\n인쇄소·스티커 업체: PDF를 그대로 전달하면 돼요. 마젠타 점선이 칼선(kiss-cut), 모서리 표시가 재단 기준이에요."
+            "value" : "집에서: A4·레터 라벨/스티커 용지(무광 추천)에 ‘실제 크기(100%)’로 인쇄하세요. ‘용지에 맞춤’은 꼭 끄기.\n인쇄소·스티커 업체: PDF를 그대로 전달하면 돼요. 마젠타 점선이 칼선(kiss-cut), 모서리 표시가 재단 기준이에요."
           }
         },
         "nb" : {
@@ -35025,7 +35025,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дома: печатайте на этикеточной или стикерной бумаге A4 или Letter (лучше матовой) в «Фактическом размере (100%)» — «По размеру страницы» обязательно выключите.\nВ типографии или у производителя стикеров: просто передайте PDF. Пунктир пурпурного цвета — линия надреза (kiss-cut), а метки по углам — границы обрезки."
+            "value" : "Дома: печатайте на этикеточной или стикерной бумаге A4 или Letter (лучше матовой) в «Фактическом размере (100%)». «По размеру страницы» обязательно выключите.\nВ типографии или у производителя стикеров: просто передайте PDF. Пунктир пурпурного цвета обозначает линию надреза (kiss-cut), а метки по углам показывают границы обрезки."
           }
         },
         "sv" : {
@@ -35055,13 +35055,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在家：用 A4 或 Letter 的标签纸/不干胶纸（推荐哑光），按“实际大小（100%）”打印——一定要关掉“适合纸张”。\n打印店或贴纸厂商：直接交付 PDF 即可。品红色虚线是模切线（半切），角上的标记是裁切基准。"
+            "value" : "在家：用 A4 或 Letter 的标签纸/不干胶纸（推荐哑光），按“实际大小（100%）”打印，一定要关掉“适合纸张”。\n打印店或贴纸厂商：直接交付 PDF 即可。品红色虚线是模切线（半切），角上的标记是裁切基准。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在家：用 A4 或 Letter 的標籤／貼紙用紙（建議霧面），以「實際大小（100%）」列印——一定要關掉「符合紙張」。\n印刷店或貼紙廠商：直接交付 PDF 即可。洋紅色虛線是刀模線（半切），角落的記號是裁切基準。"
+            "value" : "在家：用 A4 或 Letter 的標籤／貼紙用紙（建議霧面），以「實際大小（100%）」列印，一定要關掉「符合紙張」。\n印刷店或貼紙廠商：直接交付 PDF 即可。洋紅色虛線是刀模線（半切），角落的記號是裁切基準。"
           }
         }
       }
@@ -44384,7 +44384,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите доступ к геопозиции при съёмке — и стикер появится там, где был снят."
+            "value" : "Разрешите доступ к геопозиции при съёмке, и стикер появится там, где был снят."
           }
         },
         "sv" : {
@@ -46852,7 +46852,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нажмите и удерживайте затвор, затем отпустите — и этот момент станет стикером. Чтобы снимать, разрешите доступ к камере."
+            "value" : "Нажмите и удерживайте затвор, затем отпустите, и этот момент станет стикером. Чтобы снимать, разрешите доступ к камере."
           }
         },
         "es" : {
@@ -46864,7 +46864,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Drück den Auslöser und lass los – schon wird der Moment zum Sticker. Erlaube dafür den Zugriff auf die Kamera."
+            "value" : "Drück den Auslöser und lass los, schon wird der Moment zum Sticker. Erlaube dafür den Zugriff auf die Kamera."
           }
         },
         "fr" : {
@@ -46900,7 +46900,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dlouze podrž spoušť, pusť ji – a z okamžiku je nálepka. K focení povol přístup k fotoaparátu."
+            "value" : "Dlouze podrž spoušť, pusť ji a z okamžiku je nálepka. K focení povol přístup k fotoaparátu."
           }
         },
         "da" : {
@@ -47486,7 +47486,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Последний стикер скопирован — просто вставьте его."
+            "value" : "Последний стикер скопирован, просто вставьте его."
           }
         },
         "sv" : {

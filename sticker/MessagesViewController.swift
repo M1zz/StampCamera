@@ -43,7 +43,7 @@ class MessagesViewController: MSMessagesAppViewController {
         super.viewDidLoad()
 
         searchField.placeholder = String(localized: "스티커 찾기")
-        searchField.font = .systemFont(ofSize: 15)
+        searchField.font = .systemFont(ofSize: 17)
         searchField.returnKeyType = .done
         searchField.autocorrectionType = .no
         searchField.delegate = self
@@ -68,7 +68,7 @@ class MessagesViewController: MSMessagesAppViewController {
 
         emptyLabel.numberOfLines = 0
         emptyLabel.textAlignment = .center
-        emptyLabel.font = .systemFont(ofSize: 14, weight: .medium)
+        emptyLabel.font = .systemFont(ofSize: 17, weight: .medium)
         emptyLabel.textColor = .secondaryLabel
         emptyLabel.translatesAutoresizingMaskIntoConstraints = false
         emptyLabel.isHidden = true
@@ -179,7 +179,7 @@ class MessagesViewController: MSMessagesAppViewController {
         config.contentInsets = NSDirectionalEdgeInsets(top: 5, leading: 12, bottom: 5, trailing: 12)
         let button = UIButton(configuration: config)
         button.tag = tag
-        button.titleLabel?.font = .systemFont(ofSize: 13, weight: .semibold)
+        button.titleLabel?.font = .systemFont(ofSize: 17, weight: .semibold)
         button.addTarget(self, action: #selector(chipTapped(_:)), for: .touchUpInside)
         chipStack.addArrangedSubview(button)
     }

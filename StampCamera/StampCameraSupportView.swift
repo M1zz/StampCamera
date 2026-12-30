@@ -280,7 +280,7 @@ private struct StickerUseGuide: View {
     private func step(_ n: Int, _ text: LocalizedStringKey) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 10) {
             Text("\(n)")
-                .font(.system(size: 13, weight: .bold, design: .rounded))
+                .font(.system(.body, design: .rounded, weight: .bold))
                 .foregroundStyle(.secondary)
             Text(text)
         }

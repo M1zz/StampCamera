@@ -81,7 +81,7 @@ struct OnboardingView: View {
             Spacer()
             if step < lastStep {
                 Button("건너뛰기") { skip() }
-                    .scaledFont(15, weight: .semibold, design: .rounded)
+                    .scaledFont(17, weight: .semibold, design: .rounded)
                     .foregroundStyle(.white.opacity(0.7))
             }
         }
@@ -110,7 +110,7 @@ struct OnboardingView: View {
                 .buttonStyle(OnboardingPrimary(accent: accent))
                 PhotosPicker(selection: $photoItem, matching: .images, photoLibrary: .shared()) {
                     Text("사진에서 고르기")
-                        .scaledFont(15, weight: .semibold, design: .rounded)
+                        .scaledFont(17, weight: .semibold, design: .rounded)
                         .foregroundStyle(.white.opacity(0.85))
                         .frame(maxWidth: .infinity, minHeight: 44)
                 }
@@ -231,7 +231,7 @@ struct OnboardingView: View {
                                                 : .move(edge: .bottom).combined(with: .scale(scale: 0.4, anchor: .bottomLeading)).combined(with: .opacity))
                                     .accessibilityLabel("강아지 스티커")
                                 Text("전송됨")
-                                    .font(.caption2.weight(.medium))
+                                    .font(.body.weight(.medium))
                                     .foregroundStyle(.white.opacity(0.55))
                                     .transition(.opacity)
                             }
@@ -387,7 +387,7 @@ struct OnboardingView: View {
                 .foregroundStyle(.white)
                 .accessibilityAddTraits(.isHeader)
             Text(body)
-                .scaledFont(16, weight: .medium, design: .rounded)
+                .scaledFont(17, weight: .medium, design: .rounded)
                 .foregroundStyle(.white.opacity(0.75))
         }
         .multilineTextAlignment(.center)

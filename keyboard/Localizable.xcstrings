@@ -341,7 +341,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отделите стикеры в Punching —\nи они появятся здесь."
+            "value" : "Отделите стикеры в Punching,\nи они появятся здесь."
           }
         },
         "es" : {
@@ -448,49 +448,49 @@
         }
       }
     },
-    "복사됨 — 붙여넣기 하세요" : {
+    "복사됨. 붙여넣기 하세요" : {
       "extractionState" : "manual",
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "복사됨 — 붙여넣으세요"
+            "value" : "복사됨. 붙여넣으세요"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copied — now paste it"
+            "value" : "Copied. Now paste it"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copied — now paste it"
+            "value" : "Copied. Now paste it"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "コピーしました — 貼り付けてください"
+            "value" : "コピーしました。貼り付けてください"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已拷贝 — 请粘贴"
+            "value" : "已拷贝，请粘贴"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已拷貝 — 請貼上"
+            "value" : "已拷貝，請貼上"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скопировано — теперь вставьте"
+            "value" : "Скопировано. Теперь вставьте"
           }
         },
         "es" : {
@@ -502,7 +502,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopiert – jetzt einsetzen"
+            "value" : "Kopiert. Jetzt einsetzen"
           }
         },
         "fr" : {
@@ -532,67 +532,67 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skopiowano — teraz wklej"
+            "value" : "Skopiowano. Teraz wklej"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopyalandı — şimdi yapıştır"
+            "value" : "Kopyalandı. Şimdi yapıştır"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã sao chép — giờ hãy dán"
+            "value" : "Đã sao chép. Giờ hãy dán"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αντιγράφηκε — τώρα επικόλλησέ το"
+            "value" : "Αντιγράφηκε. Τώρα επικόλλησέ το"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopioitu – liitä nyt"
+            "value" : "Kopioitu. Liitä nyt"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คัดลอกแล้ว — วางได้เลย"
+            "value" : "คัดลอกแล้ว วางได้เลย"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zkopírováno — teď vlož"
+            "value" : "Zkopírováno, teď vlož"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopieret — indsæt nu"
+            "value" : "Kopieret. Indsæt nu"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tersalin — sekarang tempel"
+            "value" : "Tersalin. Sekarang tempel"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopiert – lim inn nå"
+            "value" : "Kopiert. Lim inn nå"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopierat – klistra in nu"
+            "value" : "Kopierat. Klistra in nu"
           }
         }
       }

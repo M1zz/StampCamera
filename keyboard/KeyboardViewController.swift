@@ -164,7 +164,7 @@ class KeyboardViewController: UIInputViewController {
     private func buildEmptyLabel() {
         emptyLabel.numberOfLines = 0
         emptyLabel.textAlignment = .center
-        emptyLabel.font = .systemFont(ofSize: 14, weight: .medium)
+        emptyLabel.font = .systemFont(ofSize: 17, weight: .medium)
         emptyLabel.textColor = .secondaryLabel
         emptyLabel.translatesAutoresizingMaskIntoConstraints = false
         emptyLabel.isHidden = true
@@ -172,7 +172,7 @@ class KeyboardViewController: UIInputViewController {
     }
 
     private func buildToast() {
-        toast.font = .systemFont(ofSize: 13, weight: .semibold)
+        toast.font = .systemFont(ofSize: 17, weight: .semibold)
         toast.textColor = .white
         toast.backgroundColor = UIColor.black.withAlphaComponent(0.8)
         toast.textAlignment = .center
@@ -299,7 +299,7 @@ class KeyboardViewController: UIInputViewController {
         config.contentInsets = NSDirectionalEdgeInsets(top: 4, leading: 12, bottom: 4, trailing: 12)
         let button = UIButton(configuration: config)
         button.tag = tag
-        button.titleLabel?.font = .systemFont(ofSize: 13, weight: .semibold)
+        button.titleLabel?.font = .systemFont(ofSize: 17, weight: .semibold)
         button.addTarget(self, action: #selector(chipTapped(_:)), for: .touchUpInside)
         chipStack.addArrangedSubview(button)
     }
@@ -339,7 +339,7 @@ class KeyboardViewController: UIInputViewController {
     }
 
     private func flashToast() {
-        toast.text = "  " + String(localized: "복사됨 — 붙여넣기 하세요") + "  "
+        toast.text = "  " + String(localized: "복사됨. 붙여넣기 하세요") + "  "
         toast.layer.removeAllAnimations()
         UIView.animate(withDuration: 0.15) { self.toast.alpha = 1 }
         UIView.animate(withDuration: 0.3, delay: 1.1) { self.toast.alpha = 0 }
