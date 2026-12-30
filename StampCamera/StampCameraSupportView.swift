@@ -129,6 +129,7 @@ struct StampCameraSupportView: View {
                     Text("지원")
                 }
             }
+            .leeoDepth(showPrintGuide || showPaywall || showGraduation)   // 피사계 심도: 뜬 시트가 앞
             .navigationTitle("설정")
             #if os(iOS)
             .navigationBarTitleDisplayMode(.inline)

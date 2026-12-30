@@ -897,6 +897,7 @@ struct CollectionView: View {
             ScrollView {
                 if newDesign { rackContent } else { legacyContent }
             }
+            .leeoDepth(searchTarget != nil)   // 피사계 심도: 찾은 스티커의 시트가 앞
             .background(Color(hex: 0x141210).ignoresSafeArea())
             // 한 마디 · 장소 · 수집함 · 날짜 · 스티커 글자로 찾기 — 사진 앱 스티커엔 없는 검색
             .modifier(LegacySearchBar(on: !newDesign, text: $searchQuery))
@@ -1459,6 +1460,7 @@ struct AlbumPageView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .leeoDepth(showPrintGuide)   // 피사계 심도: 인쇄 가이드가 뜬 동안 속지가 물러난다
         // the album's diary paper fills edge-to-edge as the backdrop, so each
         // leaf can sit inside the safe area and still look like one page.
         .background {
@@ -4409,8 +4411,8 @@ struct PrintGuideView: View {
                     step(6, "오려서 붙이기", "scissors",
                          "점선을 따라 가위나 커팅기로 오리면 완성! 봉투, 다이어리, 노트북… 어디든 붙여보세요.")
 
-                    tips
-                    makeButton
+                    tips.leeoStagger(6)
+                    makeButton.leeoStagger(7)
                 }
                 .padding(20)
             }
@@ -4474,6 +4476,7 @@ struct PrintGuideView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(14)
         .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(paper))
+        .leeoStagger(n - 1)   // 컷의 호흡: 단계가 순서대로 드러난다
     }
 
     private var tips: some View {
@@ -5146,6 +5149,7 @@ struct StampRevealView: View {
                             .resizable().scaledToFit()
                             .scaleEffect(x: collection.cropInfo(for: stampID)?.mirrored == true ? -1 : 1)
                             .ignoresSafeArea()
+                            .leeoDepth(editing)   // 피사계 심도: '자세히' 시트가 앞
                             .transition(.opacity)
                     } else {
                         // the stamp / sticker pasted on a WHITE card — a positive
@@ -5160,6 +5164,7 @@ struct StampRevealView: View {
                             .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
                             .shadow(color: .black.opacity(0.45), radius: 24, y: 12)
                             .position(x: geo.size.width / 2, y: geo.size.height / 2)
+                            .leeoDepth(editing)   // 피사계 심도: '자세히' 시트가 앞
                             .transition(.opacity)
                     }
                 }
@@ -5482,6 +5487,7 @@ struct StampDetailView: View {
             }
             .scrollBounceBehavior(.basedOnSize)
             .scrollDismissesKeyboard(.interactively)
+            .leeoDepth(edge != nil)   // 피사계 심도: 가장자리 손보기가 앞
         }
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
