@@ -105,7 +105,8 @@ struct PaywallView: View {
             if highlight == .albums {
                 Text("비어 있거나 안 쓰는 수집함을 지우면 무료로도 새 수집함을 만들 수 있어요.")
                     .font(.body)
-                    .foregroundStyle(.white.opacity(0.6))
+                    // 무료로 계속 쓰는 길은 흐리게 두지 않는다. 머리 한 줄과 같은 밝기로 읽혀야 한다.
+                    .foregroundStyle(.white)
                     .fixedSize(horizontal: false, vertical: true)
             }
         }
