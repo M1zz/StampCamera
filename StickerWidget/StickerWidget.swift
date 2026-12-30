@@ -45,7 +45,7 @@ struct StickerWidgetView: View {
         if stickers.isEmpty {
             VStack(spacing: 8) {
                 Image(systemName: "camera.fill").font(.title)
-                Text("찍은 스티커가 여기 걸려요").font(.subheadline.weight(.semibold)).multilineTextAlignment(.center)
+                Text("찍은 스티커가 여기 걸려요").font(.body.weight(.semibold)).multilineTextAlignment(.center)
             }
         } else {
             HStack(spacing: 12) {
