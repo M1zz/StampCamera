@@ -106,6 +106,7 @@ struct RoadmapScreen: View {
 
     var body: some View {
         LeeoRoadmapView<StampCameraSpec>(onSuggest: { showFeedback = true })
+            .leeoDepth(showFeedback)   // 피사계 심도: 제안 창이 앞
             .sheet(isPresented: $showFeedback) {
                 NavigationStack {
                     LeeoFeedbackView<StampCameraSpec>(initialType: .feature)
