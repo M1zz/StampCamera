@@ -22,6 +22,33 @@ struct CollectionStoreTests {
         #expect(h.store.decor.isEmpty)
     }
 
+    /// Every language names the first book itself: no Hangul outside Korean.
+    @Test func defaultAlbumIsTranslated() throws {
+        let languages = Bundle.main.localizations.filter { $0 != "Base" }
+        #expect(languages.count > 1)
+        for language in languages where language != "ko" {
+            let path = try #require(Bundle.main.path(forResource: language, ofType: "lproj"))
+            let name = try #require(Bundle(path: path)).localizedString(forKey: "내 수집함", value: nil, table: nil)
+            #expect(name.range(of: "[가-힣]", options: .regularExpression) == nil, "\(language): \(name)")
+        }
+    }
+
+    /// A book made before the translation takes the new name and keeps its stickers;
+    /// a name the user chose stays.
+    @Test func untranslatedDefaultAlbumIsRenamedOnce() {
+        let h = Harness(); defer { h.cleanup() }
+        h.store.renameAlbum(CollectionStore.defaultAlbum, to: CollectionStore.untranslatedDefaultAlbum)
+        h.add(.red)
+        h.store.translateDefaultAlbum(to: "My Book")
+        #expect(h.store.albums == ["My Book"])
+        #expect(h.store.activeAlbum == "My Book")
+        #expect(h.store.count(in: "My Book") == 1)
+
+        h.store.renameAlbum("My Book", to: "Trip")
+        h.store.translateDefaultAlbum(to: "My Book")
+        #expect(h.store.albums == ["Trip"])
+    }
+
     // MARK: - Add
 
     @Test func addStoresStampAndImageFile() {

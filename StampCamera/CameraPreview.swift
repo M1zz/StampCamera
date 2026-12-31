@@ -11,6 +11,8 @@ import AVFoundation
 
 struct CameraPreview: UIViewRepresentable {
     let session: AVCaptureSession
+    /// Called once the preview layer is on the session: the moment to start the camera.
+    let onAttach: () -> Void
     /// Called when the user taps the live area: `devicePoint` is the
     /// AVFoundation focus point (0...1) and `viewPoint` is where to draw the
     /// focus ring (in the preview's own coordinate space).
@@ -26,6 +28,7 @@ struct CameraPreview: UIViewRepresentable {
                                          action: #selector(Coordinator.handleTap(_:)))
         view.addGestureRecognizer(tap)
         context.coordinator.view = view
+        onAttach()
         return view
     }
 

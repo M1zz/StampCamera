@@ -76,7 +76,16 @@ final class CameraManager: NSObject, ObservableObject {
             isAuthorized = false
             permissionDenied = true
         }
-        if isAuthorized { configure(position: position) }
+    }
+
+    private var configured = false
+
+    /// The preview is on the session, so the camera can start. In the other order the preview joins
+    /// a running session, and AVFoundation holds the main thread until it has rebuilt it: a white launch screen.
+    func previewAttached() {
+        guard !configured, AVCaptureDevice.authorizationStatus(for: .video) == .authorized else { return }
+        configured = true
+        configure(position: position)
     }
 
     // MARK: - Session setup
