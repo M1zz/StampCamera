@@ -374,7 +374,7 @@ struct ContentView: View {
         GeometryReader { geo in
             ZStack {
                 if !screenshotMode {
-                CameraPreview(session: camera.session) { devicePoint, viewPoint in
+                CameraPreview(session: camera.session, onAttach: camera.previewAttached) { devicePoint, viewPoint in
                     // tapping the live area focuses + meters there, stock-camera style.
                     camera.focusAndExpose(atDevicePoint: devicePoint)
                     Haptics.tick()
