@@ -2375,7 +2375,10 @@ struct AlbumDecor: Codable, Equatable {
 /// are filed into the *active* album, the way you'd press fresh stamps into the
 /// page of a collecting book.
 final class CollectionStore: ObservableObject {
-    static let defaultAlbum = "내 수집함"
+    /// The first book's name, in the app's language at the time it is made. After that it is the user's data.
+    static var defaultAlbum: String { String(localized: "내 수집함", comment: "Name of the first sticker book, made for the user") }
+    /// What every device got before the name was translated.
+    static let untranslatedDefaultAlbum = "내 수집함"
 
     @Published private(set) var stamps: [CollectedStamp] = []
     @Published private(set) var albums: [String] = []
@@ -2953,6 +2956,7 @@ final class CollectionStore: ObservableObject {
         loadMeta()
         migrateCollectionsIntoAlbums()
         reconcile()          // saves meta → syncs stickers
+        translateDefaultAlbum(to: Self.defaultAlbum)
         refreshCutoutsOnce()
     }
 
@@ -3393,6 +3397,12 @@ final class CollectionStore: ObservableObject {
         if activeAlbum == old { activeAlbum = n }
         decor[n] = decor.removeValue(forKey: old)
         saveMeta()
+    }
+
+    /// Books made before the name was translated say 내 수집함 in every language.
+    /// Does nothing in Korean, or when the user already named the book.
+    func translateDefaultAlbum(to name: String) {
+        renameAlbum(Self.untranslatedDefaultAlbum, to: name)
     }
 
     /// Deletes the album and every stamp whose home is it. Always keeps at
@@ -5811,6 +5821,7 @@ struct StampDetailView: View {
                               lineWidth: selected ? 2 : 1))
         }
         .buttonStyle(.plain)
+        .accessibilityAddTraits(selected ? .isSelected : [])
         .animation(.easeOut(duration: 0.15), value: finish)
     }
 
