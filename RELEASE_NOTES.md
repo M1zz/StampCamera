@@ -7,6 +7,8 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### 앱스토어 (한국어)
 
+앱을 켤 때 하얀 화면에서 멈추던 문제를 고쳤어요
+첫 수집함 이름이 쓰는 언어로 나와요
 작던 글자를 키워 더 읽기 편해졌어요
 
 ### App Store (Arabic)
@@ -15,11 +17,15 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### App Store (en)
 
-Small text is now larger, easier to read
+Fixed a freeze on a white screen at launch
+Your first collection is named in your language
+Small text is larger and easier to read
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
+Fixed a freeze on a white screen at launch
+Your first collection is named in your language
+Small text is larger and easier to read
 
 ### App Store (zh-Hans)
 
